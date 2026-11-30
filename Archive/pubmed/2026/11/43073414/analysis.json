@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43073414",
+  "title": "Molecular basis for DNA cleavage by the mini-RNA-guided endonuclease Casdelta-1.",
+  "authors": "Yin, Sen; Yang, Zhijia; Li, Zhao; Zhu, Keli; Wang, Jingge; Ye, Feng; Sun, Panpan; Gao, Ang; Lai, Jinsheng; Zhu, Yalan",
+  "journal": "Nature communications",
+  "published_date": "2026-11-24",
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "score": 9,
+  "one_liner_zh": "该研究通过生化与冷冻电镜结构解析，揭示了迷你RNA引导核酸酶Casdelta-1的PAM识别、crRNA-DNA异源双链组装及RuvC介导的DNA切割分子机制，直接契合CRISPR切割机制与工具工程化核心课题。",
+  "abstract": "CRISPR-Cas adaptive immune systems are powerful and versatile tools for genome engineering. CRISPR-Casdelta-1 is a recently discovered, evolutionarily distinct endonuclease that enables versatile cross-kingdom genome editing under miniature RNA-guiding. In this study, we present a comprehensive biochemical and structural characterization of CRISPR-Casdelta-1. Biochemical analysis not only verifies that Casdelta-1 exhibits robust double-stranded DNA cleavage activity and target-dependent trans-cleavage activity, but also explores in depth its precise cleavage sites and substrate saturation. Furthermore, we determine a 3.04 A resolution cryo-EM structure of the Casdelta-1-crRNA-dsDNA ternary complex, which reveals the molecular basis of protospacer-adjacent motif (PAM) recognition, crRNA-DNA heteroduplex assembly, and RuvC domain-mediated DNA cleavage. Collectively, our study reveals the structural basis and evolutionary insights into Casdelta-1, advances the mechanistic understanding of type V CRISPR-Cas effectors, and offers opportunities for the rational design of CRISPR-Casdelta-1 as a versatile genome-editing tool.",
+  "abstract_zh": "CRISPR-Cas适应性免疫系统是基因组工程中强大且多功能的工具。CRISPR-Casdelta-1是一种最近发现的、在进化上独特的核酸内切酶，能够在微型RNA引导下实现跨界的多功能基因组编辑。在本研究中，我们提供了CRISPR-Casdelta-1的全面生物化学和结构表征。生化分析不仅验证了Casdelta-1具有稳健的双链DNA切割活性和靶标依赖性反式切割活性，还深入探讨了其精确切割位点和底物饱和度。此外，我们确定了Casdelta-1-crRNA-dsDNA三元复合物的3.04 Å分辨率冷冻电镜结构，揭示了前间隔序列邻近基序（PAM）识别的分子基础、crRNA-DNA异源双链组装以及RuvC结构域介导的DNA切割机制。总体而言，我们的研究揭示了Casdelta-1的结构基础和进化见解，推进了对V型CRISPR-Cas效应物的机制理解，并为合理设计CRISPR-Casdelta-1作为多功能基因组编辑工具提供了机会。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43073414/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43073414/",
+  "paper_page_path": "papers/pubmed/43073414/index.html"
+}

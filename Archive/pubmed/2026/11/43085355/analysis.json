@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43085355",
+  "title": "Tailoring a CRISPR-Cas-based epi-editor for decreased cytotoxicity and enzymatic specificity.",
+  "authors": "Jiao, Ruopu; Goell, Jacob; Li, Jing; Ma, Alex J; Gong, Kevin; Bedford, Guy C; Reed, Daniel; Mahata, Barun; Kim, Sunghwan; Shah, Spencer; Shah, Shriya; Contreras, Maria; Misra, Suchir; Maier, Keith E; Diehl, Michael R; Escobar, Mario; Hilton, Isaac B",
+  "journal": "Cell chemical biology",
+  "published_date": "2026-11-25",
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "score": 6,
+  "one_liner_zh": "该文工程化dCas9-p300表观编辑器的催化域以降低细胞毒性和调节酰化谱，虽非碱基编辑或交错切割，但涉及Cas融合蛋白-DNA互作和酶活性工程化，对工具设计有迁移启发。",
+  "abstract": "CRISPR-based epi-editors can robustly modulate cellular transcription and chromatin structure, but off-target activity and cytotoxicity limit their utility. Here, we engineer the acyl-CoA binding pocket of the human p300 histone acyltransferase to reduce its cytotoxicity and tune its acylation profile when fused to dCas9. We discover a single amino acid substitution (I1417N) that decreases cytotoxicity related to exogenous p300 overexpression yet preserves dCas9-p300 mediated histone acetylation and gene activation. We find that dCas9-p300 I1417N is less perturbative to the transcriptome and proteome of human cells, and that this behavior is driven by favorable stability kinetics. We also develop a crotonylation-biased dCas9-p300 variant (I1395G) that selectively deposits histone crotonylation and activates transcription from endogenous promoters at levels comparable to wild-type p300. The p300 variants generated here enhance epi-editing capabilities and demonstrate that engineering of catalytic domains can be a powerful strategy for tailoring enzymatic activities and mitigating effector-driven toxicity in epi-editing.",
+  "abstract_zh": "基于CRISPR的表观编辑器能够稳健地调节细胞转录和染色质结构，但脱靶活性和细胞毒性限制了其应用。在此，我们改造了人p300组蛋白酰基转移酶的酰基辅酶A结合口袋，以降低其细胞毒性，并在与dCas9融合时调整其酰化谱。我们发现一个单氨基酸替换（I1417N），该替换降低了与外源p300过表达相关的细胞毒性，同时保留了dCas9-p300介导的组蛋白乙酰化和基因激活。我们发现dCas9-p300 I1417N对人细胞的转录组和蛋白质组扰动较小，且这一行为由有利的稳定性动力学驱动。我们还开发了一种偏向巴豆酰化的dCas9-p300变体（I1395G），该变体选择性沉积组蛋白巴豆酰化，并从内源启动子激活转录，其水平与野生型p300相当。此处生成的p300变体增强了表观编辑能力，并证明催化结构域的工程化可成为定制酶活性及减轻表观编辑中效应器驱动毒性的有力策略。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43085355/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43085355/",
+  "paper_page_path": "papers/pubmed/43085355/index.html"
+}

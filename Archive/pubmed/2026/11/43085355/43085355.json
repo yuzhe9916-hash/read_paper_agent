@@ -1,0 +1,378 @@
+{
+  "identity": {
+    "pmid": "43085355",
+    "doi": "10.1016/j.chembiol.2026.11.001",
+    "title": "Tailoring a CRISPR-Cas-based epi-editor for decreased cytotoxicity and enzymatic specificity."
+  },
+  "content": {
+    "abstract": "CRISPR-based epi-editors can robustly modulate cellular transcription and chromatin structure, but off-target activity and cytotoxicity limit their utility. Here, we engineer the acyl-CoA binding pocket of the human p300 histone acyltransferase to reduce its cytotoxicity and tune its acylation profile when fused to dCas9. We discover a single amino acid substitution (I1417N) that decreases cytotoxicity related to exogenous p300 overexpression yet preserves dCas9-p300 mediated histone acetylation and gene activation. We find that dCas9-p300 I1417N is less perturbative to the transcriptome and proteome of human cells, and that this behavior is driven by favorable stability kinetics. We also develop a crotonylation-biased dCas9-p300 variant (I1395G) that selectively deposits histone crotonylation and activates transcription from endogenous promoters at levels comparable to wild-type p300. The p300 variants generated here enhance epi-editing capabilities and demonstrate that engineering of catalytic domains can be a powerful strategy for tailoring enzymatic activities and mitigating effector-driven toxicity in epi-editing.",
+    "keywords": [
+      "CRISPR activation",
+      "epigenome editing",
+      "epigenomics",
+      "histone acetylation",
+      "histone crotonlyation",
+      "protein engineering",
+      "transcriptional activation"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Jiao, Ruopu",
+        "Goell, Jacob",
+        "Li, Jing",
+        "Ma, Alex J",
+        "Gong, Kevin",
+        "Bedford, Guy C",
+        "Reed, Daniel",
+        "Mahata, Barun",
+        "Kim, Sunghwan",
+        "Shah, Spencer",
+        "Shah, Shriya",
+        "Contreras, Maria",
+        "Misra, Suchir",
+        "Maier, Keith E",
+        "Diehl, Michael R",
+        "Escobar, Mario",
+        "Hilton, Isaac B"
+      ],
+      "short_names": [
+        "Jiao R",
+        "Goell J",
+        "Li J",
+        "Ma AJ",
+        "Gong K",
+        "Bedford GC",
+        "Reed D",
+        "Mahata B",
+        "Kim S",
+        "Shah S",
+        "Shah S",
+        "Contreras M",
+        "Misra S",
+        "Maier KE",
+        "Diehl MR",
+        "Escobar M",
+        "Hilton IB"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Bioengineering, Rice University, Houston, TX 77030, USA.",
+        "Department of Bioengineering, Rice University, Houston, TX 77030, USA.",
+        "Department of Bioengineering, Rice University, Houston, TX 77030, USA.",
+        "Department of Bioengineering, Rice University, Houston, TX 77030, USA.",
+        "Department of Bioengineering, Rice University, Houston, TX 77030, USA.",
+        "Department of Bioengineering, Rice University, Houston, TX 77030, USA.",
+        "Department of Bioengineering, Rice University, Houston, TX 77030, USA.",
+        "Department of Bioengineering, Rice University, Houston, TX 77030, USA.",
+        "Department of Bioengineering, Rice University, Houston, TX 77030, USA.",
+        "Department of Bioengineering, Rice University, Houston, TX 77030, USA.",
+        "Department of Bioengineering, Rice University, Houston, TX 77030, USA.",
+        "Department of Bioengineering, Rice University, Houston, TX 77030, USA.",
+        "Department of Biosciences, Rice University, Houston, TX 77030, USA.",
+        "EpiCypher, Durham, NC 27709, USA.",
+        "Department of Bioengineering, Rice University, Houston, TX 77030, USA.",
+        "Department of Bioengineering, Rice University, Houston, TX 77030, USA.",
+        "Department of Bioengineering, Rice University, Houston, TX 77030, USA; Department of Biosciences, Rice University, Houston, TX 77030, USA; Rice Synthetic Biology Institute, Rice University, Houston, TX 77030, USA. Electronic address: isaac.hilton@rice.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Jiao, Ruopu",
+        "short_name": "Jiao R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering, Rice University, Houston, TX 77030, USA."
+        ]
+      },
+      {
+        "full_name": "Goell, Jacob",
+        "short_name": "Goell J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering, Rice University, Houston, TX 77030, USA."
+        ]
+      },
+      {
+        "full_name": "Li, Jing",
+        "short_name": "Li J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering, Rice University, Houston, TX 77030, USA."
+        ]
+      },
+      {
+        "full_name": "Ma, Alex J",
+        "short_name": "Ma AJ",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering, Rice University, Houston, TX 77030, USA."
+        ]
+      },
+      {
+        "full_name": "Gong, Kevin",
+        "short_name": "Gong K",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering, Rice University, Houston, TX 77030, USA."
+        ]
+      },
+      {
+        "full_name": "Bedford, Guy C",
+        "short_name": "Bedford GC",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering, Rice University, Houston, TX 77030, USA."
+        ]
+      },
+      {
+        "full_name": "Reed, Daniel",
+        "short_name": "Reed D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering, Rice University, Houston, TX 77030, USA."
+        ]
+      },
+      {
+        "full_name": "Mahata, Barun",
+        "short_name": "Mahata B",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering, Rice University, Houston, TX 77030, USA."
+        ]
+      },
+      {
+        "full_name": "Kim, Sunghwan",
+        "short_name": "Kim S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering, Rice University, Houston, TX 77030, USA."
+        ]
+      },
+      {
+        "full_name": "Shah, Spencer",
+        "short_name": "Shah S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering, Rice University, Houston, TX 77030, USA."
+        ]
+      },
+      {
+        "full_name": "Shah, Shriya",
+        "short_name": "Shah S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering, Rice University, Houston, TX 77030, USA."
+        ]
+      },
+      {
+        "full_name": "Contreras, Maria",
+        "short_name": "Contreras M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering, Rice University, Houston, TX 77030, USA."
+        ]
+      },
+      {
+        "full_name": "Misra, Suchir",
+        "short_name": "Misra S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biosciences, Rice University, Houston, TX 77030, USA."
+        ]
+      },
+      {
+        "full_name": "Maier, Keith E",
+        "short_name": "Maier KE",
+        "identifiers": [],
+        "affiliations": [
+          "EpiCypher, Durham, NC 27709, USA."
+        ]
+      },
+      {
+        "full_name": "Diehl, Michael R",
+        "short_name": "Diehl MR",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering, Rice University, Houston, TX 77030, USA."
+        ]
+      },
+      {
+        "full_name": "Escobar, Mario",
+        "short_name": "Escobar M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering, Rice University, Houston, TX 77030, USA."
+        ]
+      },
+      {
+        "full_name": "Hilton, Isaac B",
+        "short_name": "Hilton IB",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering, Rice University, Houston, TX 77030, USA; Department of Biosciences, Rice University, Houston, TX 77030, USA; Rice Synthetic Biology Institute, Rice University, Houston, TX 77030, USA. Electronic address: isaac.hilton@rice.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Cell chemical biology"
+    ],
+    "journal_abbrev": [
+      "Cell Chem Biol"
+    ],
+    "pub_date": "2026 Nov 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 23:31",
+    "fetched_at": "2026-11-30 09:58:38"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43085355",
+      "39345554",
+      "28503202",
+      "39012590",
+      "35271371",
+      "25849900",
+      "33482403",
+      "42832928",
+      "40707359",
+      "28580166",
+      "36914062",
+      "31071448",
+      "34049825",
+      "34127198",
+      "33563994",
+      "25818647",
+      "40537846",
+      "36493708",
+      "29309117",
+      "40791184",
+      "31053162",
+      "41620608",
+      "35763517",
+      "35234927",
+      "42297231",
+      "39894446",
+      "30284145",
+      "31792240",
+      "28787145",
+      "30699347",
+      "24529102",
+      "41707086",
+      "33421620",
+      "42146352",
+      "36057300",
+      "31392820",
+      "29524148",
+      "40667237",
+      "35849129",
+      "41524535",
+      "12586842",
+      "39122070",
+      "35783678",
+      "42157272",
+      "37294468",
+      "33159815",
+      "30200981",
+      "39012596",
+      "29386245",
+      "29524150",
+      "36374245",
+      "25400128",
+      "29635374",
+      "42888353",
+      "37107664",
+      "24722339",
+      "42763295",
+      "33433941",
+      "20505343",
+      "40113021",
+      "42582990",
+      "29524134",
+      "27528034",
+      "34354157",
+      "11509556",
+      "12052856",
+      "36231007",
+      "35666449",
+      "37834313",
+      "11967287",
+      "12937166",
+      "29858058",
+      "34019788",
+      "34140538",
+      "22908229",
+      "31799598",
+      "12929931",
+      "40858609",
+      "12414652",
+      "29907613",
+      "41506457",
+      "34341582",
+      "11691934",
+      "39651312",
+      "38000387",
+      "16890266",
+      "20851880",
+      "39080296",
+      "16293776",
+      "24302725",
+      "40917896",
+      "35543560",
+      "39012601",
+      "11739728",
+      "12140315",
+      "22387215",
+      "15647825",
+      "41849237",
+      "20974913",
+      "34815789"
+    ],
+    "review": [
+      "43085355",
+      "39012590",
+      "31071448",
+      "42297231",
+      "30284145",
+      "33421620",
+      "36057300",
+      "31392820",
+      "37294468",
+      "42888353",
+      "36231007"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S2451-9456(26)00410-1",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1240",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

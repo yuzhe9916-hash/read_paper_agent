@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43086436",
+  "title": "Licensing mechanisms during RNA-guided DNA integration by type I-F3 CAST.",
+  "authors": "Fatma, Shirin; Dubey, Shubham; Truong, Vinh H; Park, Seong Guk; Wallace, Hailey M; Florez Ariza, Alfredo Jose; King, Isabella; Kellogg, Elizabeth H",
+  "journal": "Nature",
+  "published_date": "2026-11-26",
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "score": 7,
+  "one_liner_zh": "该文通过冷冻电镜和蛋白设计解析I-F3型CRISPR相关转座酶（CAST）RNA引导DNA整合的许可机制，虽非碱基编辑/交错切割，但聚焦Cas蛋白-DNA复合物组装与催化激活的分子机制，对理解CRISPR系统DNA加工机制有迁移启发。",
+  "abstract": "Precise genomic integration of large DNA cargo remains a central challenge in genome engineering. CRISPR-associated transposases (CASTs)(1,2) offer a promising solution by coupling RNA-guided DNA recognition to transposon-mediated integration. Because of their exceptional targeting fidelity, type I-F3 CASTs have been a major research focus(1), yet the structural basis of their RNA-guided DNA integration has remained unclear. Here, using cryo-electron microscopy, computational protein design and functional assays, we report the licensing mechanisms that control DNA integration activity of Vibrio cholerae CAST (VchCAST). Structural determination was enabled by zero-shot computational redesign of TnsA, which enhanced integration activity by nearly two orders of magnitude without compromising specificity. The structure of the holo integration complex reveals the conformational licensing events that govern activation of the integration machinery at the on-target site. Multiple components (Cascade-TniQ, TnsC and TnsA-TnsB) undergo conformational changes upon assembly into the holo integration complex, and the catalytically competent state is stabilized only within the full assembly. Comparison with existing CAST integration complex structures reveals conserved architectural features, suggesting a common molecular basis for RNA-guided transposition across CASTs. Our findings establish a general mechanistic framework for RNA-guided DNA integration and demonstrate that protein design is a powerful strategy for engineering highly active CAST systems.",
+  "abstract_zh": "大片段DNA的精准基因组整合仍是基因组工程中的核心挑战。CRISPR相关转座酶（CRISPR-associated transposases, CASTs）(1,2)通过将RNA引导的DNA识别与转座子介导的整合相结合，提供了一种有前景的解决方案。凭借其卓越的靶向保真度，I-F3型CASTs一直是主要研究焦点(1)，但其RNA引导DNA整合的结构基础此前尚不明确。在此，我们利用冷冻电子显微镜、计算蛋白质设计和功能分析，报道了控制霍乱弧菌CAST（Vibrio cholerae CAST, VchCAST）DNA整合活性的许可机制。结构解析得益于对TnsA的零样本计算重设计，该设计在不损害特异性的前提下，将整合活性提升了近两个数量级。全整合复合物的结构揭示了控制整合机器在靶位点激活的构象许可事件。多个组分（Cascade-TniQ、TnsC和TnsA-TnsB）在组装成全整合复合物时发生构象变化，且催化活性状态仅在全组装中得以稳定。与现有CAST整合复合物结构的比较揭示了保守的结构特征，表明不同CASTs的RNA引导转座存在共同的分子基础。我们的发现为RNA引导的DNA整合建立了一个通用机制框架，并证明蛋白质设计是工程化高活性CAST系统的有力策略。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43086436/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43086436/",
+  "paper_page_path": "papers/pubmed/43086436/index.html"
+}

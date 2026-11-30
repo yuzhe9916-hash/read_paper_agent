@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43091943",
+  "title": "Machine Learning-Guided Design of Peptide-Targeted CRISPR Vectors for Tissue-Specific Non-Coding RNA Knockdown.",
+  "authors": "Abdullah, Snur Rasool; Smail, Shukur Wasman; Salihi, Abbas",
+  "journal": "International journal of molecular sciences",
+  "published_date": "2026-11-26",
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "score": 6,
+  "one_liner_zh": "该综述整合机器学习引导的gRNA设计与肽靶向递送载体，虽涉及CRISPR编辑机制但侧重工具优化与递送，机制深度有限，属相关但非核心机制研究。",
+  "abstract": "CRISPR-based genome/epigenome editing and RNA-targeted therapeutics offer unprecedented precision for correcting disease-causing mutations, yet clinical translation remains constrained by two unresolved bottlenecks: suboptimal guide RNA (gRNA) design limiting editing efficiency and specificity, and the absence of safe, tissue-selective delivery platforms. While machine learning (ML)-driven gRNA design and peptide-mediated delivery have each advanced substantially in isolation, to our knowledge, no existing framework jointly optimizes predictive guide-design models and delivery-vector design within a single pipeline a disconnect that likely underlies persistent efficacy-safety trade-offs in clinical translation. This review addresses that gap by critically synthesizing ML-driven guide design and peptide-engineered delivery within a single mechanistic and computational framework. We first outline the structural basis of peptide-derived vectors, emphasizing how charge, hydrophobicity, secondary structure, and receptor-targeting functionalization govern organ- and cell-type specificity. We then critically appraise ML methods for predicting on-target activity, off-target propensity, and specificity across CRISPR platforms, alongside computational approaches for non-coding RNA target identification, focusing on training-data limitations, feature representation, and cross-platform generalizability that constrain predictive reliability. We synthesize design principles for tissue-specific delivery, including nanocarrier integration, and highlight preclinical cases where ML-guided peptide engineering enabled targeted delivery of mRNA, antisense oligonucleotides, and CRISPR ribonucleoproteins. Finally, we assess persistent barriers data sparsity, limited model transferability, off-target genotoxicity, immunogenicity, and delivery constraints and propose emerging directions: multi-omics integration, AI-enabled de novo peptide design, and translational frameworks. This review establishes a convergent paradigm in which joint ML-guided optimization of guide and delivery design enhances the specificity, efficiency, and safety of next-generation precision genetic medicines.",
+  "abstract_zh": "基于CRISPR的基因组/表观基因组编辑和RNA靶向治疗为纠正致病突变提供了前所未有的精准度，然而临床转化仍受制于两个未解决的关键瓶颈：次优的引导RNA（gRNA）设计限制了编辑效率和特异性，以及缺乏安全、组织选择性的递送平台。尽管机器学习（ML）驱动的gRNA设计和肽介导的递送各自在孤立领域取得了显著进展，但据我们所知，现有框架中尚无在单一流程内联合优化预测性引导设计模型和递送载体设计的方案——这一脱节可能是临床转化中持续存在的疗效-安全性权衡的根本原因。本综述通过在一个统一的机制和计算框架内批判性综合ML驱动的引导设计和肽工程化递送来填补这一空白。我们首先概述肽衍生载体的结构基础，强调电荷、疏水性、二级结构和受体靶向功能化如何决定器官和细胞类型特异性。随后，我们批判性评估了用于预测CRISPR平台中靶向活性、脱靶倾向和特异性的ML方法，以及非编码RNA靶标识别的计算方法，重点关注限制预测可靠性的训练数据局限性、特征表示和跨平台泛化能力。我们综合了组织特异性递送的设计原则，包括纳米载体整合，并重点介绍了ML引导的肽工程化实现mRNA、反义寡核苷酸和CRISPR核糖核蛋白靶向递送的临床前案例。最后，我们评估了持续存在的障碍——数据稀疏性、模型可迁移性有限、脱靶基因毒性、免疫原性和递送限制——并提出了新兴方向：多组学整合、AI驱动的从头肽设计和转化框架。本综述建立了一个汇聚范式，其中ML引导的引导和递送设计联合优化增强了下一代精准基因药物的特异性、效率和安全性。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43091943/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43091943/",
+  "paper_page_path": "papers/pubmed/43091943/index.html"
+}

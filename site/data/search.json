@@ -2,6 +2,216 @@
   "version": 1,
   "documents": [
     {
+      "id": "pubmed:43099117",
+      "title": "Cas12m nuclease activation governed by intact RuvC active site and bipartite ssDNA kink.",
+      "subtitle": "",
+      "url": "/read_paper_agent/papers/pubmed/43099117/index.html",
+      "meta": [
+        "Morinaga, Hayato; Omura, Satoshi N; Alfonse, Lauren E; Ornstein, Alexa; Kobayashi, Takaaki A; Onishi, Kosuke; Makarova, Kira S; Shmakov, Sergey A; Munoz, Gabrielle; Garrity, Anthony J; DiTommaso, Tia; Koonin, Eugene V; Maben, Zachary; Nureki, Osamu",
+        "Nature chemical biology",
+        "2026-11-27"
+      ],
+      "tags": [],
+      "summary": "该研究通过筛选和冷冻电镜结构解析揭示了Cas12m核酸酶激活需完整RuvC催化三联体及双位点ssDNA扭结的分子机制，并据此工程化恢复失活Cas12m的切割活性，直接聚焦CRISPR-Cas切割机制与工具设计，高度契合本课题。",
+      "abstract": "The type V-M CRISPR-Cas12m effectors have been characterized as transcriptional silencers that defend bacteria against invading mobile genetic elements through robust DNA binding rather than target DNA cleavage. Here, using Escherichia coli-based negative selection screening, we identified two active Cas12m effectors, UnCas12m3 and UnCas12m4a, which cleave the target DNA in a CRISPR RNA-dependent manner. Cryo-electron microscopy structures of nuclease-active UnCas12m4a and nuclease-inactive TfCas12m3 reveal that Cas12m nuclease activation requires not only an intact RuvC catalytic triad but also a distinctive, bipartite single-stranded DNA kink to cause physical tension around the scissile phosphate. Guided by this mechanistic insight, we rationally restored the nuclease activity of inactive TfCas12m3 and MmCas12m2 through structure-guided engineering. These findings redefine the functional landscape of Cas12m enzymes and establish a framework for developing compact and efficient Cas12m-based genome-editing tools by substituting the structural elements responsible for nuclease catalysis and PAM recognition as separate, exchangeable molecular cassettes. V型-M CRISPR-Cas12m效应子已被表征为转录沉默子，通过强效DNA结合而非靶标DNA切割来防御细菌免受入侵的移动遗传元件侵害。在此，我们利用基于大肠杆菌的负筛选策略，鉴定了两个具有活性的Cas12m效应子，UnCas12m3和UnCas12m4a，它们以CRISPR RNA依赖的方式切割靶标DNA。核酸酶活性型UnCas12m4a和核酸酶失活型TfCas12m3的冷冻电镜结构揭示，Cas12m核酸酶激活不仅需要完整的RuvC催化三联体，还需要一个独特的、双部分单链DNA扭结，以在可切割磷酸基周围产生物理张力。基于这一机制见解，我们通过结构引导工程理性恢复了失活型TfCas12m3和MmCas12m2的核酸酶活性。这些发现重新定义了Cas12m酶的功能景观，并通过将负责核酸酶催化和PAM识别的结构元件作为独立、可交换的分子盒进行替换，为开发紧凑高效的基于Cas12m的基因组编辑工具建立了框架。",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "pubmed:43099660",
+      "title": "Inhibition of BRN2 in melanoma reverses anoikis resistance and sensitizes cells to killing by vemurafenib.",
+      "subtitle": "",
+      "url": "/read_paper_agent/papers/pubmed/43099660/index.html",
+      "meta": [
+        "Neuendorf, Hannah M; He, Xie; Adams, Mark N; Chow, Sharon; Tran, Khoa A; Smith, Aaron G; Bernhardt, Paul V; Williams, Craig M; Simmons, Jacinta L; Boyle, Glen M",
+        "Journal of experimental & clinical cancer research : CR",
+        "2026-11-27"
+      ],
+      "tags": [],
+      "summary": "该研究利用CRISPR筛选验证BRN2在黑色素瘤失巢凋亡抵抗中的作用，但核心是肿瘤生物学和线粒体机制，与CRISPR/碱基编辑的切割或编辑分子机制无关。",
+      "abstract": "BACKGROUND: Anoikis is an apoptotic cell death program triggered upon detachment from surrounding extracellular structures. The ability to evade cell death by anoikis in the presence of apoptosis-inducing stimuli is necessary for the formation of malignant tumors and progression to metastasis. Our findings indicate that the BRN2 (POU3F2) transcription factor is associated with anoikis resistance in melanoma cells. However, the downstream BRN2 signaling cascade driving anoikis resistance remains unknown. METHODS: We utilized genome-wide CRISPR screens to validate BRN2 as a driver of anoikis resistance. Small molecule inhibitors targeting the BRN2 protein were employed as probes for quantitative mass spectrometry analysis, and the functional implication of BRN2 inhibition on cell survival, apoptosis and mitochondrial structure and function assessed in vitro experiments. RESULTS: Inhibition of BRN2 with small molecules in melanoma cell lines with acquired anoikis resistance resensitized to death by anoikis in ultra-low attachment conditions. Our quantitative mass spectrometry analysis revealed that BRN2 functionally impacts mitochondrial activity, whereby probes designed to inhibit BRN2 induced apoptosis and mitochondrial fragmentation through increased oxidative phosphorylation and AIFM2 expression. BRN2 inhibition additionally sensitized cells to BRAF-targeted therapy. CONCLUSIONS: Our study validated the role of BRN2 in anoikis resistance and identified that BRN2 drives anoikis resistance by promoting mitochondrial dysfunction. For the first time in melanoma models, small molecule inhibitors against BRN2 were demonstrated to reverse anoikis resistance and sensitize cells to BRAF-targeted therapy. Inhibition of BRN2 may prevent the seeding of metastatic disease by reversing anoikis resistance. 背景：失巢凋亡（anoikis）是一种在细胞与周围细胞外结构脱离时触发的凋亡性细胞死亡程序。在存在凋亡诱导刺激的情况下，逃避失巢凋亡所致细胞死亡的能力对于恶性肿瘤的形成和转移进展是必需的。我们的研究结果表明，BRN2（POU3F2）转录因子与黑色素瘤细胞的失巢凋亡抵抗相关。然而，驱动失巢凋亡抵抗的BRN2下游信号级联反应仍未知。方法：我们利用全基因组CRISPR筛选验证BRN2是失巢凋亡抵抗的驱动因子。靶向BRN2蛋白的小分子抑制剂被用作定量质谱分析的探针，并通过体外实验评估BRN2抑制对细胞存活、凋亡以及线粒体结构和功能的影响。结果：在具有获得性失巢凋亡抵抗的黑色素瘤细胞系中，用小分子抑制BRN2在超低附着条件下重新使细胞对失巢凋亡死亡敏感。我们的定量质谱分析揭示，BRN2在功能上影响线粒体活性，其中设计用于抑制BRN2的探针通过增加氧化磷酸化和AIFM2表达诱导凋亡和线粒体碎片化。BRN2抑制还使细胞对BRAF靶向治疗敏感。结论：我们的研究验证了BRN2在失巢凋亡抵抗中的作用，并确定BRN2通过促进线粒体功能障碍驱动失巢凋亡抵抗。在黑色素瘤模型中，首次证明针对BRN2的小分子抑制剂能逆转失巢凋亡抵抗并使细胞对BRAF靶向治疗敏感。抑制BRN2可能通过逆转失巢凋亡抵抗来预防转移性疾病的播种。",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "pubmed:43100689",
+      "title": "Human Endogenous Retrovirus K RNA triggers cytoplasmic TDP-43 aggregation by initiating pathological nuclear condensates.",
+      "subtitle": "",
+      "url": "/read_paper_agent/papers/pubmed/43100689/index.html",
+      "meta": [
+        "Chang, Yung-Heng; Dubnau, Josh",
+        "bioRxiv : the preprint server for biology",
+        "2026-11-27"
+      ],
+      "tags": [],
+      "summary": "该文研究内源性逆转录病毒RNA触发TDP-43蛋白聚集的神经退行性机制，虽使用CRISPR工程细胞但仅作为工具，不涉及Cas切割、交错切割或碱基编辑的分子机制，与本课题核心无关。",
+      "abstract": "Cytoplasmic aggregation of the nuclear RNA-binding protein TDP-43 is a defining pathology of amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD) and is seen in many cases of Alzheimer's disease (AD), yet what initiates this process remains unknown. Here we identify an unexpected trigger: RNA from human endogenous retrovirus-K (HERV-K), an ancient retroviral element embedded in the human genome. Using CRISPR-engineered cells expressing Halo-tagged TDP-43 at endogenous levels, we show that HERV-K activation drives formation of cytoplasmic TDP-43 aggregates and functional loss of nuclear TDP-43, measured by aberrant cryptic exon inclusion. Surprisingly, cytoplasmic aggregation is preceded by the appearance of phosphorylated TDP-43 condensates in the nucleus, structures we term Pathological ERV-TDP-43-Associated Nuclear Spheres (PETANS). Live-cell imaging reveals that cytoplasmic inclusions originate directly from these nuclear bodies. This inverts the conventional model to suggest that pathological TDP-43 condensation begins in the nucleus, not the cytoplasm. Super-resolution imaging and structure-function mapping show that HERV-K RNA localizes within PETANS and drives their formation, with a minimal UG-rich non-coding element sufficient to induce the full cascade of nuclear and cytoplasmic pathology. Our findings establish an endogenous retroviral RNA as a direct molecular nucleator of TDP-43 proteinopathy. 细胞核RNA结合蛋白TDP-43的细胞质聚集是肌萎缩侧索硬化症（ALS）和额颞叶痴呆（FTD）的定义性病理特征，并在许多阿尔茨海默病（AD）病例中观察到，然而启动这一过程的原因仍属未知。在此，我们识别出一个意外的触发因素：来自人内源性逆转录病毒-K（HERV-K）的RNA，这是一种嵌入人类基因组的古老逆转录病毒元件。利用CRISPR工程化细胞，在细胞内源水平表达Halo标记的TDP-43，我们显示HERV-K激活驱动细胞质TDP-43聚集体的形成以及核TDP-43的功能丧失，后者通过异常隐蔽外显子包含来测量。令人惊讶的是，细胞质聚集之前，细胞核内出现磷酸化TDP-43凝聚体，我们将这些结构称为病理性ERV-TDP-43相关核球体（PETANS）。活细胞成像揭示，细胞质包涵体直接源自这些核体。这颠覆了传统模型，表明病理性TDP-43凝聚始于细胞核，而非细胞质。超分辨成像和结构-功能映射显示，HERV-K RNA定位于PETANS内并驱动其形成，其中一段最小的富含UG的非编码元件足以诱导核和细胞质病理的完整级联反应。我们的发现确立了一种内源性逆转录病毒RNA作为TDP-43蛋白病的直接分子成核剂。",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "pubmed:43086436",
+      "title": "Licensing mechanisms during RNA-guided DNA integration by type I-F3 CAST.",
+      "subtitle": "",
+      "url": "/read_paper_agent/papers/pubmed/43086436/index.html",
+      "meta": [
+        "Fatma, Shirin; Dubey, Shubham; Truong, Vinh H; Park, Seong Guk; Wallace, Hailey M; Florez Ariza, Alfredo Jose; King, Isabella; Kellogg, Elizabeth H",
+        "Nature",
+        "2026-11-26"
+      ],
+      "tags": [],
+      "summary": "该文通过冷冻电镜和蛋白设计解析I-F3型CRISPR相关转座酶（CAST）RNA引导DNA整合的许可机制，虽非碱基编辑/交错切割，但聚焦Cas蛋白-DNA复合物组装与催化激活的分子机制，对理解CRISPR系统DNA加工机制有迁移启发。",
+      "abstract": "Precise genomic integration of large DNA cargo remains a central challenge in genome engineering. CRISPR-associated transposases (CASTs)(1,2) offer a promising solution by coupling RNA-guided DNA recognition to transposon-mediated integration. Because of their exceptional targeting fidelity, type I-F3 CASTs have been a major research focus(1), yet the structural basis of their RNA-guided DNA integration has remained unclear. Here, using cryo-electron microscopy, computational protein design and functional assays, we report the licensing mechanisms that control DNA integration activity of Vibrio cholerae CAST (VchCAST). Structural determination was enabled by zero-shot computational redesign of TnsA, which enhanced integration activity by nearly two orders of magnitude without compromising specificity. The structure of the holo integration complex reveals the conformational licensing events that govern activation of the integration machinery at the on-target site. Multiple components (Cascade-TniQ, TnsC and TnsA-TnsB) undergo conformational changes upon assembly into the holo integration complex, and the catalytically competent state is stabilized only within the full assembly. Comparison with existing CAST integration complex structures reveals conserved architectural features, suggesting a common molecular basis for RNA-guided transposition across CASTs. Our findings establish a general mechanistic framework for RNA-guided DNA integration and demonstrate that protein design is a powerful strategy for engineering highly active CAST systems. 大片段DNA的精准基因组整合仍是基因组工程中的核心挑战。CRISPR相关转座酶（CRISPR-associated transposases, CASTs）(1,2)通过将RNA引导的DNA识别与转座子介导的整合相结合，提供了一种有前景的解决方案。凭借其卓越的靶向保真度，I-F3型CASTs一直是主要研究焦点(1)，但其RNA引导DNA整合的结构基础此前尚不明确。在此，我们利用冷冻电子显微镜、计算蛋白质设计和功能分析，报道了控制霍乱弧菌CAST（Vibrio cholerae CAST, VchCAST）DNA整合活性的许可机制。结构解析得益于对TnsA的零样本计算重设计，该设计在不损害特异性的前提下，将整合活性提升了近两个数量级。全整合复合物的结构揭示了控制整合机器在靶位点激活的构象许可事件。多个组分（Cascade-TniQ、TnsC和TnsA-TnsB）在组装成全整合复合物时发生构象变化，且催化活性状态仅在全组装中得以稳定。与现有CAST整合复合物结构的比较揭示了保守的结构特征，表明不同CASTs的RNA引导转座存在共同的分子基础。我们的发现为RNA引导的DNA整合建立了一个通用机制框架，并证明蛋白质设计是工程化高活性CAST系统的有力策略。",
+      "date": "2026-11-26"
+    },
+    {
+      "id": "pubmed:43086443",
+      "title": "Structural basis of RNA-guided DNA integration by type I CAST systems.",
+      "subtitle": "",
+      "url": "/read_paper_agent/papers/pubmed/43086443/index.html",
+      "meta": [
+        "Finocchio, Giada; Oberli, Seraina; Lampe, George D; Schmitz, Michael; Sternberg, Samuel H; Jinek, Martin",
+        "Nature",
+        "2026-11-26"
+      ],
+      "tags": [],
+      "summary": "该文通过冷冻电镜解析I型CAST系统RNA引导DNA整合的逐步结构机制，虽非直接碱基编辑或交错切割，但揭示了Cas-Cascade-R环形成与转座酶组装偶联的分子机制，对理解CRISPR系统蛋白-DNA互作及工具工程化有迁移启发。",
+      "abstract": "CRISPR-associated transposases (CASTs) achieve site-specific DNA integration by combining the RNA-guided targeting action of a nuclease-deficient CRISPR-Cas system with the assembly of a Tn7-like transpososome complex(1,2). Understanding the detailed mechanisms of this elaborate process is paramount to engineering CAST systems into programmable genetic tools(3-6). Type I-F Pseudoalteromonas CAST (PseCAST) shows the highest activity in mammalian cells so far(7) and has been adapted extensively through directed evolution(8). However, its continued rational engineering requires addressing critical gaps in our understanding of transpososome assembly and activation(9). Here we perform structural analyses using cryogenic electron microscopy, validated by DNA transposition assays, to visualize the PseCAST system in a series of functional states that define the stepwise mechanism of RNA-guided DNA integration. The structures of the PseCAST targeting and transposase recruitment complexes revealed that conformational changes in the Cascade-TniQ module, induced by R-loop formation, are associated with target-DNA stabilization and TnsC heptamerization. This, in turn, results in the recruitment of the TnsAB transposase by conserved interactions with the carboxy-terminal tail of TnsB. Finally, the structure of the 1.2 MDa PseCAST transpososome holocomplex revealed allosteric coupling of TnsC-TnsB and TnsB-target-DNA interactions to the conformational remodelling of the TnsB catalytic site, activating donor-DNA integration. Together, these findings establish a unified mechanistic blueprint for RNA-guided DNA integration by type I CASTs and provide a structural framework to guide their engineering for genome-editing applications. CRISPR相关转座酶（CRISPR-associated transposases, CASTs）通过将核酸酶缺陷型CRISPR-Cas系统的RNA引导靶向作用与Tn7样转座体复合物（transpososome complex）的组装相结合，实现位点特异性DNA整合(1,2)。理解这一复杂过程的详细机制对于将CAST系统工程化为可编程遗传工具至关重要(3-6)。I-F型假交替单胞菌CAST（Pseudoalteromonas CAST, PseCAST）目前在哺乳动物细胞中表现出最高活性(7)，并已通过定向进化被广泛改造(8)。然而，其持续理性工程化需要解决我们对转座体组装和激活理解中的关键空白(9)。在此，我们利用冷冻电子显微镜进行结构分析，并通过DNA转座实验验证，以可视化PseCAST系统在一系列功能状态下的结构，这些状态定义了RNA引导DNA整合的逐步机制。PseCAST靶向和转座酶招募复合物的结构揭示，由R-loop形成诱导的Cascade-TniQ模块构象变化与靶DNA稳定化和TnsC七聚化相关。这进而通过TnsB羧基末端尾部的保守相互作用导致TnsAB转座酶的招募。最后，1.2 MDa PseCAST转座体全复合物的结构揭示了TnsC-TnsB和TnsB-靶DNA相互作用与TnsB催化位点构象重塑的变构偶联，从而激活供体DNA整合。综合来看，这些发现为I型CAST的RNA引导DNA整合建立了统一的机制蓝图，并提供了指导其用于基因组编辑应用工程化的结构框架。",
+      "date": "2026-11-26"
+    },
+    {
+      "id": "pubmed:43090526",
+      "title": "Population Genetics-Informed Design and Deployment of Genetic Mosquito Control Strategies.",
+      "subtitle": "",
+      "url": "/read_paper_agent/papers/pubmed/43090526/index.html",
+      "meta": [
+        "Hill, Eddie; Raban, Robyn; Marshall, John M; Lee, Yoosook; Akbari, Omar S",
+        "Insects",
+        "2026-11-26"
+      ],
+      "tags": [],
+      "summary": "该文综述群体基因组学在遗传蚊虫控制策略（含CRISPR基因驱动）设计部署中的应用，但聚焦生态与种群动态，未涉及Cas切割、交错断裂或碱基编辑的分子机制，仅边缘相关。",
+      "abstract": "Population genomics can improve the design, deployment, and monitoring of genetic mosquito control strategies by revealing how genetic variation, population structure, and movement influence intervention outcomes. Here, we present a decision-oriented framework for integrating population-genetic information into conventional sterile insect technique (SIT), female-specific release of insects carrying a dominant lethal (fsRIDL), CRISPR-based precision-guided SIT (pgSIT), homing gene drives, and Wolbachia-based population suppression and modification strategies. Although these approaches differ in their mechanisms and intended outcomes, their effectiveness can be influenced by population connectivity, immigration, and local ecological conditions. Additional constraints are intervention-specific, including functional resistance alleles that can compromise homing gene drives, mating competitiveness and sex-sorting requirements for incompatible insect technique (IIT), and reproductive compatibility, maternal transmission, and pathogen-blocking efficacy for Wolbachia population modification. We describe how population-genomic surveys, functional assays, movement measurements, contained experiments, and spatial modeling can guide target selection, release-stock preparation, deployment planning, and surveillance. Importantly, we distinguish demonstrated field outcomes, including mosquito suppression and reductions in dengue incidence following Wolbachia-based interventions, from gene-drive outcomes that remain limited to laboratory and contained studies. We emphasize that genomic data alone cannot establish biological compatibility, predict field efficacy, or demonstrate epidemiological benefit. Instead, population-genetic measurements should inform locally parameterized models, predefined performance endpoints, and testable decision criteria evaluated against independent observations. Integrating population genomics with intervention-specific validation and prospective monitoring provides a practical framework for translating genetic mosquito control technologies toward responsible field deployment. 群体基因组学可以通过揭示遗传变异、群体结构和迁移如何影响干预结果，来改进遗传蚊虫控制策略的设计、部署和监测。在此，我们提出一个面向决策的框架，将群体遗传信息整合到常规不育昆虫技术（SIT）、雌性特异性释放携带显性致死基因的昆虫（fsRIDL）、基于CRISPR的精准引导SIT（pgSIT）、归巢基因驱动，以及基于沃尔巴克氏体的种群抑制和改造策略中。尽管这些方法在机制和预期结果上有所不同，其有效性可能受到群体连通性、迁入和局部生态条件的影响。其他限制因干预措施而异，包括可能损害归巢基因驱动的功能性抗性等位基因、不相容昆虫技术（IIT）的交配竞争力和性别分选要求，以及沃尔巴克氏体种群改造的生殖兼容性、母系传递和病原体阻断效力。我们描述了群体基因组学调查、功能检测、迁移测量、受控实验和空间建模如何指导靶标选择、释放品系制备、部署规划和监测。重要的是，我们区分了已证实的现场结果，包括基于沃尔巴克氏体干预后的蚊虫抑制和登革热发病率降低，与仍限于实验室和受控研究的基因驱动结果。我们强调，仅靠基因组数据无法确立生物学兼容性、预测现场有效性或证明流行病学益处。相反，群体遗传测量应服务于局部参数化模型、预设性能终点，以及根据独立观测评估的可检验决策标准。将群体基因组学与干预特异性验证和前瞻性监测相结合，为将遗传蚊虫控制技术转化为负责任的现场部署提供了实用框架。",
+      "date": "2026-11-26"
+    },
+    {
+      "id": "pubmed:43091943",
+      "title": "Machine Learning-Guided Design of Peptide-Targeted CRISPR Vectors for Tissue-Specific Non-Coding RNA Knockdown.",
+      "subtitle": "",
+      "url": "/read_paper_agent/papers/pubmed/43091943/index.html",
+      "meta": [
+        "Abdullah, Snur Rasool; Smail, Shukur Wasman; Salihi, Abbas",
+        "International journal of molecular sciences",
+        "2026-11-26"
+      ],
+      "tags": [],
+      "summary": "该综述整合机器学习引导的gRNA设计与肽靶向递送载体，虽涉及CRISPR编辑机制但侧重工具优化与递送，机制深度有限，属相关但非核心机制研究。",
+      "abstract": "CRISPR-based genome/epigenome editing and RNA-targeted therapeutics offer unprecedented precision for correcting disease-causing mutations, yet clinical translation remains constrained by two unresolved bottlenecks: suboptimal guide RNA (gRNA) design limiting editing efficiency and specificity, and the absence of safe, tissue-selective delivery platforms. While machine learning (ML)-driven gRNA design and peptide-mediated delivery have each advanced substantially in isolation, to our knowledge, no existing framework jointly optimizes predictive guide-design models and delivery-vector design within a single pipeline a disconnect that likely underlies persistent efficacy-safety trade-offs in clinical translation. This review addresses that gap by critically synthesizing ML-driven guide design and peptide-engineered delivery within a single mechanistic and computational framework. We first outline the structural basis of peptide-derived vectors, emphasizing how charge, hydrophobicity, secondary structure, and receptor-targeting functionalization govern organ- and cell-type specificity. We then critically appraise ML methods for predicting on-target activity, off-target propensity, and specificity across CRISPR platforms, alongside computational approaches for non-coding RNA target identification, focusing on training-data limitations, feature representation, and cross-platform generalizability that constrain predictive reliability. We synthesize design principles for tissue-specific delivery, including nanocarrier integration, and highlight preclinical cases where ML-guided peptide engineering enabled targeted delivery of mRNA, antisense oligonucleotides, and CRISPR ribonucleoproteins. Finally, we assess persistent barriers data sparsity, limited model transferability, off-target genotoxicity, immunogenicity, and delivery constraints and propose emerging directions: multi-omics integration, AI-enabled de novo peptide design, and translational frameworks. This review establishes a convergent paradigm in which joint ML-guided optimization of guide and delivery design enhances the specificity, efficiency, and safety of next-generation precision genetic medicines. 基于CRISPR的基因组/表观基因组编辑和RNA靶向治疗为纠正致病突变提供了前所未有的精准度，然而临床转化仍受制于两个未解决的关键瓶颈：次优的引导RNA（gRNA）设计限制了编辑效率和特异性，以及缺乏安全、组织选择性的递送平台。尽管机器学习（ML）驱动的gRNA设计和肽介导的递送各自在孤立领域取得了显著进展，但据我们所知，现有框架中尚无在单一流程内联合优化预测性引导设计模型和递送载体设计的方案——这一脱节可能是临床转化中持续存在的疗效-安全性权衡的根本原因。本综述通过在一个统一的机制和计算框架内批判性综合ML驱动的引导设计和肽工程化递送来填补这一空白。我们首先概述肽衍生载体的结构基础，强调电荷、疏水性、二级结构和受体靶向功能化如何决定器官和细胞类型特异性。随后，我们批判性评估了用于预测CRISPR平台中靶向活性、脱靶倾向和特异性的ML方法，以及非编码RNA靶标识别的计算方法，重点关注限制预测可靠性的训练数据局限性、特征表示和跨平台泛化能力。我们综合了组织特异性递送的设计原则，包括纳米载体整合，并重点介绍了ML引导的肽工程化实现mRNA、反义寡核苷酸和CRISPR核糖核蛋白靶向递送的临床前案例。最后，我们评估了持续存在的障碍——数据稀疏性、模型可迁移性有限、脱靶基因毒性、免疫原性和递送限制——并提出了新兴方向：多组学整合、AI驱动的从头肽设计和转化框架。本综述建立了一个汇聚范式，其中ML引导的引导和递送设计联合优化增强了下一代精准基因药物的特异性、效率和安全性。",
+      "date": "2026-11-26"
+    },
+    {
+      "id": "pubmed:43095906",
+      "title": "Androgen stimulation rapidly reorganizes temporal 3D genome and epigenome states to trigger AR-mediated transcription in prostate cancer.",
+      "subtitle": "",
+      "url": "/read_paper_agent/papers/pubmed/43095906/index.html",
+      "meta": [
+        "Campbell, Elyssa M; Laven-Law, Geraldine; Jones, Alicia K; Challis, Dayna; Peters, Timothy J; Smith, Grady; Colino-Sanguino, Yolanda; Moulder, David; Du, Qian; Giles, Katherine A; Thomson, Daniel W; Stirzaker, Clare; Hickey, Theresa E; Valdes-Mora, Fatima; Khoury, Amanda; Clark, Susan J; Achinger-Kawecka, Joanna",
+        "Nucleic acids research",
+        "2026-11-26"
+      ],
+      "tags": [],
+      "summary": "该研究利用时间序列多组学分析雄激素刺激下AR介导的转录及3D基因组动态，虽涉及CRISPR介导的染色质接触抑制，但核心对象是AR转录调控而非CRISPR/碱基编辑/交错切割机制，仅方法上借用CRISPR工具，与本课题分子机制关联微弱。",
+      "abstract": "Androgen receptor (AR)-mediated transcription drives prostate cancer progression and remains a critical therapeutic target. AR activation by androgens triggers nuclear translocation, DNA binding at AR regulatory elements (AREs), and transcription initiation. This process involves co-factors such as FOXA1, epigenetic modifications, and three-dimensional (3D) chromatin interactions. However, the temporal coordination of these events during AR-mediated transcription remains poorly understood. Using a time-course androgen stimulation model in prostate cancer cells, we first integrated temporal multi-omics data within the MOFA+/MEFISTO framework, which identified three distinct temporal factors underlying AR-mediated transcriptional dynamics, and then used higher-resolution early time-course profiling to further explore the chromatin and transcriptional context of these temporal patterns. Our combined analyses revealed that rapid AR binding at gene promoters, as early as 5 min, is crucial for initiating nascent transcription of AR target genes. We found that H3K27 acetylation at flanking AREs, pre-marked by constitutive FOXA1 binding, occurs prior to AR recruitment. Additionally, androgen stimulation induced a temporal early shift in nascent transcription from MYC to AR target genes, associated with transient disruption of 3D chromatin interactions. Finally, we showed that CRISPR-mediated inhibition of AR-associated chromatin contacts suppresses distal linked target genes, demonstrating that dynamic genome architecture is functionally required for AR-driven transcription. Together these findings uncover the dynamic reorganization of 3D chromatin structure and transcription factor binding post-androgen stimulation, resulting in distinct temporal epigenomic states. 雄激素受体（AR）介导的转录驱动前列腺癌进展，并仍是关键的治疗靶点。雄激素激活AR触发核转位、在AR调控元件（AREs）上的DNA结合以及转录起始。该过程涉及FOXA1等辅助因子、表观遗传修饰以及三维（3D）染色质相互作用。然而，这些事件在AR介导的转录过程中的时间协调仍知之甚少。利用前列腺癌细胞中的时间序列雄激素刺激模型，我们首先在MOFA+/MEFISTO框架内整合了时间多组学数据，识别出三个不同的时间因子，这些因子支撑AR介导的转录动态，随后使用更高分辨率的时间早期谱分析进一步探索这些时间模式的染色质和转录背景。我们的综合分析揭示，AR在基因启动子上的快速结合（早在5分钟时）对启动AR靶基因的新生转录至关重要。我们发现，侧翼AREs上的H3K27乙酰化，由组成性FOXA1结合预先标记，发生在AR招募之前。此外，雄激素刺激诱导了新生转录从MYC到AR靶基因的时间早期转变，这与3D染色质相互作用的瞬时破坏相关。最后，我们证明CRISPR介导的AR相关染色质接触抑制可抑制远端连接的靶基因，表明动态基因组结构在功能上对AR驱动的转录是必需的。这些发现共同揭示了雄激素刺激后3D染色质结构和转录因子结合的动态重组，导致不同的时间表观基因组状态。",
+      "date": "2026-11-26"
+    },
+    {
+      "id": "pubmed:43098240",
+      "title": "G-quadruplex folding uncouples cis-activation from collateral trans-cleavage by Cas12a.",
+      "subtitle": "",
+      "url": "/read_paper_agent/papers/pubmed/43098240/index.html",
+      "meta": [
+        "Safenkova, Irina V; Kamionskaya, Maria V; Samokhvalov, Alexey V; Zherdev, Anatoly V; Dzantiev, Boris B",
+        "International journal of biological macromolecules",
+        "2026-11-26"
+      ],
+      "tags": [],
+      "summary": "该研究通过实时荧光、CD、FRET和电泳等手段，揭示G4折叠可抑制Cas12a的trans切割但保留cis激活，属于CRISPR-Cas12a切割机制的结构调控研究，机制与方法较扎实，但未直接涉及碱基编辑或交错切割。",
+      "abstract": "The CRISPR/Cas12a system is widely used in nucleic-acid diagnostics because Cas12a couples guide-directed recognition of a cis-target with indiscriminate collateral trans-cleavage of single-stranded DNA. Controlling these activities through DNA structure can tune reaction outputs, but the effects of G-quadruplex (G4) folding remain incompletely understood. Here we focused on the G4 scaffold (TGGG)(n) and tested it with LbCas12a and AsCas12a using real-time fluorescence assays, circular dichroism, Forster resonance energy transfer (FRET) and electrophoresis. The G4-forming sequences activated Cas12a as guide-complementary cis-targets, while their labelled counterparts showed almost complete suppression of collateral trans-cleavage under the tested conditions. Reporter-titration experiments with G4, linear single-stranded DNA and double-stranded DNA activators supported G4 functioning as a productive cis-target. K(+) increased G4 thermal persistence and reduced reporter-cleavage rates. FRET controls using shortened terminal segments linked G4 structural rearrangement to recognition by preassembled gRNA-Cas12a and activation measured with a separate reporter. Core disruption and G-rich non-G4 controls restored reporter cleavage, showing that resistance depends on G4 architecture rather than guanine content. Together, these results establish a sequence- and condition-dependent functional asymmetry: compact G4 folding can strongly restrict access to a trans-substrate while preserving guide-dependent activation by a cis-target. This distinction provides an experimental basis for investigating structural regulation of Cas12a reactions. CRISPR/Cas12a系统因其将引导RNA对顺式靶标的识别与对单链DNA的非特异性反式切割相结合，被广泛用于核酸诊断。通过DNA结构调控这些活性可以调节反应输出，但G-四链体（G-quadruplex, G4）折叠的影响仍未完全阐明。本研究聚焦于G4支架（TGGG）(n)，并使用LbCas12a和AsCas12a，通过实时荧光分析、圆二色谱、福斯特共振能量转移（FRET）和电泳进行测试。G4形成序列作为引导互补的顺式靶标激活了Cas12a，而其标记对应物在测试条件下几乎完全抑制了反式切割。使用G4、线性单链DNA和双链DNA激活子的报告分子滴定实验支持G4作为有效的顺式靶标发挥作用。K(+)增加了G4的热稳定性并降低了报告分子切割速率。使用缩短末端片段的FRET对照将G4结构重排与预组装gRNA-Cas12a的识别及通过独立报告分子测量的激活联系起来。核心破坏和富含G的非G4对照恢复了报告分子切割，表明抗性依赖于G4结构而非鸟嘌呤含量。综合这些结果，建立了一种序列和条件依赖的功能不对称性：紧凑的G4折叠可强烈限制对反式底物的访问，同时保留由顺式靶标引导的激活。这一区别为研究Cas12a反应的结构调控提供了实验基础。",
+      "date": "2026-11-26"
+    },
+    {
+      "id": "pubmed:43098912",
+      "title": "[Functional characterization of aldehyde:ferredoxin oxidoreductases in Clostridium ljungdahlii].",
+      "subtitle": "",
+      "url": "/read_paper_agent/papers/pubmed/43098912/index.html",
+      "meta": [
+        "Shi, Yuanyuan; Zhang, Junzhe; Wen, Zhiqiong; Lai, Mingchi; Ma, Xiaoqing; Li, Fuli",
+        "Sheng wu gong cheng xue bao = Chinese journal of biotechnology",
+        "2026-11-26"
+      ],
+      "tags": [],
+      "summary": "该文用CRISPR-Cas9敲除研究Clostridium ljungdahlii中醛铁氧还蛋白氧化还原酶同工酶在乙醇合成中的功能分工，虽使用CRISPR工具但对象非碱基编辑/交错切割机制，核心是代谢酶功能与发酵，分子机制无可迁移启发。",
+      "abstract": "To elucidate the functional division of aldehyde: ferredoxin oxidoreductase (AOR) isozymes in the ethanol synthesis of Clostridium ljungdahlii, we employed the CRISPR-Cas9 technology to construct single knockout mutants of aor1, aor2, and aor3 as well as the aor1/aor2 double knockout mutant. The functions of each AOR were systematically elucidated through fermentation experiments with CO as the sole carbon source, combined with quantitative real-time reverse transcription polymerase chain reaction (qRT-PCR) transcriptional analysis and protein structure prediction. The results showed that the three AORs exhibited a temporal synergistic effect during CO fermentation: AOR2 was the key enzyme dominating ethanol synthesis; AOR3 regulated the redox balance in the early stage of fermentation and partially compensated for the function of AOR2 in the middle and late stages; AOR1 might be involved in the regulation of reducing power by catalyzing the reverse reaction of AOR2. Structural analysis revealed that the tungsten cofactor of AOR1/AOR2 adapted to the strictly anaerobic environment, while the molybdenum cofactor of AOR3 endowed it with broader redox adaptability. This study clarifies the division and synergistic mechanism of AOR isozymes in the ethanol synthesis network and provides a theoretical basis for improving the ethanol yield from syngas fermentation through metabolic engineering of strains. 为阐明醛：铁氧还蛋白氧化还原酶（AOR）同工酶在Clostridium ljungdahlii乙醇合成中的功能分工，我们采用CRISPR-Cas9技术构建了aor1、aor2和aor3的单敲除突变体以及aor1/aor2双敲除突变体。通过以CO为唯一碳源的发酵实验，结合实时定量逆转录聚合酶链反应（qRT-PCR）转录分析和蛋白质结构预测，系统阐明了各AOR的功能。结果表明，三种AOR在CO发酵过程中表现出时间协同效应：AOR2是主导乙醇合成的关键酶；AOR3在发酵早期调节氧化还原平衡，并在中后期部分补偿AOR2的功能；AOR1可能通过催化AOR2的逆反应参与还原力的调控。结构分析揭示，AOR1/AOR2的钨辅因子适应严格厌氧环境，而AOR3的钼辅因子赋予其更广泛的氧化还原适应性。本研究阐明了AOR同工酶在乙醇合成网络中的分工与协同机制，为通过菌株代谢工程提高合成气发酵乙醇产量提供了理论基础。",
+      "date": "2026-11-26"
+    },
+    {
+      "id": "pubmed:43085355",
+      "title": "Tailoring a CRISPR-Cas-based epi-editor for decreased cytotoxicity and enzymatic specificity.",
+      "subtitle": "",
+      "url": "/read_paper_agent/papers/pubmed/43085355/index.html",
+      "meta": [
+        "Jiao, Ruopu; Goell, Jacob; Li, Jing; Ma, Alex J; Gong, Kevin; Bedford, Guy C; Reed, Daniel; Mahata, Barun; Kim, Sunghwan; Shah, Spencer; Shah, Shriya; Contreras, Maria; Misra, Suchir; Maier, Keith E; Diehl, Michael R; Escobar, Mario; Hilton, Isaac B",
+        "Cell chemical biology",
+        "2026-11-25"
+      ],
+      "tags": [],
+      "summary": "该文工程化dCas9-p300表观编辑器的催化域以降低细胞毒性和调节酰化谱，虽非碱基编辑或交错切割，但涉及Cas融合蛋白-DNA互作和酶活性工程化，对工具设计有迁移启发。",
+      "abstract": "CRISPR-based epi-editors can robustly modulate cellular transcription and chromatin structure, but off-target activity and cytotoxicity limit their utility. Here, we engineer the acyl-CoA binding pocket of the human p300 histone acyltransferase to reduce its cytotoxicity and tune its acylation profile when fused to dCas9. We discover a single amino acid substitution (I1417N) that decreases cytotoxicity related to exogenous p300 overexpression yet preserves dCas9-p300 mediated histone acetylation and gene activation. We find that dCas9-p300 I1417N is less perturbative to the transcriptome and proteome of human cells, and that this behavior is driven by favorable stability kinetics. We also develop a crotonylation-biased dCas9-p300 variant (I1395G) that selectively deposits histone crotonylation and activates transcription from endogenous promoters at levels comparable to wild-type p300. The p300 variants generated here enhance epi-editing capabilities and demonstrate that engineering of catalytic domains can be a powerful strategy for tailoring enzymatic activities and mitigating effector-driven toxicity in epi-editing. 基于CRISPR的表观编辑器能够稳健地调节细胞转录和染色质结构，但脱靶活性和细胞毒性限制了其应用。在此，我们改造了人p300组蛋白酰基转移酶的酰基辅酶A结合口袋，以降低其细胞毒性，并在与dCas9融合时调整其酰化谱。我们发现一个单氨基酸替换（I1417N），该替换降低了与外源p300过表达相关的细胞毒性，同时保留了dCas9-p300介导的组蛋白乙酰化和基因激活。我们发现dCas9-p300 I1417N对人细胞的转录组和蛋白质组扰动较小，且这一行为由有利的稳定性动力学驱动。我们还开发了一种偏向巴豆酰化的dCas9-p300变体（I1395G），该变体选择性沉积组蛋白巴豆酰化，并从内源启动子激活转录，其水平与野生型p300相当。此处生成的p300变体增强了表观编辑能力，并证明催化结构域的工程化可成为定制酶活性及减轻表观编辑中效应器驱动毒性的有力策略。",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pubmed:43085482",
+      "title": "Vasoreactivity dysfunction precedes extensive white matter damage: insights from a Notch3 R545C knock-in mouse model for CADASIL.",
+      "subtitle": "",
+      "url": "/read_paper_agent/papers/pubmed/43085482/index.html",
+      "meta": [
+        "Sun, Yu-Yo; Liang, Chin-Ming; Li, Pei-Shan; Hsu, Shao-Lun; Lee, Chi-Hon; Lee, Yi-Chung; Yang, Liang-Tung",
+        "Experimental neurology",
+        "2026-11-25"
+      ],
+      "tags": [],
+      "summary": "该研究利用CRISPR编辑构建Notch3 R545C敲入小鼠模型，聚焦CADASIL血管病变机制，与碱基编辑/交错切割的分子机制无直接关联。",
+      "abstract": "Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL) is a hereditary small vessel disease caused by mutations in the NOTCH3 gene, primarily affecting vascular smooth muscle cells and pericytes. CADASIL variants often involve cysteine-altering mutations that disrupt the structure of the Notch3 extracellular domain (Notch3ECD), leading to granular osmiophilic material (GOM) deposition around vessel walls and causing subsequent pathological changes. Previous animal models have attempted to phenocopy the vascular and neurological pathologies of CADASIL, but yielded limited success in fully recapitulating the disease spectrum. To address this gap, we generated an independent Notch3 p.R545C CRISPR-edited knock-in mouse model, mirroring the prevalent East Asian-enriched human p.R544C variant. The Notch3(R545C) mice exhibited complex neurological deficits, including motor impairments, cognitive decline, and mood disturbances, alongside key features of arteriopathy such as Notch3ECD aggregates, GOM deposition, and impaired cerebrovascular reactivity. A distinct vasculopathy profile followed, characterized by intraluminal microthrombosis, hypoperfusion, blood-brain barrier disruption, and sporadic microbleeds. Our data support a vascular injury cascade driven by dysregulated vasoreactivity, resulting in progressive subcortical white matter (WM) degeneration and neuroinflammation with age. Moreover, our in vitro assays revealed that this atypical mutation significantly decreased ligand-binding efficiency and impaired ligand-induced signaling in trans, likely contributing to subtle pathological features beyond its neomorphic toxicity. Collectively, our mouse model demonstrates that vasoreactivity dysfunction precedes overt subcortical WM damage, while recapitulating dual vasculopathy of ischemic and hemorrhagic features. By identifying this physiological accuracy, our model provides a translational platform for mechanistic exploration and preclinical therapeutic development. 伴有皮层下梗死和白质脑病的常染色体显性遗传性脑动脉病（CADASIL）是一种由NOTCH3基因突变引起的遗传性小血管疾病，主要影响血管平滑肌细胞和周细胞。CADASIL变异通常涉及半胱氨酸改变性突变，这些突变破坏Notch3胞外域（Notch3ECD）的结构，导致血管壁周围颗粒状嗜锇物质（GOM）沉积，并引发后续病理变化。既往动物模型试图模拟CADASIL的血管和神经病理学特征，但在完全重现疾病谱方面成效有限。为弥补这一空白，我们生成了一种独立的Notch3 p.R545C CRISPR编辑敲入小鼠模型，模拟东亚人群中富集的人类p.R544C变异。Notch3(R545C)小鼠表现出复杂的神经功能缺陷，包括运动障碍、认知衰退和情绪紊乱，同时伴有动脉病的关键特征，如Notch3ECD聚集、GOM沉积和脑血管反应性受损。随后出现独特的血管病变谱，其特征为腔内微血栓形成、低灌注、血脑屏障破坏和散发性微出血。我们的数据支持一种由血管反应性失调驱动的血管损伤级联反应，导致随年龄增长的进行性皮层下白质（WM）变性和神经炎症。此外，我们的体外实验揭示，这种非典型突变显著降低了配体结合效率，并损害了反式配体诱导的信号传导，可能在其新形态毒性之外促成细微的病理特征。总体而言，我们的小鼠模型证明，血管反应性功能障碍先于明显的皮层下WM损伤，同时重现了缺血性和出血性特征的双重血管病变。通过识别这种生理准确性，我们的模型为机制探索和临床前治疗开发提供了一个转化平台。",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pubmed:43073414",
+      "title": "Molecular basis for DNA cleavage by the mini-RNA-guided endonuclease Casdelta-1.",
+      "subtitle": "",
+      "url": "/read_paper_agent/papers/pubmed/43073414/index.html",
+      "meta": [
+        "Yin, Sen; Yang, Zhijia; Li, Zhao; Zhu, Keli; Wang, Jingge; Ye, Feng; Sun, Panpan; Gao, Ang; Lai, Jinsheng; Zhu, Yalan",
+        "Nature communications",
+        "2026-11-24"
+      ],
+      "tags": [],
+      "summary": "该研究通过生化与冷冻电镜结构解析，揭示了迷你RNA引导核酸酶Casdelta-1的PAM识别、crRNA-DNA异源双链组装及RuvC介导的DNA切割分子机制，直接契合CRISPR切割机制与工具工程化核心课题。",
+      "abstract": "CRISPR-Cas adaptive immune systems are powerful and versatile tools for genome engineering. CRISPR-Casdelta-1 is a recently discovered, evolutionarily distinct endonuclease that enables versatile cross-kingdom genome editing under miniature RNA-guiding. In this study, we present a comprehensive biochemical and structural characterization of CRISPR-Casdelta-1. Biochemical analysis not only verifies that Casdelta-1 exhibits robust double-stranded DNA cleavage activity and target-dependent trans-cleavage activity, but also explores in depth its precise cleavage sites and substrate saturation. Furthermore, we determine a 3.04 A resolution cryo-EM structure of the Casdelta-1-crRNA-dsDNA ternary complex, which reveals the molecular basis of protospacer-adjacent motif (PAM) recognition, crRNA-DNA heteroduplex assembly, and RuvC domain-mediated DNA cleavage. Collectively, our study reveals the structural basis and evolutionary insights into Casdelta-1, advances the mechanistic understanding of type V CRISPR-Cas effectors, and offers opportunities for the rational design of CRISPR-Casdelta-1 as a versatile genome-editing tool. CRISPR-Cas适应性免疫系统是基因组工程中强大且多功能的工具。CRISPR-Casdelta-1是一种最近发现的、在进化上独特的核酸内切酶，能够在微型RNA引导下实现跨界的多功能基因组编辑。在本研究中，我们提供了CRISPR-Casdelta-1的全面生物化学和结构表征。生化分析不仅验证了Casdelta-1具有稳健的双链DNA切割活性和靶标依赖性反式切割活性，还深入探讨了其精确切割位点和底物饱和度。此外，我们确定了Casdelta-1-crRNA-dsDNA三元复合物的3.04 Å分辨率冷冻电镜结构，揭示了前间隔序列邻近基序（PAM）识别的分子基础、crRNA-DNA异源双链组装以及RuvC结构域介导的DNA切割机制。总体而言，我们的研究揭示了Casdelta-1的结构基础和进化见解，推进了对V型CRISPR-Cas效应物的机制理解，并为合理设计CRISPR-Casdelta-1作为多功能基因组编辑工具提供了机会。",
+      "date": "2026-11-24"
+    },
+    {
+      "id": "pubmed:43075133",
+      "title": "AI-driven strategies for Cas12 protein design and genome editing optimization.",
+      "subtitle": "",
+      "url": "/read_paper_agent/papers/pubmed/43075133/index.html",
+      "meta": [
+        "Li, Yang; Zhang, Chi; Meng, Fanli",
+        "Frontiers in plant science",
+        "2026-11-24"
+      ],
+      "tags": [],
+      "summary": "该综述总结AI在Cas12蛋白设计、编辑效率预测和脱靶评估中的应用，虽聚焦工具优化而非切割分子机制，但对象为CRISPR-Cas12且涉及蛋白工程化，对本课题有参考价值。",
+      "abstract": "The rise of the CRISPR-CAS system has greatly promoted the development of gene editing technology. Cas12, with its unique molecular characteristics, has become an important editing tool following Cas9. In recent years, artificial intelligence (AI) has been widely applied in Cas12-related research, ranging from protein structure optimization, target design to editing efficiency prediction and off-target risk assessment. AI has demonstrated great potential in enhancing system performance and discovering new mutants. Most of these models were trained and benchmarked in human cell lines, E. coli, or yeast, whereas only a subset of engineering strategies has been validated directly in plants, including soybean hairy roots, rice, and Populus. This mini-review summarizes the latest research progress of AI in the field of Cas12 protein optimization and functional prediction, discusses the opportunities and challenges in its application in plants, and provides new ideas for future AI-driven plant gene editing. CRISPR-CAS系统的兴起极大地推动了基因编辑技术的发展。Cas12凭借其独特的分子特性，成为继Cas9之后的重要编辑工具。近年来，人工智能（AI）在Cas12相关研究中得到广泛应用，涵盖蛋白质结构优化、靶点设计，直至编辑效率预测和脱靶风险评估。AI在提升系统性能和发现新突变体方面展现出巨大潜力。这些模型大多在人类细胞系、大肠杆菌或酵母中进行训练和基准测试，而仅有一小部分工程策略已在植物中直接验证，包括大豆毛状根、水稻和杨树。本迷你综述总结了AI在Cas12蛋白质优化和功能预测领域的最新研究进展，探讨了其在植物应用中面临的机遇与挑战，并为未来AI驱动的植物基因编辑提供了新思路。",
+      "date": "2026-11-24"
+    },
+    {
       "id": "pubmed:43060182",
       "title": "Inferring gene regulatory networks from single-cell perturbation data by optimizing causal reach of latent mediator dynamics.",
       "subtitle": "",

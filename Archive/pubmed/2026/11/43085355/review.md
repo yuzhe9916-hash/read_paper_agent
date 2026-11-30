@@ -1,0 +1,73 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as stated in the abstract; no methods, figures, or data are available for verification
+- **Shared manuscript claim summary** The authors report engineering the acyl-CoA binding pocket of human p300 histone acyltransferase to reduce cytotoxicity and tune acylation profiles when fused to dCas9. Two key variants are described: I1417N, which decreases cytotoxicity while preserving histone acetylation and gene activation, and I1395G, a crotonylation-biased variant that selectively deposits histone crotonylation and activates transcription at levels comparable to wild-type p300. The authors further claim that I1417N is less perturbative to the transcriptome and proteome, driven by favorable stability kinetics.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary materials provided
+- **Missing materials affecting confidence** All experimental details, including construct design, cell lines, delivery methods, genome-wide specificity assays, quantitative measurements, statistical analyses, and comparison datasets
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially interesting approach to mitigating effector-driven toxicity in CRISPR-based epi-editing through rational engineering of the p300 catalytic domain. The identification of a single point mutation that separates cytotoxicity from catalytic activity is conceptually appealing and could have practical utility. However, the abstract alone provides insufficient evidence to evaluate the robustness of the claims. Key questions regarding the magnitude of cytotoxicity reduction, the specificity of the crotonylation bias, the mechanistic basis of the stability kinetics claim, and the generalizability of the findings remain unanswered. The work is likely to interest the epi-editing and gene therapy communities, but the current evidence base is too limited to assess whether the claims are fully supported.
+- **Who would be interested in the results, and why** Researchers in CRISPR-based epigenome editing, chromatin biology, and gene therapy would be interested. The work addresses a recognized limitation of p300-based epi-editors, namely effector-driven toxicity, and offers a potential engineering solution. The crotonylation-biased variant may also interest those studying non-acetyl acylations and their transcriptional roles.
+- **Major strengths** The abstract addresses a relevant and under-explored problem in epi-editing, namely effector domain toxicity rather than gRNA off-targeting. The identification of a single residue that separates cytotoxicity from catalytic function is a conceptually clean result. The development of a crotonylation-biased variant suggests the approach may be generalizable to tuning substrate specificity, which is a valuable contribution if the data support it.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "I1417N decreases cytotoxicity related to exogenous p300 overexpression yet preserves dCas9-p300 mediated histone acetylation and gene activation"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract states that I1417N decreases cytotoxicity and preserves function, but no quantitative data are provided. The magnitude of cytotoxicity reduction, the assay used (e.g., cell viability, apoptosis, proliferation), the cell types tested, and the statistical significance are all unspecified. Similarly, "preserves" is undefined; it is unclear whether activity is fully retained, partially reduced, or enhanced relative to wild-type.
+  - **Why it matters** The central claim of the paper is that a single mutation can separate toxicity from function. Without quantitative comparison across multiple doses, time points, and cell types, it is impossible to assess whether this separation is meaningful or merely a modest shift in a narrow window.
+  - **Resolution test** Provide dose-response curves for cytotoxicity and on-target activity for wild-type p300 versus I1417N in at least two cell types, with statistical analysis and effect sizes.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "dCas9-p300 I1417N is less perturbative to the transcriptome and proteome of human cells, and that this behavior is driven by favorable stability kinetics"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The claim of reduced transcriptomic and proteomic perturbation is presented without any indication of the experimental design: number of replicates, depth of RNA-seq or mass spectrometry, number of differentially expressed genes or proteins, effect sizes, or how "perturbative" was defined. The mechanistic claim that this is "driven by favorable stability kinetics" is particularly underspecified. It is unclear what stability is being measured (protein stability, complex stability, catalytic turnover), what kinetic parameters were determined, and how these relate to the observed transcriptomic and proteomic outcomes.
+  - **Why it matters** The mechanistic explanation is a central part of the paper's contribution. If the stability kinetics claim is not rigorously supported, the paper reduces to a descriptive report of a useful mutation, which is a weaker contribution.
+  - **Resolution test** Provide the full transcriptomic and proteomic datasets with differential analysis, and present the stability kinetics data (e.g., thermal stability, degradation rates, binding kinetics) with a clear model linking these measurements to the observed cellular phenotypes.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "I1395G selectively deposits histone crotonylation and activates transcription from endogenous promoters at levels comparable to wild-type p300"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The claim of "selective" crotonylation deposition requires evidence that acetylation is not also deposited, or is deposited at substantially lower levels. The abstract does not specify how selectivity was measured, whether other acylations (e.g., propionylation, butyrylation) were examined, or what the quantitative ratio of crotonylation to acetylation is. The claim that transcriptional activation is "comparable to wild-type" also requires definition of the comparison window and the number of loci tested.
+  - **Why it matters** The utility of a crotonylation-biased variant depends on its selectivity. If the variant also deposits acetylation at meaningful levels, the claim of a "crotonylation-biased" tool is overstated, and the mechanistic interpretation is confounded.
+  - **Resolution test** Provide quantitative mass spectrometry data for multiple acylations at target loci, a clear definition of selectivity (e.g., crotonylation/acetylation ratio), and a comparison of transcriptional activation across a panel of endogenous loci with statistical analysis.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The term "epi-editor" is used without definition. While common in the field, the abstract should clarify whether this refers to dCas9-fused chromatin-modifying enzymes generally, or specifically to the p300 fusions described here.
+  - **Required correction** Define "epi-editor" at first use, or use a more specific term such as "dCas9-p300 fusion."
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Off-target activity
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract opens by stating that "off-target activity and cytotoxicity limit their utility," but the paper appears to address only cytotoxicity. No claim is made about off-target activity for the new variants.
+  - **Required correction** Either clarify that off-target activity is not addressed in this work, or add a statement about off-target effects if data exist.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Generalizability
+  - **Affected element** Scope of claims
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract states that the variants "enhance epi-editing capabilities," but it is unclear whether the findings are demonstrated in a single cell type or across multiple contexts.
+  - **Required correction** Specify the cell types and experimental contexts in which the variants were tested.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The abstract does not provide sufficient quantitative or mechanistic evidence to establish the central claims of toxicity separation, reduced perturbation, and crotonylation selectivity.
+- **Assessment against Nature-style criteria** Originality: the approach of engineering the p300 catalytic pocket to separate toxicity from function is a reasonable extension of existing work, though the concept of tuning effector domains is not entirely new. Scientific importance: the work addresses a practical limitation in epi-editing, which is relevant to the field, but the importance will depend on the magnitude of the reported effects and the generalizability of the approach. Interdisciplinary readership: the topic is of interest to chemical biologists, chromatin biologists, and gene therapy researchers, but the abstract does not currently frame the work in a way that would attract a broad readership. Technical soundness: cannot be assessed from the abstract alone; the claims require substantial experimental support that is not visible. Readability for nonspecialists: the abstract is reasonably clear but uses field-specific terms without definition, and the mechanistic claims are not explained in an accessible way.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents an interesting premise, but the claims are not verifiable without the underlying data. A full assessment requires the manuscript text, figures, and methods.
+
+## Risk / unsupported claims
+- The claim that I1417N "decreases cytotoxicity" is unsupported without quantitative data.
+- The claim that I1417N "preserves" histone acetylation and gene activation is unsupported without activity measurements.
+- The claim that I1417N is "less perturbative to the transcriptome and proteome" is unsupported without dataset details.
+- The claim that reduced perturbation is "driven by favorable stability kinetics" is unsupported and mechanistically underspecified.
+- The claim that I1395G "selectively deposits histone crotonylation" is unsupported without selectivity data.
+- The claim that I1395G activates transcription "at levels comparable to wild-type p300" is unsupported without quantitative comparison.
+- The general claim that the variants "enhance epi-editing capabilities" is an overstatement relative to the evidence presented in the abstract.

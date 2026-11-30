@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43090526",
+  "title": "Population Genetics-Informed Design and Deployment of Genetic Mosquito Control Strategies.",
+  "authors": "Hill, Eddie; Raban, Robyn; Marshall, John M; Lee, Yoosook; Akbari, Omar S",
+  "journal": "Insects",
+  "published_date": "2026-11-26",
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "score": 3,
+  "one_liner_zh": "该文综述群体基因组学在遗传蚊虫控制策略（含CRISPR基因驱动）设计部署中的应用，但聚焦生态与种群动态，未涉及Cas切割、交错断裂或碱基编辑的分子机制，仅边缘相关。",
+  "abstract": "Population genomics can improve the design, deployment, and monitoring of genetic mosquito control strategies by revealing how genetic variation, population structure, and movement influence intervention outcomes. Here, we present a decision-oriented framework for integrating population-genetic information into conventional sterile insect technique (SIT), female-specific release of insects carrying a dominant lethal (fsRIDL), CRISPR-based precision-guided SIT (pgSIT), homing gene drives, and Wolbachia-based population suppression and modification strategies. Although these approaches differ in their mechanisms and intended outcomes, their effectiveness can be influenced by population connectivity, immigration, and local ecological conditions. Additional constraints are intervention-specific, including functional resistance alleles that can compromise homing gene drives, mating competitiveness and sex-sorting requirements for incompatible insect technique (IIT), and reproductive compatibility, maternal transmission, and pathogen-blocking efficacy for Wolbachia population modification. We describe how population-genomic surveys, functional assays, movement measurements, contained experiments, and spatial modeling can guide target selection, release-stock preparation, deployment planning, and surveillance. Importantly, we distinguish demonstrated field outcomes, including mosquito suppression and reductions in dengue incidence following Wolbachia-based interventions, from gene-drive outcomes that remain limited to laboratory and contained studies. We emphasize that genomic data alone cannot establish biological compatibility, predict field efficacy, or demonstrate epidemiological benefit. Instead, population-genetic measurements should inform locally parameterized models, predefined performance endpoints, and testable decision criteria evaluated against independent observations. Integrating population genomics with intervention-specific validation and prospective monitoring provides a practical framework for translating genetic mosquito control technologies toward responsible field deployment.",
+  "abstract_zh": "群体基因组学可以通过揭示遗传变异、群体结构和迁移如何影响干预结果，来改进遗传蚊虫控制策略的设计、部署和监测。在此，我们提出一个面向决策的框架，将群体遗传信息整合到常规不育昆虫技术（SIT）、雌性特异性释放携带显性致死基因的昆虫（fsRIDL）、基于CRISPR的精准引导SIT（pgSIT）、归巢基因驱动，以及基于沃尔巴克氏体的种群抑制和改造策略中。尽管这些方法在机制和预期结果上有所不同，其有效性可能受到群体连通性、迁入和局部生态条件的影响。其他限制因干预措施而异，包括可能损害归巢基因驱动的功能性抗性等位基因、不相容昆虫技术（IIT）的交配竞争力和性别分选要求，以及沃尔巴克氏体种群改造的生殖兼容性、母系传递和病原体阻断效力。我们描述了群体基因组学调查、功能检测、迁移测量、受控实验和空间建模如何指导靶标选择、释放品系制备、部署规划和监测。重要的是，我们区分了已证实的现场结果，包括基于沃尔巴克氏体干预后的蚊虫抑制和登革热发病率降低，与仍限于实验室和受控研究的基因驱动结果。我们强调，仅靠基因组数据无法确立生物学兼容性、预测现场有效性或证明流行病学益处。相反，群体遗传测量应服务于局部参数化模型、预设性能终点，以及根据独立观测评估的可检验决策标准。将群体基因组学与干预特异性验证和前瞻性监测相结合，为将遗传蚊虫控制技术转化为负责任的现场部署提供了实用框架。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43090526/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43090526/",
+  "paper_page_path": "papers/pubmed/43090526/index.html"
+}

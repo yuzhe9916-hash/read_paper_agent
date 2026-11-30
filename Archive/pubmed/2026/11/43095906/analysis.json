@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43095906",
+  "title": "Androgen stimulation rapidly reorganizes temporal 3D genome and epigenome states to trigger AR-mediated transcription in prostate cancer.",
+  "authors": "Campbell, Elyssa M; Laven-Law, Geraldine; Jones, Alicia K; Challis, Dayna; Peters, Timothy J; Smith, Grady; Colino-Sanguino, Yolanda; Moulder, David; Du, Qian; Giles, Katherine A; Thomson, Daniel W; Stirzaker, Clare; Hickey, Theresa E; Valdes-Mora, Fatima; Khoury, Amanda; Clark, Susan J; Achinger-Kawecka, Joanna",
+  "journal": "Nucleic acids research",
+  "published_date": "2026-11-26",
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "score": 3,
+  "one_liner_zh": "该研究利用时间序列多组学分析雄激素刺激下AR介导的转录及3D基因组动态，虽涉及CRISPR介导的染色质接触抑制，但核心对象是AR转录调控而非CRISPR/碱基编辑/交错切割机制，仅方法上借用CRISPR工具，与本课题分子机制关联微弱。",
+  "abstract": "Androgen receptor (AR)-mediated transcription drives prostate cancer progression and remains a critical therapeutic target. AR activation by androgens triggers nuclear translocation, DNA binding at AR regulatory elements (AREs), and transcription initiation. This process involves co-factors such as FOXA1, epigenetic modifications, and three-dimensional (3D) chromatin interactions. However, the temporal coordination of these events during AR-mediated transcription remains poorly understood. Using a time-course androgen stimulation model in prostate cancer cells, we first integrated temporal multi-omics data within the MOFA+/MEFISTO framework, which identified three distinct temporal factors underlying AR-mediated transcriptional dynamics, and then used higher-resolution early time-course profiling to further explore the chromatin and transcriptional context of these temporal patterns. Our combined analyses revealed that rapid AR binding at gene promoters, as early as 5 min, is crucial for initiating nascent transcription of AR target genes. We found that H3K27 acetylation at flanking AREs, pre-marked by constitutive FOXA1 binding, occurs prior to AR recruitment. Additionally, androgen stimulation induced a temporal early shift in nascent transcription from MYC to AR target genes, associated with transient disruption of 3D chromatin interactions. Finally, we showed that CRISPR-mediated inhibition of AR-associated chromatin contacts suppresses distal linked target genes, demonstrating that dynamic genome architecture is functionally required for AR-driven transcription. Together these findings uncover the dynamic reorganization of 3D chromatin structure and transcription factor binding post-androgen stimulation, resulting in distinct temporal epigenomic states.",
+  "abstract_zh": "雄激素受体（AR）介导的转录驱动前列腺癌进展，并仍是关键的治疗靶点。雄激素激活AR触发核转位、在AR调控元件（AREs）上的DNA结合以及转录起始。该过程涉及FOXA1等辅助因子、表观遗传修饰以及三维（3D）染色质相互作用。然而，这些事件在AR介导的转录过程中的时间协调仍知之甚少。利用前列腺癌细胞中的时间序列雄激素刺激模型，我们首先在MOFA+/MEFISTO框架内整合了时间多组学数据，识别出三个不同的时间因子，这些因子支撑AR介导的转录动态，随后使用更高分辨率的时间早期谱分析进一步探索这些时间模式的染色质和转录背景。我们的综合分析揭示，AR在基因启动子上的快速结合（早在5分钟时）对启动AR靶基因的新生转录至关重要。我们发现，侧翼AREs上的H3K27乙酰化，由组成性FOXA1结合预先标记，发生在AR招募之前。此外，雄激素刺激诱导了新生转录从MYC到AR靶基因的时间早期转变，这与3D染色质相互作用的瞬时破坏相关。最后，我们证明CRISPR介导的AR相关染色质接触抑制可抑制远端连接的靶基因，表明动态基因组结构在功能上对AR驱动的转录是必需的。这些发现共同揭示了雄激素刺激后3D染色质结构和转录因子结合的动态重组，导致不同的时间表观基因组状态。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43095906/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43095906/",
+  "paper_page_path": "papers/pubmed/43095906/index.html"
+}

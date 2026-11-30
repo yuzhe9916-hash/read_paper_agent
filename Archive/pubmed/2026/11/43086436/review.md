@@ -1,0 +1,75 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as stated in the abstract; no methods, figures, or supplementary data were available for evaluation
+- **Shared manuscript claim summary** The authors report cryo-EM structures of the VchCAST holo integration complex, enabled by computational redesign of TnsA that enhanced integration activity ~100-fold without compromising specificity. They describe conformational licensing events across Cascade-TniQ, TnsC, and TnsA-TnsB, and propose a conserved mechanistic framework for RNA-guided transposition across CASTs.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary materials provided
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, methods section, supplementary information, statistical details, and structural validation data
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially significant advance in understanding CAST-mediated RNA-guided DNA integration, with a notable methodological innovation in computational protein design applied to cryo-EM structure determination. However, the evidence base available for review is limited to the abstract, which precludes rigorous evaluation of the structural claims, the functional data, and the generalizability of the proposed framework. The central claims are plausible and of high interest to the genome engineering and structural biology communities, but their validation requires access to the full data.
+- **Who would be interested in the results, and why** Researchers in genome engineering, CRISPR biology, structural biology, and protein design. The work addresses a long-standing gap in understanding type I-F3 CAST integration mechanisms, and the demonstration that computational redesign can enhance CAST activity has direct translational relevance for gene editing applications.
+- **Major strengths** The study addresses a clearly important and unresolved question in the field. The combination of cryo-EM with computational protein design is methodologically innovative and, if validated, represents a broadly applicable strategy. The claim of a conserved architectural framework across CASTs, if supported, would provide conceptual unification. The reported ~100-fold activity enhancement is a striking and practically valuable result.
+- **Major Concerns** 
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "Structural determination was enabled by zero-shot computational redesign of TnsA, which enhanced integration activity by nearly two orders of magnitude without compromising specificity."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract states that computational redesign of TnsA enhanced integration activity by ~100-fold, but no experimental details, quantification methods, or specificity assays are visible. The claim that specificity was "not compromised" requires rigorous off-target analysis that cannot be assessed from the abstract alone.
+  - **Why it matters** This is a central enabling claim for the entire study. If the activity enhancement or specificity preservation is not robustly demonstrated, the structural work and the broader conclusions rest on an unsupported foundation.
+  - **Resolution test** Provide the full functional characterization, including dose-response curves, on-target versus off-target integration assays, and statistical comparisons across multiple biological replicates.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Structural validation
+  - **Claim pointer** "The structure of the holo integration complex reveals the conformational licensing events that govern activation of the integration machinery at the on-target site."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract reports a holo integration complex structure but provides no information on resolution, map quality, model building statistics, or validation metrics. The conformational changes described across three components cannot be evaluated without seeing the structural comparisons and the associated uncertainty.
+  - **Why it matters** Cryo-EM structures of large multi-component complexes are prone to over-interpretation at limited resolution. The conformational licensing model depends critically on the quality of the density maps and the confidence in the assigned conformational states.
+  - **Resolution test** Provide resolution estimates, Fourier shell correlation curves, local resolution maps, and model validation statistics, along with clear depictions of the conformational differences with appropriate uncertainty quantification.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Generalizability
+  - **Claim pointer** "Comparison with existing CAST integration complex structures reveals conserved architectural features, suggesting a common molecular basis for RNA-guided transposition across CASTs."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The claim of a common molecular basis across CASTs is based on comparison with "existing" structures, but the abstract does not specify which CAST systems were compared, the extent of the conservation, or the criteria used to define "conserved architectural features."
+  - **Why it matters** This is a broad generalization with implications for the entire CAST field. If the comparison is limited to closely related systems, the claim of universality would be overstated.
+  - **Resolution test** Specify the CAST systems compared, provide structural alignments with quantitative measures of conservation, and discuss any divergent features that might limit the generality of the proposed framework.
+- **Minor Comments** 
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract
+  - **Issue** The term "licensing mechanisms" is used without definition. It is unclear whether this refers to a specific biochemical concept or is a descriptive term for the observed conformational gating.
+  - **Required correction** Define the term explicitly in the introduction or results, and use consistent terminology throughout.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Functional validation
+  - **Evidence pointer** Abstract
+  - **Issue** The abstract mentions "functional assays" but does not describe what these assays measure or how they relate to the structural findings.
+  - **Required correction** Briefly describe the nature of the functional assays in the abstract or ensure the full manuscript clearly links the structural states to functional outcomes.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Context
+  - **Affected element** Comparison to prior work
+  - **Evidence pointer** Abstract
+  - **Issue** The abstract states that the structural basis of type I-F3 CAST integration "has remained unclear," but does not acknowledge prior structural work on other CAST systems that may have partially addressed related questions.
+  - **Required correction** Provide a more nuanced statement of the prior knowledge gap, acknowledging relevant earlier structures and specifying what is genuinely new in this work.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The core claims of activity enhancement, structural mechanism, and cross-CAST conservation all require the full evidence base to be evaluated.
+- **Assessment against Nature-style criteria** 
+  - Originality: The combination of computational protein design with cryo-EM for CAST structure determination appears novel and potentially field-advancing. The proposed licensing framework, if validated, would be an original conceptual contribution.
+  - Scientific importance: The question of how CASTs achieve RNA-guided DNA integration is of fundamental importance to both basic biology and genome engineering. The work addresses a clear gap in the field.
+  - Interdisciplinary readership: The work bridges structural biology, protein engineering, and genome editing, and would appeal to a broad readership across these disciplines.
+  - Technical soundness: Cannot be assessed from the abstract alone. The structural and functional claims require rigorous validation that is not visible in the provided material.
+  - Readability for nonspecialists: The abstract is concise and accessible, though the term "licensing mechanisms" and the specific component names may be challenging for readers outside the field.
+- **Recommendation posture** Currently not established from the provided evidence. The claims are promising and potentially significant, but the abstract alone does not provide sufficient evidence to evaluate the technical soundness of the structural work, the robustness of the functional data, or the strength of the comparative analysis. A full review of the complete manuscript is required.
+
+## Risk / unsupported claims
+- The ~100-fold activity enhancement and preserved specificity of redesigned TnsA cannot be evaluated without functional data.
+- The conformational licensing model cannot be assessed without structural validation metrics and clear depictions of the conformational states.
+- The claim of a common molecular basis across CASTs is unsupported without specification of the compared systems and quantitative conservation analysis.
+- The statement that computational protein design is "a powerful strategy for engineering highly active CAST systems" is a general conclusion that requires broader evidence beyond a single system.

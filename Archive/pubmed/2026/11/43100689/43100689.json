@@ -1,0 +1,216 @@
+{
+  "identity": {
+    "pmid": "43100689",
+    "doi": "10.64898/2026.11.16.767080",
+    "title": "Human Endogenous Retrovirus K RNA triggers cytoplasmic TDP-43 aggregation by initiating pathological nuclear condensates."
+  },
+  "content": {
+    "abstract": "Cytoplasmic aggregation of the nuclear RNA-binding protein TDP-43 is a defining pathology of amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD) and is seen in many cases of Alzheimer's disease (AD), yet what initiates this process remains unknown. Here we identify an unexpected trigger: RNA from human endogenous retrovirus-K (HERV-K), an ancient retroviral element embedded in the human genome. Using CRISPR-engineered cells expressing Halo-tagged TDP-43 at endogenous levels, we show that HERV-K activation drives formation of cytoplasmic TDP-43 aggregates and functional loss of nuclear TDP-43, measured by aberrant cryptic exon inclusion. Surprisingly, cytoplasmic aggregation is preceded by the appearance of phosphorylated TDP-43 condensates in the nucleus, structures we term Pathological ERV-TDP-43-Associated Nuclear Spheres (PETANS). Live-cell imaging reveals that cytoplasmic inclusions originate directly from these nuclear bodies. This inverts the conventional model to suggest that pathological TDP-43 condensation begins in the nucleus, not the cytoplasm. Super-resolution imaging and structure-function mapping show that HERV-K RNA localizes within PETANS and drives their formation, with a minimal UG-rich non-coding element sufficient to induce the full cascade of nuclear and cytoplasmic pathology. Our findings establish an endogenous retroviral RNA as a direct molecular nucleator of TDP-43 proteinopathy.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Chang, Yung-Heng",
+        "Dubnau, Josh"
+      ],
+      "short_names": [
+        "Chang YH",
+        "Dubnau J"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-9459-0790",
+        "ORCID: 0000-0002-9285-7444"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Chang, Yung-Heng",
+        "short_name": "Chang YH",
+        "identifiers": [
+          "0000-0001-9459-0790"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Dubnau, Josh",
+        "short_name": "Dubnau J",
+        "identifiers": [
+          "0000-0002-9285-7444"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 17",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 11:30",
+    "fetched_at": "2026-11-30 09:58:37"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43100689",
+      "36810738",
+      "36930291",
+      "36482422",
+      "40157355",
+      "41614607",
+      "35083468",
+      "28332094",
+      "27445339",
+      "39391721",
+      "27226551",
+      "40157356",
+      "31495585",
+      "33065281",
+      "19938686",
+      "41875078",
+      "33692125",
+      "43088373",
+      "37431963",
+      "26197969",
+      "32878979",
+      "41460923",
+      "32586379",
+      "30853299",
+      "38443601",
+      "37454169",
+      "37450244",
+      "22993125",
+      "31605140",
+      "28549443",
+      "41804798",
+      "29562314",
+      "38175301",
+      "30826182",
+      "33097688",
+      "20047951",
+      "38366598",
+      "39114608",
+      "38111057",
+      "41188020",
+      "37720552",
+      "34118419",
+      "41727138",
+      "42803299",
+      "20472655",
+      "35787294",
+      "35197626",
+      "31633109",
+      "18434538",
+      "34290285",
+      "41292965",
+      "38311779",
+      "37864255",
+      "42135847",
+      "32343854",
+      "37849894",
+      "30824544",
+      "34972208",
+      "18305110",
+      "26510133",
+      "42780048",
+      "35274674",
+      "37569549",
+      "41668214",
+      "19383787",
+      "42178983",
+      "26516189",
+      "38723906",
+      "42983891",
+      "40654715",
+      "34115105",
+      "34378050",
+      "35790708",
+      "21206091",
+      "40454469",
+      "26723245",
+      "40661462",
+      "41993496",
+      "40012679",
+      "40581653",
+      "35007165",
+      "41549027",
+      "21450909",
+      "39756021",
+      "42068244",
+      "19164285",
+      "35231559",
+      "41727136",
+      "40826370",
+      "34390468",
+      "32827688",
+      "19515851",
+      "35801182",
+      "30100264",
+      "26231953",
+      "40583130",
+      "43101019",
+      "37000196",
+      "30239641",
+      "25635624"
+    ],
+    "review": [
+      "43100689",
+      "19938686",
+      "43088373",
+      "37450244",
+      "39114608",
+      "37720552",
+      "42135847",
+      "38723906",
+      "35790708",
+      "40012679",
+      "39756021"
+    ],
+    "pmc": [
+      "13803494"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43100689/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-2678",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.64898/2026.11.16.767080",
+        "provider": "Cold Spring Harbor Laboratory",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

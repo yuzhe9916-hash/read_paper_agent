@@ -1,0 +1,255 @@
+{
+  "identity": {
+    "pmid": "43098912",
+    "doi": "10.13345/j.cjb.260093",
+    "title": "[Functional characterization of aldehyde:ferredoxin oxidoreductases in Clostridium ljungdahlii]."
+  },
+  "content": {
+    "abstract": "To elucidate the functional division of aldehyde: ferredoxin oxidoreductase (AOR) isozymes in the ethanol synthesis of Clostridium ljungdahlii, we employed the CRISPR-Cas9 technology to construct single knockout mutants of aor1, aor2, and aor3 as well as the aor1/aor2 double knockout mutant. The functions of each AOR were systematically elucidated through fermentation experiments with CO as the sole carbon source, combined with quantitative real-time reverse transcription polymerase chain reaction (qRT-PCR) transcriptional analysis and protein structure prediction. The results showed that the three AORs exhibited a temporal synergistic effect during CO fermentation: AOR2 was the key enzyme dominating ethanol synthesis; AOR3 regulated the redox balance in the early stage of fermentation and partially compensated for the function of AOR2 in the middle and late stages; AOR1 might be involved in the regulation of reducing power by catalyzing the reverse reaction of AOR2. Structural analysis revealed that the tungsten cofactor of AOR1/AOR2 adapted to the strictly anaerobic environment, while the molybdenum cofactor of AOR3 endowed it with broader redox adaptability. This study clarifies the division and synergistic mechanism of AOR isozymes in the ethanol synthesis network and provides a theoretical basis for improving the ethanol yield from syngas fermentation through metabolic engineering of strains.",
+    "keywords": [
+      "CRISPR-Cas9",
+      "Clostridium ljungdahlii",
+      "aldehyde:ferredoxin oxidoreductase",
+      "syngas fermentation"
+    ],
+    "mesh_terms": [
+      "*Clostridium/genetics/enzymology/metabolism",
+      "*Ethanol/metabolism",
+      "Fermentation",
+      "*Aldehyde Oxidoreductases/genetics/metabolism",
+      "Carbon Monoxide/metabolism",
+      "Bacterial Proteins/genetics/metabolism",
+      "CRISPR-Cas Systems",
+      "Oxidation-Reduction",
+      "Isoenzymes/metabolism/genetics"
+    ],
+    "pub_types": [
+      "English Abstract",
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Shi, Yuanyuan",
+        "Zhang, Junzhe",
+        "Wen, Zhiqiong",
+        "Lai, Mingchi",
+        "Ma, Xiaoqing",
+        "Li, Fuli"
+      ],
+      "short_names": [
+        "Shi Y",
+        "Zhang J",
+        "Wen Z",
+        "Lai M",
+        "Ma X",
+        "Li F"
+      ],
+      "auids": [],
+      "affiliations": [
+        "College of Food Science and Engineering, Ocean University of China, Qingdao 266003, Shandong, China.",
+        "Shandong C1 Refinery Engineering Research Center, Qingdao New Energy Shandong Laboratory, Key Laboratory of Photoelectric Conversion and Utilization of Solar Energy, Qingdao Institute of Bioenergy and Bioprocess Technology, Chinese Academy of Sciences, Qingdao 266101, Shandong, China.",
+        "Shandong C1 Refinery Engineering Research Center, Qingdao New Energy Shandong Laboratory, Key Laboratory of Photoelectric Conversion and Utilization of Solar Energy, Qingdao Institute of Bioenergy and Bioprocess Technology, Chinese Academy of Sciences, Qingdao 266101, Shandong, China.",
+        "Shandong C1 Refinery Engineering Research Center, Qingdao New Energy Shandong Laboratory, Key Laboratory of Photoelectric Conversion and Utilization of Solar Energy, Qingdao Institute of Bioenergy and Bioprocess Technology, Chinese Academy of Sciences, Qingdao 266101, Shandong, China.",
+        "Shandong C1 Refinery Engineering Research Center, Qingdao New Energy Shandong Laboratory, Key Laboratory of Photoelectric Conversion and Utilization of Solar Energy, Qingdao Institute of Bioenergy and Bioprocess Technology, Chinese Academy of Sciences, Qingdao 266101, Shandong, China.",
+        "Shandong C1 Refinery Engineering Research Center, Qingdao New Energy Shandong Laboratory, Key Laboratory of Photoelectric Conversion and Utilization of Solar Energy, Qingdao Institute of Bioenergy and Bioprocess Technology, Chinese Academy of Sciences, Qingdao 266101, Shandong, China. maxq@qibebt.ac.cn.",
+        "Shandong C1 Refinery Engineering Research Center, Qingdao New Energy Shandong Laboratory, Key Laboratory of Photoelectric Conversion and Utilization of Solar Energy, Qingdao Institute of Bioenergy and Bioprocess Technology, Chinese Academy of Sciences, Qingdao 266101, Shandong, China. lifl@qibebt.ac.cn.",
+        "Shandong Energy Institute, Qingdao 266101, Shandong, China. lifl@qibebt.ac.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Shi, Yuanyuan",
+        "short_name": "Shi Y",
+        "identifiers": [],
+        "affiliations": [
+          "College of Food Science and Engineering, Ocean University of China, Qingdao 266003, Shandong, China.",
+          "Shandong C1 Refinery Engineering Research Center, Qingdao New Energy Shandong Laboratory, Key Laboratory of Photoelectric Conversion and Utilization of Solar Energy, Qingdao Institute of Bioenergy and Bioprocess Technology, Chinese Academy of Sciences, Qingdao 266101, Shandong, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Junzhe",
+        "short_name": "Zhang J",
+        "identifiers": [],
+        "affiliations": [
+          "Shandong C1 Refinery Engineering Research Center, Qingdao New Energy Shandong Laboratory, Key Laboratory of Photoelectric Conversion and Utilization of Solar Energy, Qingdao Institute of Bioenergy and Bioprocess Technology, Chinese Academy of Sciences, Qingdao 266101, Shandong, China."
+        ]
+      },
+      {
+        "full_name": "Wen, Zhiqiong",
+        "short_name": "Wen Z",
+        "identifiers": [],
+        "affiliations": [
+          "Shandong C1 Refinery Engineering Research Center, Qingdao New Energy Shandong Laboratory, Key Laboratory of Photoelectric Conversion and Utilization of Solar Energy, Qingdao Institute of Bioenergy and Bioprocess Technology, Chinese Academy of Sciences, Qingdao 266101, Shandong, China."
+        ]
+      },
+      {
+        "full_name": "Lai, Mingchi",
+        "short_name": "Lai M",
+        "identifiers": [],
+        "affiliations": [
+          "Shandong C1 Refinery Engineering Research Center, Qingdao New Energy Shandong Laboratory, Key Laboratory of Photoelectric Conversion and Utilization of Solar Energy, Qingdao Institute of Bioenergy and Bioprocess Technology, Chinese Academy of Sciences, Qingdao 266101, Shandong, China."
+        ]
+      },
+      {
+        "full_name": "Ma, Xiaoqing",
+        "short_name": "Ma X",
+        "identifiers": [],
+        "affiliations": [
+          "Shandong C1 Refinery Engineering Research Center, Qingdao New Energy Shandong Laboratory, Key Laboratory of Photoelectric Conversion and Utilization of Solar Energy, Qingdao Institute of Bioenergy and Bioprocess Technology, Chinese Academy of Sciences, Qingdao 266101, Shandong, China. maxq@qibebt.ac.cn."
+        ]
+      },
+      {
+        "full_name": "Li, Fuli",
+        "short_name": "Li F",
+        "identifiers": [],
+        "affiliations": [
+          "Shandong C1 Refinery Engineering Research Center, Qingdao New Energy Shandong Laboratory, Key Laboratory of Photoelectric Conversion and Utilization of Solar Energy, Qingdao Institute of Bioenergy and Bioprocess Technology, Chinese Academy of Sciences, Qingdao 266101, Shandong, China. lifl@qibebt.ac.cn.",
+          "Shandong Energy Institute, Qingdao 266101, Shandong, China. lifl@qibebt.ac.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Sheng wu gong cheng xue bao = Chinese journal of biotechnology"
+    ],
+    "journal_abbrev": [
+      "Sheng Wu Gong Cheng Xue Bao"
+    ],
+    "pub_date": "2026 Nov 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "English Abstract",
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 23:35",
+    "fetched_at": "2026-11-30 09:58:38"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43098912",
+      "40306342",
+      "42937366",
+      "32414802",
+      "41593344",
+      "42900441",
+      "34643446",
+      "29906505",
+      "26431975",
+      "25496952",
+      "27866253",
+      "41162695",
+      "26331212",
+      "27222467",
+      "36435417",
+      "31526005",
+      "40135905",
+      "38825826",
+      "26148714",
+      "27720802",
+      "29374033",
+      "22941272",
+      "34549587",
+      "40090495",
+      "22940807",
+      "35013405",
+      "30965197",
+      "33195125",
+      "28111249",
+      "27276212",
+      "35878811",
+      "28625981",
+      "29054870",
+      "23269825",
+      "41991089",
+      "34954142",
+      "27694237",
+      "21470845",
+      "27458439",
+      "9287167",
+      "28433187",
+      "23720212",
+      "22549584",
+      "32256473",
+      "37162365",
+      "28527885",
+      "24703605",
+      "32771714",
+      "24056499",
+      "25336453",
+      "42207018",
+      "32967909",
+      "25368184",
+      "33080205",
+      "31589889",
+      "26320708",
+      "26810079",
+      "39791878",
+      "11790753",
+      "31541665",
+      "25812815",
+      "42968439",
+      "33620084",
+      "7642503",
+      "26497628",
+      "28526793",
+      "23289641",
+      "40542735",
+      "23893107",
+      "4597459",
+      "28258147",
+      "27496775",
+      "26950756",
+      "26421736",
+      "20616070",
+      "27877166",
+      "32385078",
+      "30633974",
+      "21685168",
+      "40231752",
+      "27118055",
+      "3680181",
+      "32691533",
+      "30267585",
+      "33067194",
+      "32940909",
+      "39900122",
+      "24509933",
+      "4836256",
+      "26921183",
+      "23172270",
+      "25410829",
+      "7430065",
+      "28855713",
+      "38172811",
+      "26927418",
+      "32480247",
+      "20096574",
+      "8390467",
+      "37410136"
+    ],
+    "review": [
+      "43098912",
+      "31541665",
+      "32480247"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.13345/j.cjb.260093",
+        "provider": "Editorial Office of Sheng Wu Gong Cheng Xue Bao",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

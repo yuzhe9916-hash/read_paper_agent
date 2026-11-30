@@ -1,0 +1,325 @@
+{
+  "identity": {
+    "pmid": "43073414",
+    "doi": "10.1038/s41467-026-79084-6",
+    "title": "Molecular basis for DNA cleavage by the mini-RNA-guided endonuclease Casdelta-1."
+  },
+  "content": {
+    "abstract": "CRISPR-Cas adaptive immune systems are powerful and versatile tools for genome engineering. CRISPR-Casdelta-1 is a recently discovered, evolutionarily distinct endonuclease that enables versatile cross-kingdom genome editing under miniature RNA-guiding. In this study, we present a comprehensive biochemical and structural characterization of CRISPR-Casdelta-1. Biochemical analysis not only verifies that Casdelta-1 exhibits robust double-stranded DNA cleavage activity and target-dependent trans-cleavage activity, but also explores in depth its precise cleavage sites and substrate saturation. Furthermore, we determine a 3.04 A resolution cryo-EM structure of the Casdelta-1-crRNA-dsDNA ternary complex, which reveals the molecular basis of protospacer-adjacent motif (PAM) recognition, crRNA-DNA heteroduplex assembly, and RuvC domain-mediated DNA cleavage. Collectively, our study reveals the structural basis and evolutionary insights into Casdelta-1, advances the mechanistic understanding of type V CRISPR-Cas effectors, and offers opportunities for the rational design of CRISPR-Casdelta-1 as a versatile genome-editing tool.",
+    "keywords": [],
+    "mesh_terms": [
+      "*DNA Cleavage",
+      "*RNA, Guide, CRISPR-Cas Systems/metabolism/genetics/chemistry",
+      "*CRISPR-Cas Systems/genetics",
+      "*DNA/metabolism/chemistry",
+      "Cryoelectron Microscopy",
+      "*Endonucleases/metabolism/chemistry/genetics",
+      "*CRISPR-Associated Proteins/metabolism/chemistry/genetics",
+      "Models, Molecular",
+      "*Bacterial Proteins/metabolism/genetics/chemistry"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Yin, Sen",
+        "Yang, Zhijia",
+        "Li, Zhao",
+        "Zhu, Keli",
+        "Wang, Jingge",
+        "Ye, Feng",
+        "Sun, Panpan",
+        "Gao, Ang",
+        "Lai, Jinsheng",
+        "Zhu, Yalan"
+      ],
+      "short_names": [
+        "Yin S",
+        "Yang Z",
+        "Li Z",
+        "Zhu K",
+        "Wang J",
+        "Ye F",
+        "Sun P",
+        "Gao A",
+        "Lai J",
+        "Zhu Y"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-5931-478X",
+        "ORCID: 0000-0001-8834-9781",
+        "ORCID: 0000-0001-9202-9641"
+      ],
+      "affiliations": [
+        "School of Life Science, Beijing Institute of Technology, Beijing, China.",
+        "State Key Laboratory of Maize Bio-breeding, China Agricultural University, Beijing, China.",
+        "School of Life Science, Beijing Institute of Technology, Beijing, China.",
+        "School of Life Science, Beijing Institute of Technology, Beijing, China.",
+        "School of Life Science, Beijing Institute of Technology, Beijing, China.",
+        "School of Life Science, Beijing Institute of Technology, Beijing, China.",
+        "State Key Laboratory of Biomacromolecules, Institute of Biophysics, Chinese Academy of Sciences, Beijing, China.",
+        "University of Chinese Academy of Sciences, Beijing, China.",
+        "School of Life Science, Beijing Institute of Technology, Beijing, China. ang.gao@bit.edu.cn.",
+        "Science and Technology Innovation Center, Shandong First Medical University & Shandong Academy of Medical Sciences, Jinan, China. ang.gao@bit.edu.cn.",
+        "State Key Laboratory of Maize Bio-breeding, China Agricultural University, Beijing, China. jlai@cau.edu.cn.",
+        "School of Life Science, Beijing Institute of Technology, Beijing, China. zhuyalan@bit.edu.cn.",
+        "Advanced Technology Research Institute, Beijing Institute of Technology, Jinan, China. zhuyalan@bit.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Yin, Sen",
+        "short_name": "Yin S",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Science, Beijing Institute of Technology, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Zhijia",
+        "short_name": "Yang Z",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Maize Bio-breeding, China Agricultural University, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Li, Zhao",
+        "short_name": "Li Z",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Science, Beijing Institute of Technology, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Zhu, Keli",
+        "short_name": "Zhu K",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Science, Beijing Institute of Technology, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Jingge",
+        "short_name": "Wang J",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Science, Beijing Institute of Technology, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Ye, Feng",
+        "short_name": "Ye F",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Science, Beijing Institute of Technology, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Sun, Panpan",
+        "short_name": "Sun P",
+        "identifiers": [
+          "0000-0002-5931-478X"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Biomacromolecules, Institute of Biophysics, Chinese Academy of Sciences, Beijing, China.",
+          "University of Chinese Academy of Sciences, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Gao, Ang",
+        "short_name": "Gao A",
+        "identifiers": [
+          "0000-0001-8834-9781"
+        ],
+        "affiliations": [
+          "School of Life Science, Beijing Institute of Technology, Beijing, China. ang.gao@bit.edu.cn.",
+          "Science and Technology Innovation Center, Shandong First Medical University & Shandong Academy of Medical Sciences, Jinan, China. ang.gao@bit.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Lai, Jinsheng",
+        "short_name": "Lai J",
+        "identifiers": [
+          "0000-0001-9202-9641"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Maize Bio-breeding, China Agricultural University, Beijing, China. jlai@cau.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Zhu, Yalan",
+        "short_name": "Zhu Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Science, Beijing Institute of Technology, Beijing, China. zhuyalan@bit.edu.cn.",
+          "Advanced Technology Research Institute, Beijing Institute of Technology, Jinan, China. zhuyalan@bit.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature communications"
+    ],
+    "journal_abbrev": [
+      "Nat Commun"
+    ],
+    "pub_date": "2026 Oct 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 05:33",
+    "fetched_at": "2026-11-30 09:58:38"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43073414",
+      "41428733",
+      "28602637",
+      "28781234",
+      "28431230",
+      "40473912",
+      "28781236",
+      "26524520",
+      "37020030",
+      "28695850",
+      "29123204",
+      "30639240",
+      "27989439",
+      "33472057",
+      "33333018",
+      "34108490",
+      "29735714",
+      "35366394",
+      "27936513",
+      "41495894",
+      "34294706",
+      "40790018",
+      "27096362",
+      "28562584",
+      "28306506",
+      "40966510",
+      "39698811",
+      "37460897",
+      "39904990",
+      "39530229",
+      "30872121",
+      "40121070",
+      "26068752",
+      "33764415",
+      "28277645",
+      "32895556",
+      "27114038",
+      "40372912",
+      "40334424",
+      "25373540",
+      "41834254",
+      "40595633",
+      "40217120",
+      "28985502",
+      "36321657",
+      "40075056",
+      "28448066",
+      "28375731",
+      "39111310",
+      "40222509",
+      "27588603",
+      "38955179",
+      "25274302",
+      "42717063",
+      "28764328",
+      "39143216",
+      "30718774",
+      "37380027",
+      "26875867",
+      "26990991",
+      "34450043",
+      "42045650",
+      "36427491",
+      "34853172",
+      "41135510",
+      "39171866",
+      "41851507",
+      "35617371",
+      "30503773",
+      "34951457",
+      "32687187",
+      "40539514",
+      "27145843",
+      "41402624",
+      "36682874",
+      "24476820",
+      "31872209",
+      "39003282",
+      "40754777",
+      "28595896",
+      "42749264",
+      "29449511",
+      "29746102",
+      "41617991",
+      "28985564",
+      "27371591",
+      "36190192",
+      "27340770",
+      "30503205",
+      "27096363",
+      "25398333",
+      "28344037",
+      "38994558",
+      "41761908",
+      "27874072",
+      "25079318",
+      "41781609",
+      "31467167",
+      "24256227",
+      "26545076"
+    ],
+    "review": [
+      "43073414",
+      "28985502",
+      "28375731",
+      "42045650",
+      "27145843",
+      "31872209",
+      "27340770",
+      "28344037"
+    ],
+    "pmc": [
+      "13793617"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41467-026-79084-6",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43073414/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3445",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

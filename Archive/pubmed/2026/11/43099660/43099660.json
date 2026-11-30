@@ -1,0 +1,360 @@
+{
+  "identity": {
+    "pmid": "43099660",
+    "doi": "10.1186/s13046-026-03819-y",
+    "title": "Inhibition of BRN2 in melanoma reverses anoikis resistance and sensitizes cells to killing by vemurafenib."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Anoikis is an apoptotic cell death program triggered upon detachment from surrounding extracellular structures. The ability to evade cell death by anoikis in the presence of apoptosis-inducing stimuli is necessary for the formation of malignant tumors and progression to metastasis. Our findings indicate that the BRN2 (POU3F2) transcription factor is associated with anoikis resistance in melanoma cells. However, the downstream BRN2 signaling cascade driving anoikis resistance remains unknown. METHODS: We utilized genome-wide CRISPR screens to validate BRN2 as a driver of anoikis resistance. Small molecule inhibitors targeting the BRN2 protein were employed as probes for quantitative mass spectrometry analysis, and the functional implication of BRN2 inhibition on cell survival, apoptosis and mitochondrial structure and function assessed in vitro experiments. RESULTS: Inhibition of BRN2 with small molecules in melanoma cell lines with acquired anoikis resistance resensitized to death by anoikis in ultra-low attachment conditions. Our quantitative mass spectrometry analysis revealed that BRN2 functionally impacts mitochondrial activity, whereby probes designed to inhibit BRN2 induced apoptosis and mitochondrial fragmentation through increased oxidative phosphorylation and AIFM2 expression. BRN2 inhibition additionally sensitized cells to BRAF-targeted therapy. CONCLUSIONS: Our study validated the role of BRN2 in anoikis resistance and identified that BRN2 drives anoikis resistance by promoting mitochondrial dysfunction. For the first time in melanoma models, small molecule inhibitors against BRN2 were demonstrated to reverse anoikis resistance and sensitize cells to BRAF-targeted therapy. Inhibition of BRN2 may prevent the seeding of metastatic disease by reversing anoikis resistance.",
+    "keywords": [
+      "Anoikis resistance",
+      "BRN2",
+      "Melanoma",
+      "Mitochondria",
+      "Targeted therapy"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Anoikis/drug effects",
+      "*Melanoma/drug therapy/pathology/genetics/metabolism",
+      "Cell Line, Tumor",
+      "*Vemurafenib/pharmacology",
+      "Mitochondria/metabolism/drug effects",
+      "Drug Resistance, Neoplasm",
+      "Apoptosis/drug effects",
+      "Homeodomain Proteins",
+      "POU Domain Factors"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Neuendorf, Hannah M",
+        "He, Xie",
+        "Adams, Mark N",
+        "Chow, Sharon",
+        "Tran, Khoa A",
+        "Smith, Aaron G",
+        "Bernhardt, Paul V",
+        "Williams, Craig M",
+        "Simmons, Jacinta L",
+        "Boyle, Glen M"
+      ],
+      "short_names": [
+        "Neuendorf HM",
+        "He X",
+        "Adams MN",
+        "Chow S",
+        "Tran KA",
+        "Smith AG",
+        "Bernhardt PV",
+        "Williams CM",
+        "Simmons JL",
+        "Boyle GM"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-5238-5529",
+        "ORCID: 0000-0003-1906-5018",
+        "ORCID: 0000-0001-8193-3504",
+        "ORCID: 0000-0001-7376-5061",
+        "ORCID: 0000-0003-2937-1713",
+        "ORCID: 0000-0001-6839-1763",
+        "ORCID: 0000-0002-3834-7398",
+        "ORCID: 0000-0002-9311-1046",
+        "ORCID: 0000-0002-1385-529X"
+      ],
+      "affiliations": [
+        "Cancer Drug Mechanisms Group, Cancer Research Department, QIMR Berghofer, Brisbane, QLD, Australia.",
+        "School of Biomedical Sciences, Faculty of Health, Queensland University of Technology, Brisbane, QLD, Australia.",
+        "Huntsman Cancer Institute, University of Utah, Salt Lake City, Utah, USA.",
+        "School of Chemistry and Molecular Biosciences, Faculty of Science, University of Queensland, Brisbane, QLD, Australia.",
+        "School of Biomedical Sciences, Faculty of Health, Queensland University of Technology, Brisbane, QLD, Australia.",
+        "Centre for Genomics and Personalised Health, School of Biomedical Sciences, Faculty of Health, Queensland University of Technology, Brisbane, QLD, Australia.",
+        "School of Chemistry and Molecular Biosciences, Faculty of Science, University of Queensland, Brisbane, QLD, Australia.",
+        "School of Biomedical Sciences, Faculty of Health, Queensland University of Technology, Brisbane, QLD, Australia.",
+        "Medical Genomics Group, Cancer Research Department, QIMR Berghofer, Brisbane, QLD, Australia.",
+        "School of Biomedical Sciences, Faculty of Health, Queensland University of Technology, Brisbane, QLD, Australia.",
+        "School of Chemistry and Molecular Biosciences, Faculty of Science, University of Queensland, Brisbane, QLD, Australia.",
+        "School of Chemistry and Molecular Biosciences, Faculty of Science, University of Queensland, Brisbane, QLD, Australia.",
+        "Cancer Drug Mechanisms Group, Cancer Research Department, QIMR Berghofer, Brisbane, QLD, Australia.",
+        "School of Biomedical Sciences, Faculty of Health, Queensland University of Technology, Brisbane, QLD, Australia.",
+        "School of Biomedical Sciences, Faculty of Health, Medicine and Behavioral Sciences, University of Queensland, Brisbane, QLD, Australia.",
+        "Cancer Drug Mechanisms Group, Cancer Research Department, QIMR Berghofer, Brisbane, QLD, Australia. Glen.Boyle@qimrb.edu.au.",
+        "School of Biomedical Sciences, Faculty of Health, Queensland University of Technology, Brisbane, QLD, Australia. Glen.Boyle@qimrb.edu.au.",
+        "School of Biomedical Sciences, Faculty of Health, Medicine and Behavioral Sciences, University of Queensland, Brisbane, QLD, Australia. Glen.Boyle@qimrb.edu.au."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Neuendorf, Hannah M",
+        "short_name": "Neuendorf HM",
+        "identifiers": [
+          "0000-0001-5238-5529"
+        ],
+        "affiliations": [
+          "Cancer Drug Mechanisms Group, Cancer Research Department, QIMR Berghofer, Brisbane, QLD, Australia.",
+          "School of Biomedical Sciences, Faculty of Health, Queensland University of Technology, Brisbane, QLD, Australia.",
+          "Huntsman Cancer Institute, University of Utah, Salt Lake City, Utah, USA."
+        ]
+      },
+      {
+        "full_name": "He, Xie",
+        "short_name": "He X",
+        "identifiers": [],
+        "affiliations": [
+          "School of Chemistry and Molecular Biosciences, Faculty of Science, University of Queensland, Brisbane, QLD, Australia."
+        ]
+      },
+      {
+        "full_name": "Adams, Mark N",
+        "short_name": "Adams MN",
+        "identifiers": [
+          "0000-0003-1906-5018"
+        ],
+        "affiliations": [
+          "School of Biomedical Sciences, Faculty of Health, Queensland University of Technology, Brisbane, QLD, Australia.",
+          "Centre for Genomics and Personalised Health, School of Biomedical Sciences, Faculty of Health, Queensland University of Technology, Brisbane, QLD, Australia."
+        ]
+      },
+      {
+        "full_name": "Chow, Sharon",
+        "short_name": "Chow S",
+        "identifiers": [
+          "0000-0001-8193-3504"
+        ],
+        "affiliations": [
+          "School of Chemistry and Molecular Biosciences, Faculty of Science, University of Queensland, Brisbane, QLD, Australia."
+        ]
+      },
+      {
+        "full_name": "Tran, Khoa A",
+        "short_name": "Tran KA",
+        "identifiers": [
+          "0000-0001-7376-5061"
+        ],
+        "affiliations": [
+          "School of Biomedical Sciences, Faculty of Health, Queensland University of Technology, Brisbane, QLD, Australia.",
+          "Medical Genomics Group, Cancer Research Department, QIMR Berghofer, Brisbane, QLD, Australia."
+        ]
+      },
+      {
+        "full_name": "Smith, Aaron G",
+        "short_name": "Smith AG",
+        "identifiers": [
+          "0000-0003-2937-1713"
+        ],
+        "affiliations": [
+          "School of Biomedical Sciences, Faculty of Health, Queensland University of Technology, Brisbane, QLD, Australia."
+        ]
+      },
+      {
+        "full_name": "Bernhardt, Paul V",
+        "short_name": "Bernhardt PV",
+        "identifiers": [
+          "0000-0001-6839-1763"
+        ],
+        "affiliations": [
+          "School of Chemistry and Molecular Biosciences, Faculty of Science, University of Queensland, Brisbane, QLD, Australia."
+        ]
+      },
+      {
+        "full_name": "Williams, Craig M",
+        "short_name": "Williams CM",
+        "identifiers": [
+          "0000-0002-3834-7398"
+        ],
+        "affiliations": [
+          "School of Chemistry and Molecular Biosciences, Faculty of Science, University of Queensland, Brisbane, QLD, Australia."
+        ]
+      },
+      {
+        "full_name": "Simmons, Jacinta L",
+        "short_name": "Simmons JL",
+        "identifiers": [
+          "0000-0002-9311-1046"
+        ],
+        "affiliations": [
+          "Cancer Drug Mechanisms Group, Cancer Research Department, QIMR Berghofer, Brisbane, QLD, Australia.",
+          "School of Biomedical Sciences, Faculty of Health, Queensland University of Technology, Brisbane, QLD, Australia.",
+          "School of Biomedical Sciences, Faculty of Health, Medicine and Behavioral Sciences, University of Queensland, Brisbane, QLD, Australia."
+        ]
+      },
+      {
+        "full_name": "Boyle, Glen M",
+        "short_name": "Boyle GM",
+        "identifiers": [
+          "0000-0002-1385-529X"
+        ],
+        "affiliations": [
+          "Cancer Drug Mechanisms Group, Cancer Research Department, QIMR Berghofer, Brisbane, QLD, Australia. Glen.Boyle@qimrb.edu.au.",
+          "School of Biomedical Sciences, Faculty of Health, Queensland University of Technology, Brisbane, QLD, Australia. Glen.Boyle@qimrb.edu.au.",
+          "School of Biomedical Sciences, Faculty of Health, Medicine and Behavioral Sciences, University of Queensland, Brisbane, QLD, Australia. Glen.Boyle@qimrb.edu.au."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of experimental & clinical cancer research : CR"
+    ],
+    "journal_abbrev": [
+      "J Exp Clin Cancer Res"
+    ],
+    "pub_date": "2026 Sep 5",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 05:38",
+    "fetched_at": "2026-11-30 09:58:37"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43099660",
+      "32632141",
+      "38965534",
+      "40141318",
+      "29048432",
+      "30417795",
+      "42215124",
+      "22351686",
+      "30804224",
+      "31819183",
+      "32034077",
+      "40592836",
+      "22277029",
+      "30890564",
+      "36858850",
+      "23522389",
+      "41872271",
+      "28883623",
+      "40601014",
+      "24161908",
+      "26462148",
+      "41198656",
+      "26790143",
+      "31672130",
+      "21435193",
+      "34140478",
+      "31211467",
+      "39884005",
+      "32820016",
+      "31348978",
+      "40545870",
+      "33307801",
+      "31578454",
+      "41213009",
+      "40425334",
+      "41751773",
+      "19293189",
+      "32863956",
+      "24398428",
+      "22194965",
+      "38797153",
+      "30611716",
+      "41405996",
+      "34958806",
+      "35648318",
+      "30010109",
+      "23362240",
+      "26098773",
+      "38755661",
+      "29990501",
+      "18923447",
+      "27169980",
+      "37985430",
+      "23069940",
+      "16489094",
+      "20689758",
+      "31115969",
+      "26497853",
+      "26633318",
+      "23242808",
+      "30971321",
+      "27107220",
+      "40459703",
+      "32555626",
+      "23087082",
+      "34087780",
+      "38778340",
+      "34315564",
+      "26387540",
+      "31514305",
+      "25063807",
+      "31936151",
+      "25216522",
+      "28738256",
+      "32912923",
+      "21803746",
+      "39788129",
+      "29074620",
+      "40684498",
+      "23589174",
+      "32085796",
+      "41802101",
+      "38723526",
+      "20337985",
+      "29929490",
+      "39574163",
+      "39175042",
+      "24608435",
+      "36768289",
+      "23569304",
+      "25349308",
+      "34994998",
+      "21358674",
+      "24023633",
+      "28684402",
+      "30482852",
+      "28067893",
+      "28500236",
+      "28052651",
+      "26684239"
+    ],
+    "review": [
+      "43099660"
+    ],
+    "pmc": [
+      "13810967"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://jeccr.biomedcentral.com/articles/10.1186/s13046-026-03819-y",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://medlineplus.gov/melanoma.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Melanoma"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43099660/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-BRAF-6",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

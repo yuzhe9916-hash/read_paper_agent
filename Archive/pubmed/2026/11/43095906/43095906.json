@@ -1,0 +1,445 @@
+{
+  "identity": {
+    "pmid": "43095906",
+    "doi": "10.1093/nar/gkag1197",
+    "title": "Androgen stimulation rapidly reorganizes temporal 3D genome and epigenome states to trigger AR-mediated transcription in prostate cancer."
+  },
+  "content": {
+    "abstract": "Androgen receptor (AR)-mediated transcription drives prostate cancer progression and remains a critical therapeutic target. AR activation by androgens triggers nuclear translocation, DNA binding at AR regulatory elements (AREs), and transcription initiation. This process involves co-factors such as FOXA1, epigenetic modifications, and three-dimensional (3D) chromatin interactions. However, the temporal coordination of these events during AR-mediated transcription remains poorly understood. Using a time-course androgen stimulation model in prostate cancer cells, we first integrated temporal multi-omics data within the MOFA+/MEFISTO framework, which identified three distinct temporal factors underlying AR-mediated transcriptional dynamics, and then used higher-resolution early time-course profiling to further explore the chromatin and transcriptional context of these temporal patterns. Our combined analyses revealed that rapid AR binding at gene promoters, as early as 5 min, is crucial for initiating nascent transcription of AR target genes. We found that H3K27 acetylation at flanking AREs, pre-marked by constitutive FOXA1 binding, occurs prior to AR recruitment. Additionally, androgen stimulation induced a temporal early shift in nascent transcription from MYC to AR target genes, associated with transient disruption of 3D chromatin interactions. Finally, we showed that CRISPR-mediated inhibition of AR-associated chromatin contacts suppresses distal linked target genes, demonstrating that dynamic genome architecture is functionally required for AR-driven transcription. Together these findings uncover the dynamic reorganization of 3D chromatin structure and transcription factor binding post-androgen stimulation, resulting in distinct temporal epigenomic states.",
+    "keywords": [],
+    "mesh_terms": [
+      "Humans",
+      "Male",
+      "*Prostatic Neoplasms/genetics/metabolism/pathology",
+      "*Receptors, Androgen/metabolism/genetics",
+      "Hepatocyte Nuclear Factor 3-alpha/metabolism/genetics",
+      "*Transcription, Genetic/drug effects",
+      "Chromatin/metabolism/genetics",
+      "Gene Expression Regulation, Neoplastic/drug effects",
+      "Histones/metabolism",
+      "*Androgens/pharmacology",
+      "Cell Line, Tumor",
+      "*Epigenome/drug effects",
+      "Promoter Regions, Genetic",
+      "Epigenesis, Genetic",
+      "Acetylation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Campbell, Elyssa M",
+        "Laven-Law, Geraldine",
+        "Jones, Alicia K",
+        "Challis, Dayna",
+        "Peters, Timothy J",
+        "Smith, Grady",
+        "Colino-Sanguino, Yolanda",
+        "Moulder, David",
+        "Du, Qian",
+        "Giles, Katherine A",
+        "Thomson, Daniel W",
+        "Stirzaker, Clare",
+        "Hickey, Theresa E",
+        "Valdes-Mora, Fatima",
+        "Khoury, Amanda",
+        "Clark, Susan J",
+        "Achinger-Kawecka, Joanna"
+      ],
+      "short_names": [
+        "Campbell EM",
+        "Laven-Law G",
+        "Jones AK",
+        "Challis D",
+        "Peters TJ",
+        "Smith G",
+        "Colino-Sanguino Y",
+        "Moulder D",
+        "Du Q",
+        "Giles KA",
+        "Thomson DW",
+        "Stirzaker C",
+        "Hickey TE",
+        "Valdes-Mora F",
+        "Khoury A",
+        "Clark SJ",
+        "Achinger-Kawecka J"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-9198-7290",
+        "ORCID: 0009-0006-7858-3412",
+        "ORCID: 0000-0003-3690-5293",
+        "ORCID: 0000-0001-5909-5452",
+        "ORCID: 0000-0002-2752-730X",
+        "ORCID: 0000-0001-7490-0114",
+        "ORCID: 0000-0001-5925-5030",
+        "ORCID: 0000-0002-2902-9371"
+      ],
+      "affiliations": [
+        "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia.",
+        "School of Clinical Medicine, Faculty of Medicine and Health, University of New South Wales, Sydney,2010 New South Wales, Australia.",
+        "South Australian Immunogenomics Cancer Institute (SAiGENCI), College of Health, Adelaide University, Adelaide,5005 South Australia, Australia.",
+        "Dame Roma Mitchell Cancer Research Laboratories, College of Health, Adelaide University, Adelaide,5005 South Australia, Australia.",
+        "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia.",
+        "School of Clinical Medicine, Faculty of Medicine and Health, University of New South Wales, Sydney,2010 New South Wales, Australia.",
+        "South Australian Immunogenomics Cancer Institute (SAiGENCI), College of Health, Adelaide University, Adelaide,5005 South Australia, Australia.",
+        "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia.",
+        "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia.",
+        "School of Clinical Medicine, Faculty of Medicine and Health, University of New South Wales, Sydney,2010 New South Wales, Australia.",
+        "Therapeutic Discovery Theme, Children's Cancer Institute, Sydney,2031 New South Wales, Australia.",
+        "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia.",
+        "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia.",
+        "School of Clinical Medicine, Faculty of Medicine and Health, University of New South Wales, Sydney,2010 New South Wales, Australia.",
+        "Genome Integrity Unit, Children's Medical Research Institute, University of Sydney, Westmead,2145 New South Wales, Australia.",
+        "South Australian Immunogenomics Cancer Institute (SAiGENCI), College of Health, Adelaide University, Adelaide,5005 South Australia, Australia.",
+        "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia.",
+        "School of Clinical Medicine, Faculty of Medicine and Health, University of New South Wales, Sydney,2010 New South Wales, Australia.",
+        "Dame Roma Mitchell Cancer Research Laboratories, College of Health, Adelaide University, Adelaide,5005 South Australia, Australia.",
+        "School of Clinical Medicine, Faculty of Medicine and Health, University of New South Wales, Sydney,2010 New South Wales, Australia.",
+        "Therapeutic Discovery Theme, Children's Cancer Institute, Sydney,2031 New South Wales, Australia.",
+        "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia.",
+        "School of Clinical Medicine, Faculty of Medicine and Health, University of New South Wales, Sydney,2010 New South Wales, Australia.",
+        "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia.",
+        "School of Clinical Medicine, Faculty of Medicine and Health, University of New South Wales, Sydney,2010 New South Wales, Australia.",
+        "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia.",
+        "School of Clinical Medicine, Faculty of Medicine and Health, University of New South Wales, Sydney,2010 New South Wales, Australia.",
+        "South Australian Immunogenomics Cancer Institute (SAiGENCI), College of Health, Adelaide University, Adelaide,5005 South Australia, Australia."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Campbell, Elyssa M",
+        "short_name": "Campbell EM",
+        "identifiers": [
+          "0000-0001-9198-7290"
+        ],
+        "affiliations": [
+          "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia.",
+          "School of Clinical Medicine, Faculty of Medicine and Health, University of New South Wales, Sydney,2010 New South Wales, Australia."
+        ]
+      },
+      {
+        "full_name": "Laven-Law, Geraldine",
+        "short_name": "Laven-Law G",
+        "identifiers": [],
+        "affiliations": [
+          "South Australian Immunogenomics Cancer Institute (SAiGENCI), College of Health, Adelaide University, Adelaide,5005 South Australia, Australia.",
+          "Dame Roma Mitchell Cancer Research Laboratories, College of Health, Adelaide University, Adelaide,5005 South Australia, Australia."
+        ]
+      },
+      {
+        "full_name": "Jones, Alicia K",
+        "short_name": "Jones AK",
+        "identifiers": [
+          "0009-0006-7858-3412"
+        ],
+        "affiliations": [
+          "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia.",
+          "School of Clinical Medicine, Faculty of Medicine and Health, University of New South Wales, Sydney,2010 New South Wales, Australia."
+        ]
+      },
+      {
+        "full_name": "Challis, Dayna",
+        "short_name": "Challis D",
+        "identifiers": [],
+        "affiliations": [
+          "South Australian Immunogenomics Cancer Institute (SAiGENCI), College of Health, Adelaide University, Adelaide,5005 South Australia, Australia."
+        ]
+      },
+      {
+        "full_name": "Peters, Timothy J",
+        "short_name": "Peters TJ",
+        "identifiers": [
+          "0000-0003-3690-5293"
+        ],
+        "affiliations": [
+          "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia."
+        ]
+      },
+      {
+        "full_name": "Smith, Grady",
+        "short_name": "Smith G",
+        "identifiers": [],
+        "affiliations": [
+          "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia."
+        ]
+      },
+      {
+        "full_name": "Colino-Sanguino, Yolanda",
+        "short_name": "Colino-Sanguino Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Clinical Medicine, Faculty of Medicine and Health, University of New South Wales, Sydney,2010 New South Wales, Australia.",
+          "Therapeutic Discovery Theme, Children's Cancer Institute, Sydney,2031 New South Wales, Australia."
+        ]
+      },
+      {
+        "full_name": "Moulder, David",
+        "short_name": "Moulder D",
+        "identifiers": [],
+        "affiliations": [
+          "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia."
+        ]
+      },
+      {
+        "full_name": "Du, Qian",
+        "short_name": "Du Q",
+        "identifiers": [],
+        "affiliations": [
+          "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia.",
+          "School of Clinical Medicine, Faculty of Medicine and Health, University of New South Wales, Sydney,2010 New South Wales, Australia."
+        ]
+      },
+      {
+        "full_name": "Giles, Katherine A",
+        "short_name": "Giles KA",
+        "identifiers": [
+          "0000-0001-5909-5452"
+        ],
+        "affiliations": [
+          "Genome Integrity Unit, Children's Medical Research Institute, University of Sydney, Westmead,2145 New South Wales, Australia."
+        ]
+      },
+      {
+        "full_name": "Thomson, Daniel W",
+        "short_name": "Thomson DW",
+        "identifiers": [],
+        "affiliations": [
+          "South Australian Immunogenomics Cancer Institute (SAiGENCI), College of Health, Adelaide University, Adelaide,5005 South Australia, Australia."
+        ]
+      },
+      {
+        "full_name": "Stirzaker, Clare",
+        "short_name": "Stirzaker C",
+        "identifiers": [],
+        "affiliations": [
+          "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia.",
+          "School of Clinical Medicine, Faculty of Medicine and Health, University of New South Wales, Sydney,2010 New South Wales, Australia."
+        ]
+      },
+      {
+        "full_name": "Hickey, Theresa E",
+        "short_name": "Hickey TE",
+        "identifiers": [
+          "0000-0002-2752-730X"
+        ],
+        "affiliations": [
+          "Dame Roma Mitchell Cancer Research Laboratories, College of Health, Adelaide University, Adelaide,5005 South Australia, Australia."
+        ]
+      },
+      {
+        "full_name": "Valdes-Mora, Fatima",
+        "short_name": "Valdes-Mora F",
+        "identifiers": [
+          "0000-0001-7490-0114"
+        ],
+        "affiliations": [
+          "School of Clinical Medicine, Faculty of Medicine and Health, University of New South Wales, Sydney,2010 New South Wales, Australia.",
+          "Therapeutic Discovery Theme, Children's Cancer Institute, Sydney,2031 New South Wales, Australia."
+        ]
+      },
+      {
+        "full_name": "Khoury, Amanda",
+        "short_name": "Khoury A",
+        "identifiers": [],
+        "affiliations": [
+          "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia.",
+          "School of Clinical Medicine, Faculty of Medicine and Health, University of New South Wales, Sydney,2010 New South Wales, Australia."
+        ]
+      },
+      {
+        "full_name": "Clark, Susan J",
+        "short_name": "Clark SJ",
+        "identifiers": [
+          "0000-0001-5925-5030"
+        ],
+        "affiliations": [
+          "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia.",
+          "School of Clinical Medicine, Faculty of Medicine and Health, University of New South Wales, Sydney,2010 New South Wales, Australia."
+        ]
+      },
+      {
+        "full_name": "Achinger-Kawecka, Joanna",
+        "short_name": "Achinger-Kawecka J",
+        "identifiers": [
+          "0000-0002-2902-9371"
+        ],
+        "affiliations": [
+          "Cancer Ecosystems Program, Garvan Institute of Medical Research, Sydney, 2010 New South Wales, Australia.",
+          "School of Clinical Medicine, Faculty of Medicine and Health, University of New South Wales, Sydney,2010 New South Wales, Australia.",
+          "South Australian Immunogenomics Cancer Institute (SAiGENCI), College of Health, Adelaide University, Adelaide,5005 South Australia, Australia."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nucleic acids research"
+    ],
+    "journal_abbrev": [
+      "Nucleic Acids Res"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 11:33",
+    "fetched_at": "2026-11-30 09:58:38"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43095906",
+      "42170760",
+      "42884065",
+      "42745664",
+      "20890304",
+      "39489778",
+      "32333502",
+      "37828515",
+      "32094298",
+      "39106160",
+      "24875621",
+      "24423874",
+      "22083957",
+      "18487222",
+      "19520769",
+      "30606742",
+      "42487124",
+      "28038451",
+      "15308689",
+      "30865928",
+      "21047772",
+      "23019221",
+      "25552417",
+      "41381516",
+      "19632176",
+      "26175158",
+      "25008967",
+      "39954255",
+      "27378372",
+      "16980632",
+      "10551783",
+      "32946061",
+      "23887938",
+      "21730289",
+      "12140757",
+      "27672034",
+      "22344698",
+      "34297060",
+      "21915096",
+      "27546619",
+      "15833875",
+      "22212979",
+      "26336819",
+      "18780293",
+      "19433513",
+      "24292680",
+      "33513133",
+      "35269520",
+      "22315407",
+      "34493733",
+      "21909421",
+      "16373395",
+      "24801505",
+      "37889103",
+      "22383394",
+      "11299720",
+      "27268279",
+      "40056843",
+      "38015476",
+      "17553165",
+      "10527637",
+      "18997859",
+      "23034120",
+      "28925401",
+      "28412251",
+      "16467259",
+      "35523048",
+      "37565264",
+      "28582660",
+      "18559499",
+      "21572438",
+      "42306870",
+      "25808853",
+      "24103312",
+      "23851444",
+      "34911936",
+      "30270106",
+      "18640093",
+      "24793694",
+      "19668381",
+      "18469865",
+      "42498205",
+      "22194994",
+      "17975021",
+      "17699749",
+      "12750453",
+      "23349811",
+      "21330406",
+      "17297473",
+      "40833121",
+      "27641228",
+      "17494760",
+      "15661808",
+      "20308527",
+      "23294566",
+      "26677878",
+      "23209612",
+      "20338164",
+      "22179832",
+      "41379538"
+    ],
+    "review": [
+      "43095906",
+      "42170760",
+      "32094298",
+      "30865928",
+      "32946061",
+      "35269520",
+      "42306870"
+    ],
+    "pmc": [
+      "13809890"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/prostatecancer.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Prostate Cancer"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43095906/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-AKR1B1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gkag1197",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

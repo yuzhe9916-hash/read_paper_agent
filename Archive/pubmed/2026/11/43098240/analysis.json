@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43098240",
+  "title": "G-quadruplex folding uncouples cis-activation from collateral trans-cleavage by Cas12a.",
+  "authors": "Safenkova, Irina V; Kamionskaya, Maria V; Samokhvalov, Alexey V; Zherdev, Anatoly V; Dzantiev, Boris B",
+  "journal": "International journal of biological macromolecules",
+  "published_date": "2026-11-26",
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "score": 7,
+  "one_liner_zh": "该研究通过实时荧光、CD、FRET和电泳等手段，揭示G4折叠可抑制Cas12a的trans切割但保留cis激活，属于CRISPR-Cas12a切割机制的结构调控研究，机制与方法较扎实，但未直接涉及碱基编辑或交错切割。",
+  "abstract": "The CRISPR/Cas12a system is widely used in nucleic-acid diagnostics because Cas12a couples guide-directed recognition of a cis-target with indiscriminate collateral trans-cleavage of single-stranded DNA. Controlling these activities through DNA structure can tune reaction outputs, but the effects of G-quadruplex (G4) folding remain incompletely understood. Here we focused on the G4 scaffold (TGGG)(n) and tested it with LbCas12a and AsCas12a using real-time fluorescence assays, circular dichroism, Forster resonance energy transfer (FRET) and electrophoresis. The G4-forming sequences activated Cas12a as guide-complementary cis-targets, while their labelled counterparts showed almost complete suppression of collateral trans-cleavage under the tested conditions. Reporter-titration experiments with G4, linear single-stranded DNA and double-stranded DNA activators supported G4 functioning as a productive cis-target. K(+) increased G4 thermal persistence and reduced reporter-cleavage rates. FRET controls using shortened terminal segments linked G4 structural rearrangement to recognition by preassembled gRNA-Cas12a and activation measured with a separate reporter. Core disruption and G-rich non-G4 controls restored reporter cleavage, showing that resistance depends on G4 architecture rather than guanine content. Together, these results establish a sequence- and condition-dependent functional asymmetry: compact G4 folding can strongly restrict access to a trans-substrate while preserving guide-dependent activation by a cis-target. This distinction provides an experimental basis for investigating structural regulation of Cas12a reactions.",
+  "abstract_zh": "CRISPR/Cas12a系统因其将引导RNA对顺式靶标的识别与对单链DNA的非特异性反式切割相结合，被广泛用于核酸诊断。通过DNA结构调控这些活性可以调节反应输出，但G-四链体（G-quadruplex, G4）折叠的影响仍未完全阐明。本研究聚焦于G4支架（TGGG）(n)，并使用LbCas12a和AsCas12a，通过实时荧光分析、圆二色谱、福斯特共振能量转移（FRET）和电泳进行测试。G4形成序列作为引导互补的顺式靶标激活了Cas12a，而其标记对应物在测试条件下几乎完全抑制了反式切割。使用G4、线性单链DNA和双链DNA激活子的报告分子滴定实验支持G4作为有效的顺式靶标发挥作用。K(+)增加了G4的热稳定性并降低了报告分子切割速率。使用缩短末端片段的FRET对照将G4结构重排与预组装gRNA-Cas12a的识别及通过独立报告分子测量的激活联系起来。核心破坏和富含G的非G4对照恢复了报告分子切割，表明抗性依赖于G4结构而非鸟嘌呤含量。综合这些结果，建立了一种序列和条件依赖的功能不对称性：紧凑的G4折叠可强烈限制对反式底物的访问，同时保留由顺式靶标引导的激活。这一区别为研究Cas12a反应的结构调控提供了实验基础。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43098240/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43098240/",
+  "paper_page_path": "papers/pubmed/43098240/index.html"
+}

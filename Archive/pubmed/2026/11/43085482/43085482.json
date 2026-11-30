@@ -1,0 +1,280 @@
+{
+  "identity": {
+    "pmid": "43085482",
+    "doi": "10.1016/j.expneurol.2026.116132",
+    "title": "Vasoreactivity dysfunction precedes extensive white matter damage: insights from a Notch3 R545C knock-in mouse model for CADASIL."
+  },
+  "content": {
+    "abstract": "Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL) is a hereditary small vessel disease caused by mutations in the NOTCH3 gene, primarily affecting vascular smooth muscle cells and pericytes. CADASIL variants often involve cysteine-altering mutations that disrupt the structure of the Notch3 extracellular domain (Notch3ECD), leading to granular osmiophilic material (GOM) deposition around vessel walls and causing subsequent pathological changes. Previous animal models have attempted to phenocopy the vascular and neurological pathologies of CADASIL, but yielded limited success in fully recapitulating the disease spectrum. To address this gap, we generated an independent Notch3 p.R545C CRISPR-edited knock-in mouse model, mirroring the prevalent East Asian-enriched human p.R544C variant. The Notch3(R545C) mice exhibited complex neurological deficits, including motor impairments, cognitive decline, and mood disturbances, alongside key features of arteriopathy such as Notch3ECD aggregates, GOM deposition, and impaired cerebrovascular reactivity. A distinct vasculopathy profile followed, characterized by intraluminal microthrombosis, hypoperfusion, blood-brain barrier disruption, and sporadic microbleeds. Our data support a vascular injury cascade driven by dysregulated vasoreactivity, resulting in progressive subcortical white matter (WM) degeneration and neuroinflammation with age. Moreover, our in vitro assays revealed that this atypical mutation significantly decreased ligand-binding efficiency and impaired ligand-induced signaling in trans, likely contributing to subtle pathological features beyond its neomorphic toxicity. Collectively, our mouse model demonstrates that vasoreactivity dysfunction precedes overt subcortical WM damage, while recapitulating dual vasculopathy of ischemic and hemorrhagic features. By identifying this physiological accuracy, our model provides a translational platform for mechanistic exploration and preclinical therapeutic development.",
+    "keywords": [
+      "CADASIL",
+      "Neurologic deficits",
+      "Notch3",
+      "Vasoreactivity",
+      "White matter"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Sun, Yu-Yo",
+        "Liang, Chin-Ming",
+        "Li, Pei-Shan",
+        "Hsu, Shao-Lun",
+        "Lee, Chi-Hon",
+        "Lee, Yi-Chung",
+        "Yang, Liang-Tung"
+      ],
+      "short_names": [
+        "Sun YY",
+        "Liang CM",
+        "Li PS",
+        "Hsu SL",
+        "Lee CH",
+        "Lee YC",
+        "Yang LT"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Institute of Biopharmaceutical Sciences, National Sun Yat-Sen University, Kaohsiung, Taiwan; Department of Biomedical Science and Environmental Biology, Kaohsiung Medical University, Kaohsiung, Taiwan.",
+        "Institute of Cellular and System Medicine, National Health Research Institutes, Zhunan, Taiwan.",
+        "Institute of Cellular and System Medicine, National Health Research Institutes, Zhunan, Taiwan.",
+        "Institute of Clinical Medicine, National Yang Ming Chiao Tung University, Taipei, Taiwan; Department of Neurology, Fu Jen Catholic University Hospital, New Taipei City, Taiwan.",
+        "Institute of Cellular and Organismic Biology, Academia Sinica, Taipei, Taiwan.",
+        "Department of Neurology, Taipei Veterans General Hospital, Taipei, Taiwan; National Yang Ming Chiao Tung University School of Medicine, Taipei, Taiwan.",
+        "Institute of Cellular and System Medicine, National Health Research Institutes, Zhunan, Taiwan; Graduate Institute of Biomedical Sciences, China Medical University, Taichung, Taiwan. Electronic address: ltyang@nhri.edu.tw."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Sun, Yu-Yo",
+        "short_name": "Sun YY",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Biopharmaceutical Sciences, National Sun Yat-Sen University, Kaohsiung, Taiwan; Department of Biomedical Science and Environmental Biology, Kaohsiung Medical University, Kaohsiung, Taiwan."
+        ]
+      },
+      {
+        "full_name": "Liang, Chin-Ming",
+        "short_name": "Liang CM",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Cellular and System Medicine, National Health Research Institutes, Zhunan, Taiwan."
+        ]
+      },
+      {
+        "full_name": "Li, Pei-Shan",
+        "short_name": "Li PS",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Cellular and System Medicine, National Health Research Institutes, Zhunan, Taiwan."
+        ]
+      },
+      {
+        "full_name": "Hsu, Shao-Lun",
+        "short_name": "Hsu SL",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Clinical Medicine, National Yang Ming Chiao Tung University, Taipei, Taiwan; Department of Neurology, Fu Jen Catholic University Hospital, New Taipei City, Taiwan."
+        ]
+      },
+      {
+        "full_name": "Lee, Chi-Hon",
+        "short_name": "Lee CH",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Cellular and Organismic Biology, Academia Sinica, Taipei, Taiwan."
+        ]
+      },
+      {
+        "full_name": "Lee, Yi-Chung",
+        "short_name": "Lee YC",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Neurology, Taipei Veterans General Hospital, Taipei, Taiwan; National Yang Ming Chiao Tung University School of Medicine, Taipei, Taiwan."
+        ]
+      },
+      {
+        "full_name": "Yang, Liang-Tung",
+        "short_name": "Yang LT",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Cellular and System Medicine, National Health Research Institutes, Zhunan, Taiwan; Graduate Institute of Biomedical Sciences, China Medical University, Taichung, Taiwan. Electronic address: ltyang@nhri.edu.tw."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Experimental neurology"
+    ],
+    "journal_abbrev": [
+      "Exp Neurol"
+    ],
+    "pub_date": "2026 Nov 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 23:31",
+    "fetched_at": "2026-11-30 09:58:38"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43085482",
+      "42002114",
+      "20071773",
+      "41327223",
+      "39759869",
+      "40908978",
+      "19293235",
+      "19363995",
+      "15817893",
+      "12507916",
+      "21940951",
+      "33681964",
+      "41622715",
+      "20876488",
+      "12146805",
+      "34950895",
+      "23584202",
+      "27241575",
+      "40456481",
+      "17390743",
+      "40518582",
+      "30014602",
+      "40607620",
+      "27781952",
+      "16871402",
+      "42012365",
+      "24425116",
+      "40301727",
+      "25870235",
+      "19174371",
+      "38162905",
+      "25303037",
+      "25623805",
+      "32122318",
+      "38592587",
+      "36165325",
+      "26312599",
+      "41222721",
+      "23649698",
+      "42177738",
+      "40854260",
+      "32457593",
+      "31792094",
+      "19069156",
+      "33254371",
+      "38934718",
+      "38495305",
+      "31901894",
+      "25555543",
+      "39882613",
+      "26216120",
+      "42237372",
+      "21555590",
+      "26619111",
+      "29478611",
+      "38941707",
+      "39201482",
+      "30090853",
+      "39983483",
+      "36524456",
+      "36753487",
+      "12810003",
+      "26912635",
+      "15876982",
+      "28698285",
+      "32555735",
+      "22159056",
+      "18572291",
+      "26715087",
+      "15605982",
+      "27821617",
+      "33678736",
+      "41996236",
+      "40470487",
+      "33712516",
+      "14714274",
+      "35300531",
+      "41895274",
+      "33505295",
+      "10818516",
+      "38520151",
+      "15350543",
+      "37982214",
+      "32732295",
+      "32414585",
+      "39031358",
+      "41196431",
+      "28902129",
+      "17272761",
+      "36606642",
+      "26035923",
+      "41018180",
+      "36232798",
+      "41776534",
+      "10976909",
+      "31720972",
+      "16580020",
+      "39877521",
+      "29363903",
+      "25190493"
+    ],
+    "review": [
+      "43085482",
+      "19363995",
+      "20876488",
+      "12146805",
+      "34950895",
+      "27241575",
+      "40456481",
+      "40518582",
+      "40301727",
+      "32457593",
+      "19069156",
+      "38934718",
+      "26619111",
+      "29478611",
+      "39201482",
+      "15876982",
+      "40470487",
+      "10818516",
+      "32414585",
+      "28902129",
+      "36606642",
+      "26035923",
+      "41018180",
+      "36232798",
+      "41776534"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0014-4886(26)00500-5",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1548",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

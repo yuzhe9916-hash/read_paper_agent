@@ -1,0 +1,360 @@
+{
+  "identity": {
+    "pmid": "43099117",
+    "doi": "10.1038/s41589-026-02377-w",
+    "title": "Cas12m nuclease activation governed by intact RuvC active site and bipartite ssDNA kink."
+  },
+  "content": {
+    "abstract": "The type V-M CRISPR-Cas12m effectors have been characterized as transcriptional silencers that defend bacteria against invading mobile genetic elements through robust DNA binding rather than target DNA cleavage. Here, using Escherichia coli-based negative selection screening, we identified two active Cas12m effectors, UnCas12m3 and UnCas12m4a, which cleave the target DNA in a CRISPR RNA-dependent manner. Cryo-electron microscopy structures of nuclease-active UnCas12m4a and nuclease-inactive TfCas12m3 reveal that Cas12m nuclease activation requires not only an intact RuvC catalytic triad but also a distinctive, bipartite single-stranded DNA kink to cause physical tension around the scissile phosphate. Guided by this mechanistic insight, we rationally restored the nuclease activity of inactive TfCas12m3 and MmCas12m2 through structure-guided engineering. These findings redefine the functional landscape of Cas12m enzymes and establish a framework for developing compact and efficient Cas12m-based genome-editing tools by substituting the structural elements responsible for nuclease catalysis and PAM recognition as separate, exchangeable molecular cassettes.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Morinaga, Hayato",
+        "Omura, Satoshi N",
+        "Alfonse, Lauren E",
+        "Ornstein, Alexa",
+        "Kobayashi, Takaaki A",
+        "Onishi, Kosuke",
+        "Makarova, Kira S",
+        "Shmakov, Sergey A",
+        "Munoz, Gabrielle",
+        "Garrity, Anthony J",
+        "DiTommaso, Tia",
+        "Koonin, Eugene V",
+        "Maben, Zachary",
+        "Nureki, Osamu"
+      ],
+      "short_names": [
+        "Morinaga H",
+        "Omura SN",
+        "Alfonse LE",
+        "Ornstein A",
+        "Kobayashi TA",
+        "Onishi K",
+        "Makarova KS",
+        "Shmakov SA",
+        "Munoz G",
+        "Garrity AJ",
+        "DiTommaso T",
+        "Koonin EV",
+        "Maben Z",
+        "Nureki O"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-2436-0847",
+        "ORCID: 0000-0001-6273-2168",
+        "ORCID: 0009-0000-8877-2758",
+        "ORCID: 0009-0007-4740-006X",
+        "ORCID: 0009-0009-3256-5819",
+        "ORCID: 0000-0002-8174-2844",
+        "ORCID: 0009-0003-3020-6050",
+        "ORCID: 0000-0003-3943-8299",
+        "ORCID: 0000-0003-1813-7008"
+      ],
+      "affiliations": [
+        "Department of Biological Sciences, Graduate School of Science, The University of Tokyo, Tokyo, Japan.",
+        "Department of Biological Sciences, Graduate School of Science, The University of Tokyo, Tokyo, Japan. omura-satoshi106@g.ecc.u-tokyo.ac.jp.",
+        "Arbor Biotechnologies, Cambridge, MA, USA.",
+        "Arbor Biotechnologies, Cambridge, MA, USA.",
+        "Department of Biological Sciences, Graduate School of Science, The University of Tokyo, Tokyo, Japan.",
+        "Department of Biological Sciences, Graduate School of Science, The University of Tokyo, Tokyo, Japan.",
+        "Division of Intramural Research, National Library of Medicine, National Institutes of Health, Bethesda, MD, USA.",
+        "Division of Intramural Research, National Library of Medicine, National Institutes of Health, Bethesda, MD, USA.",
+        "Arbor Biotechnologies, Cambridge, MA, USA.",
+        "Arbor Biotechnologies, Cambridge, MA, USA.",
+        "Arbor Biotechnologies, Cambridge, MA, USA.",
+        "Division of Intramural Research, National Library of Medicine, National Institutes of Health, Bethesda, MD, USA.",
+        "Arbor Biotechnologies, Cambridge, MA, USA.",
+        "Department of Biological Sciences, Graduate School of Science, The University of Tokyo, Tokyo, Japan. nureki@bs.s.u-tokyo.ac.jp.",
+        "Cell Biology Center, Institute of Integrated Research, Institute of Science Tokyo, Tokyo, Japan. nureki@bs.s.u-tokyo.ac.jp."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Morinaga, Hayato",
+        "short_name": "Morinaga H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biological Sciences, Graduate School of Science, The University of Tokyo, Tokyo, Japan."
+        ]
+      },
+      {
+        "full_name": "Omura, Satoshi N",
+        "short_name": "Omura SN",
+        "identifiers": [
+          "0000-0003-2436-0847"
+        ],
+        "affiliations": [
+          "Department of Biological Sciences, Graduate School of Science, The University of Tokyo, Tokyo, Japan. omura-satoshi106@g.ecc.u-tokyo.ac.jp."
+        ]
+      },
+      {
+        "full_name": "Alfonse, Lauren E",
+        "short_name": "Alfonse LE",
+        "identifiers": [
+          "0000-0001-6273-2168"
+        ],
+        "affiliations": [
+          "Arbor Biotechnologies, Cambridge, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Ornstein, Alexa",
+        "short_name": "Ornstein A",
+        "identifiers": [
+          "0009-0000-8877-2758"
+        ],
+        "affiliations": [
+          "Arbor Biotechnologies, Cambridge, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Kobayashi, Takaaki A",
+        "short_name": "Kobayashi TA",
+        "identifiers": [
+          "0009-0007-4740-006X"
+        ],
+        "affiliations": [
+          "Department of Biological Sciences, Graduate School of Science, The University of Tokyo, Tokyo, Japan."
+        ]
+      },
+      {
+        "full_name": "Onishi, Kosuke",
+        "short_name": "Onishi K",
+        "identifiers": [
+          "0009-0009-3256-5819"
+        ],
+        "affiliations": [
+          "Department of Biological Sciences, Graduate School of Science, The University of Tokyo, Tokyo, Japan."
+        ]
+      },
+      {
+        "full_name": "Makarova, Kira S",
+        "short_name": "Makarova KS",
+        "identifiers": [
+          "0000-0002-8174-2844"
+        ],
+        "affiliations": [
+          "Division of Intramural Research, National Library of Medicine, National Institutes of Health, Bethesda, MD, USA."
+        ]
+      },
+      {
+        "full_name": "Shmakov, Sergey A",
+        "short_name": "Shmakov SA",
+        "identifiers": [],
+        "affiliations": [
+          "Division of Intramural Research, National Library of Medicine, National Institutes of Health, Bethesda, MD, USA."
+        ]
+      },
+      {
+        "full_name": "Munoz, Gabrielle",
+        "short_name": "Munoz G",
+        "identifiers": [
+          "0009-0003-3020-6050"
+        ],
+        "affiliations": [
+          "Arbor Biotechnologies, Cambridge, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Garrity, Anthony J",
+        "short_name": "Garrity AJ",
+        "identifiers": [],
+        "affiliations": [
+          "Arbor Biotechnologies, Cambridge, MA, USA."
+        ]
+      },
+      {
+        "full_name": "DiTommaso, Tia",
+        "short_name": "DiTommaso T",
+        "identifiers": [],
+        "affiliations": [
+          "Arbor Biotechnologies, Cambridge, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Koonin, Eugene V",
+        "short_name": "Koonin EV",
+        "identifiers": [
+          "0000-0003-3943-8299"
+        ],
+        "affiliations": [
+          "Division of Intramural Research, National Library of Medicine, National Institutes of Health, Bethesda, MD, USA."
+        ]
+      },
+      {
+        "full_name": "Maben, Zachary",
+        "short_name": "Maben Z",
+        "identifiers": [],
+        "affiliations": [
+          "Arbor Biotechnologies, Cambridge, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Nureki, Osamu",
+        "short_name": "Nureki O",
+        "identifiers": [
+          "0000-0003-1813-7008"
+        ],
+        "affiliations": [
+          "Department of Biological Sciences, Graduate School of Science, The University of Tokyo, Tokyo, Japan. nureki@bs.s.u-tokyo.ac.jp.",
+          "Cell Biology Center, Institute of Integrated Research, Institute of Science Tokyo, Tokyo, Japan. nureki@bs.s.u-tokyo.ac.jp."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature chemical biology"
+    ],
+    "journal_abbrev": [
+      "Nat Chem Biol"
+    ],
+    "pub_date": "2026 Nov 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 05:38",
+    "fetched_at": "2026-11-30 09:58:38"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43099117",
+      "36427491",
+      "38261981",
+      "37460897",
+      "40473912",
+      "42749924",
+      "38955179",
+      "42749264",
+      "33764415",
+      "41846987",
+      "31668930",
+      "38108519",
+      "30763088",
+      "28114398",
+      "38811761",
+      "32246713",
+      "43073414",
+      "33799639",
+      "34294706",
+      "35366394",
+      "34450043",
+      "42840375",
+      "27096362",
+      "28562584",
+      "29123204",
+      "30639240",
+      "28431230",
+      "37577534",
+      "28375731",
+      "42003550",
+      "42328786",
+      "36042215",
+      "28602637",
+      "38368461",
+      "36268581",
+      "26545076",
+      "42244531",
+      "34757726",
+      "41648135",
+      "42770331",
+      "33333018",
+      "42926408",
+      "41428733",
+      "33987202",
+      "39208796",
+      "28985564",
+      "36599980",
+      "42301915",
+      "30189098",
+      "28448066",
+      "40075056",
+      "38242128",
+      "40372912",
+      "19399178",
+      "41851507",
+      "36537251",
+      "33067443",
+      "39955288",
+      "29456189",
+      "28100693",
+      "42616864",
+      "30718774",
+      "41882346",
+      "9790841",
+      "31775029",
+      "35058543",
+      "36648696",
+      "36190192",
+      "28781234",
+      "25368186",
+      "27114038",
+      "37730702",
+      "42117685",
+      "33488667",
+      "31603896",
+      "22566637",
+      "37306585",
+      "39180405",
+      "26841432",
+      "36917574",
+      "26863189",
+      "31885264",
+      "42146515",
+      "35219382",
+      "42951949",
+      "37972161",
+      "42239233",
+      "43086443",
+      "36321657",
+      "24748111",
+      "26848045",
+      "40323736",
+      "26522594",
+      "37192099",
+      "41495894",
+      "24529477",
+      "24634220",
+      "30503205",
+      "27956611",
+      "27984729"
+    ],
+    "review": [
+      "43099117",
+      "42840375",
+      "28375731",
+      "36648696"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41589-026-02377-w",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3445",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

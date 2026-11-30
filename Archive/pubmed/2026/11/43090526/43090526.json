@@ -1,0 +1,281 @@
+{
+  "identity": {
+    "pmid": "43090526",
+    "doi": "10.3390/insects17111160",
+    "title": "Population Genetics-Informed Design and Deployment of Genetic Mosquito Control Strategies."
+  },
+  "content": {
+    "abstract": "Population genomics can improve the design, deployment, and monitoring of genetic mosquito control strategies by revealing how genetic variation, population structure, and movement influence intervention outcomes. Here, we present a decision-oriented framework for integrating population-genetic information into conventional sterile insect technique (SIT), female-specific release of insects carrying a dominant lethal (fsRIDL), CRISPR-based precision-guided SIT (pgSIT), homing gene drives, and Wolbachia-based population suppression and modification strategies. Although these approaches differ in their mechanisms and intended outcomes, their effectiveness can be influenced by population connectivity, immigration, and local ecological conditions. Additional constraints are intervention-specific, including functional resistance alleles that can compromise homing gene drives, mating competitiveness and sex-sorting requirements for incompatible insect technique (IIT), and reproductive compatibility, maternal transmission, and pathogen-blocking efficacy for Wolbachia population modification. We describe how population-genomic surveys, functional assays, movement measurements, contained experiments, and spatial modeling can guide target selection, release-stock preparation, deployment planning, and surveillance. Importantly, we distinguish demonstrated field outcomes, including mosquito suppression and reductions in dengue incidence following Wolbachia-based interventions, from gene-drive outcomes that remain limited to laboratory and contained studies. We emphasize that genomic data alone cannot establish biological compatibility, predict field efficacy, or demonstrate epidemiological benefit. Instead, population-genetic measurements should inform locally parameterized models, predefined performance endpoints, and testable decision criteria evaluated against independent observations. Integrating population genomics with intervention-specific validation and prospective monitoring provides a practical framework for translating genetic mosquito control technologies toward responsible field deployment.",
+    "keywords": [
+      "Wolbachia incompatible insect technique",
+      "gene drive",
+      "genomic surveillance",
+      "pgSIT",
+      "population modification",
+      "resistance evolution",
+      "spatial population structure"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Hill, Eddie",
+        "Raban, Robyn",
+        "Marshall, John M",
+        "Lee, Yoosook",
+        "Akbari, Omar S"
+      ],
+      "short_names": [
+        "Hill E",
+        "Raban R",
+        "Marshall JM",
+        "Lee Y",
+        "Akbari OS"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-3455-0874",
+        "ORCID: 0000-0003-0603-7341",
+        "ORCID: 0000-0002-1392-7177",
+        "ORCID: 0000-0002-6853-9884"
+      ],
+      "affiliations": [
+        "School of Biological Sciences, Department of Cell and Developmental Biology, University of California, San Diego, La Jolla, CA 92093, USA.",
+        "School of Biological Sciences, Department of Cell and Developmental Biology, University of California, San Diego, La Jolla, CA 92093, USA.",
+        "Divisions of Biostatistics and Epidemiology, School of Public Health, University of California, Berkeley, Berkeley, CA 94720, USA.",
+        "Innovative Genomics Institute, Berkeley, CA 94720, USA.",
+        "Florida Medical Entomology Laboratory, Department of Entomology and Nematology, Institute of Food and Agricultural Sciences, University of Florida, Gainesville, FL 32610, USA.",
+        "School of Biological Sciences, Department of Cell and Developmental Biology, University of California, San Diego, La Jolla, CA 92093, USA.",
+        "Innovative Genomics Institute, Berkeley, CA 94720, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Hill, Eddie",
+        "short_name": "Hill E",
+        "identifiers": [
+          "0000-0002-3455-0874"
+        ],
+        "affiliations": [
+          "School of Biological Sciences, Department of Cell and Developmental Biology, University of California, San Diego, La Jolla, CA 92093, USA."
+        ]
+      },
+      {
+        "full_name": "Raban, Robyn",
+        "short_name": "Raban R",
+        "identifiers": [],
+        "affiliations": [
+          "School of Biological Sciences, Department of Cell and Developmental Biology, University of California, San Diego, La Jolla, CA 92093, USA."
+        ]
+      },
+      {
+        "full_name": "Marshall, John M",
+        "short_name": "Marshall JM",
+        "identifiers": [
+          "0000-0003-0603-7341"
+        ],
+        "affiliations": [
+          "Divisions of Biostatistics and Epidemiology, School of Public Health, University of California, Berkeley, Berkeley, CA 94720, USA.",
+          "Innovative Genomics Institute, Berkeley, CA 94720, USA."
+        ]
+      },
+      {
+        "full_name": "Lee, Yoosook",
+        "short_name": "Lee Y",
+        "identifiers": [
+          "0000-0002-1392-7177"
+        ],
+        "affiliations": [
+          "Florida Medical Entomology Laboratory, Department of Entomology and Nematology, Institute of Food and Agricultural Sciences, University of Florida, Gainesville, FL 32610, USA."
+        ]
+      },
+      {
+        "full_name": "Akbari, Omar S",
+        "short_name": "Akbari OS",
+        "identifiers": [
+          "0000-0002-6853-9884"
+        ],
+        "affiliations": [
+          "School of Biological Sciences, Department of Cell and Developmental Biology, University of California, San Diego, La Jolla, CA 92093, USA.",
+          "Innovative Genomics Institute, Berkeley, CA 94720, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Insects"
+    ],
+    "journal_abbrev": [
+      "Insects"
+    ],
+    "pub_date": "2026 Nov 7",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:38",
+    "fetched_at": "2026-11-30 09:58:38"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43090526",
+      "42475469",
+      "42376859",
+      "40988082",
+      "39627857",
+      "39243778",
+      "42925570",
+      "42330023",
+      "35746601",
+      "26990981",
+      "36528590",
+      "36318064",
+      "39840979",
+      "35837548",
+      "39574078",
+      "38773487",
+      "39937795",
+      "39072896",
+      "41385576",
+      "30583749",
+      "39353088",
+      "41043583",
+      "42307111",
+      "32881871",
+      "42790571",
+      "38012718",
+      "37254297",
+      "42595696",
+      "39836703",
+      "39277611",
+      "42968087",
+      "33158442",
+      "36321557",
+      "34607949",
+      "39349234",
+      "41992908",
+      "22983293",
+      "35471983",
+      "26765951",
+      "39198869",
+      "21998654",
+      "41884345",
+      "30622266",
+      "24481199",
+      "41161569",
+      "39769589",
+      "35069682",
+      "29855331",
+      "38534421",
+      "42085526",
+      "24992213",
+      "30040965",
+      "36320036",
+      "34904892",
+      "43044838",
+      "40945759",
+      "42406843",
+      "42664289",
+      "32164660",
+      "37105498",
+      "39256812",
+      "41746015",
+      "40847428",
+      "23166845",
+      "26934869",
+      "38805562",
+      "31658265",
+      "41822118",
+      "42191711",
+      "40036822",
+      "39031863",
+      "28286698",
+      "33704487",
+      "42779965",
+      "25849812",
+      "31940960",
+      "42038460",
+      "34273308",
+      "42081569",
+      "31451771",
+      "30725667",
+      "27087849",
+      "40768510",
+      "31667465",
+      "41652229",
+      "42721898",
+      "42705897",
+      "30583743",
+      "25905888",
+      "39856077",
+      "28976972",
+      "17374148",
+      "40993802",
+      "41287058",
+      "33357053",
+      "32803130",
+      "22041133",
+      "33822117",
+      "38342109",
+      "34252106"
+    ],
+    "review": [
+      "43090526",
+      "42376859",
+      "39627857",
+      "35837548",
+      "38773487",
+      "39353088",
+      "41043583",
+      "42307111",
+      "42790571",
+      "36321557",
+      "39349234",
+      "41992908",
+      "22983293",
+      "39198869",
+      "41884345",
+      "41161569",
+      "39769589",
+      "38534421",
+      "42085526",
+      "43044838",
+      "40945759",
+      "37105498",
+      "31940960",
+      "42038460",
+      "34273308"
+    ],
+    "pmc": [
+      "13804988"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=insects17111160",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43090526/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

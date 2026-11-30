@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43099117",
+  "title": "Cas12m nuclease activation governed by intact RuvC active site and bipartite ssDNA kink.",
+  "authors": "Morinaga, Hayato; Omura, Satoshi N; Alfonse, Lauren E; Ornstein, Alexa; Kobayashi, Takaaki A; Onishi, Kosuke; Makarova, Kira S; Shmakov, Sergey A; Munoz, Gabrielle; Garrity, Anthony J; DiTommaso, Tia; Koonin, Eugene V; Maben, Zachary; Nureki, Osamu",
+  "journal": "Nature chemical biology",
+  "published_date": "2026-11-27",
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "score": 9,
+  "one_liner_zh": "该研究通过筛选和冷冻电镜结构解析揭示了Cas12m核酸酶激活需完整RuvC催化三联体及双位点ssDNA扭结的分子机制，并据此工程化恢复失活Cas12m的切割活性，直接聚焦CRISPR-Cas切割机制与工具设计，高度契合本课题。",
+  "abstract": "The type V-M CRISPR-Cas12m effectors have been characterized as transcriptional silencers that defend bacteria against invading mobile genetic elements through robust DNA binding rather than target DNA cleavage. Here, using Escherichia coli-based negative selection screening, we identified two active Cas12m effectors, UnCas12m3 and UnCas12m4a, which cleave the target DNA in a CRISPR RNA-dependent manner. Cryo-electron microscopy structures of nuclease-active UnCas12m4a and nuclease-inactive TfCas12m3 reveal that Cas12m nuclease activation requires not only an intact RuvC catalytic triad but also a distinctive, bipartite single-stranded DNA kink to cause physical tension around the scissile phosphate. Guided by this mechanistic insight, we rationally restored the nuclease activity of inactive TfCas12m3 and MmCas12m2 through structure-guided engineering. These findings redefine the functional landscape of Cas12m enzymes and establish a framework for developing compact and efficient Cas12m-based genome-editing tools by substituting the structural elements responsible for nuclease catalysis and PAM recognition as separate, exchangeable molecular cassettes.",
+  "abstract_zh": "V型-M CRISPR-Cas12m效应子已被表征为转录沉默子，通过强效DNA结合而非靶标DNA切割来防御细菌免受入侵的移动遗传元件侵害。在此，我们利用基于大肠杆菌的负筛选策略，鉴定了两个具有活性的Cas12m效应子，UnCas12m3和UnCas12m4a，它们以CRISPR RNA依赖的方式切割靶标DNA。核酸酶活性型UnCas12m4a和核酸酶失活型TfCas12m3的冷冻电镜结构揭示，Cas12m核酸酶激活不仅需要完整的RuvC催化三联体，还需要一个独特的、双部分单链DNA扭结，以在可切割磷酸基周围产生物理张力。基于这一机制见解，我们通过结构引导工程理性恢复了失活型TfCas12m3和MmCas12m2的核酸酶活性。这些发现重新定义了Cas12m酶的功能景观，并通过将负责核酸酶催化和PAM识别的结构元件作为独立、可交换的分子盒进行替换，为开发紧凑高效的基于Cas12m的基因组编辑工具建立了框架。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43099117/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43099117/",
+  "paper_page_path": "papers/pubmed/43099117/index.html"
+}

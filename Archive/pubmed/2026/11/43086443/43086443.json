@@ -1,0 +1,272 @@
+{
+  "identity": {
+    "pmid": "43086443",
+    "doi": "10.1038/s41586-026-11196-x",
+    "title": "Structural basis of RNA-guided DNA integration by type I CAST systems."
+  },
+  "content": {
+    "abstract": "CRISPR-associated transposases (CASTs) achieve site-specific DNA integration by combining the RNA-guided targeting action of a nuclease-deficient CRISPR-Cas system with the assembly of a Tn7-like transpososome complex(1,2). Understanding the detailed mechanisms of this elaborate process is paramount to engineering CAST systems into programmable genetic tools(3-6). Type I-F Pseudoalteromonas CAST (PseCAST) shows the highest activity in mammalian cells so far(7) and has been adapted extensively through directed evolution(8). However, its continued rational engineering requires addressing critical gaps in our understanding of transpososome assembly and activation(9). Here we perform structural analyses using cryogenic electron microscopy, validated by DNA transposition assays, to visualize the PseCAST system in a series of functional states that define the stepwise mechanism of RNA-guided DNA integration. The structures of the PseCAST targeting and transposase recruitment complexes revealed that conformational changes in the Cascade-TniQ module, induced by R-loop formation, are associated with target-DNA stabilization and TnsC heptamerization. This, in turn, results in the recruitment of the TnsAB transposase by conserved interactions with the carboxy-terminal tail of TnsB. Finally, the structure of the 1.2 MDa PseCAST transpososome holocomplex revealed allosteric coupling of TnsC-TnsB and TnsB-target-DNA interactions to the conformational remodelling of the TnsB catalytic site, activating donor-DNA integration. Together, these findings establish a unified mechanistic blueprint for RNA-guided DNA integration by type I CASTs and provide a structural framework to guide their engineering for genome-editing applications.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Finocchio, Giada",
+        "Oberli, Seraina",
+        "Lampe, George D",
+        "Schmitz, Michael",
+        "Sternberg, Samuel H",
+        "Jinek, Martin"
+      ],
+      "short_names": [
+        "Finocchio G",
+        "Oberli S",
+        "Lampe GD",
+        "Schmitz M",
+        "Sternberg SH",
+        "Jinek M"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-3568-7637",
+        "ORCID: 0000-0002-2873-2372",
+        "ORCID: 0000-0003-3216-7350",
+        "ORCID: 0000-0001-8240-9114",
+        "ORCID: 0000-0002-7601-210X"
+      ],
+      "affiliations": [
+        "Department of Biochemistry, University of Zurich, Zurich, Switzerland.",
+        "Department of Biochemistry, University of Zurich, Zurich, Switzerland.",
+        "Department of Biochemistry and Molecular Biophysics, Columbia University, New York, NY, USA.",
+        "Howard Hughes Medical Institute, Columbia University, New York, NY, USA.",
+        "Department of Biochemistry, University of Zurich, Zurich, Switzerland.",
+        "Department of Biochemistry and Molecular Biophysics, Columbia University, New York, NY, USA. shsternberg@gmail.com.",
+        "Howard Hughes Medical Institute, Columbia University, New York, NY, USA. shsternberg@gmail.com.",
+        "Department of Biochemistry, University of Zurich, Zurich, Switzerland. jinek@bioc.uzh.ch."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Finocchio, Giada",
+        "short_name": "Finocchio G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry, University of Zurich, Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Oberli, Seraina",
+        "short_name": "Oberli S",
+        "identifiers": [
+          "0000-0002-3568-7637"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, University of Zurich, Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Lampe, George D",
+        "short_name": "Lampe GD",
+        "identifiers": [
+          "0000-0002-2873-2372"
+        ],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biophysics, Columbia University, New York, NY, USA.",
+          "Howard Hughes Medical Institute, Columbia University, New York, NY, USA."
+        ]
+      },
+      {
+        "full_name": "Schmitz, Michael",
+        "short_name": "Schmitz M",
+        "identifiers": [
+          "0000-0003-3216-7350"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, University of Zurich, Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Sternberg, Samuel H",
+        "short_name": "Sternberg SH",
+        "identifiers": [
+          "0000-0001-8240-9114"
+        ],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biophysics, Columbia University, New York, NY, USA. shsternberg@gmail.com.",
+          "Howard Hughes Medical Institute, Columbia University, New York, NY, USA. shsternberg@gmail.com."
+        ]
+      },
+      {
+        "full_name": "Jinek, Martin",
+        "short_name": "Jinek M",
+        "identifiers": [
+          "0000-0002-7601-210X"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, University of Zurich, Zurich, Switzerland. jinek@bioc.uzh.ch."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature"
+    ],
+    "journal_abbrev": [
+      "Nature"
+    ],
+    "pub_date": "2026 Nov 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:38",
+    "fetched_at": "2026-11-30 09:58:38"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43086443",
+      "42239233",
+      "36442503",
+      "42146515",
+      "42773127",
+      "40103227",
+      "43086436",
+      "34759315",
+      "42282781",
+      "36002573",
+      "35914146",
+      "36435179",
+      "37503092",
+      "39345383",
+      "43044597",
+      "42427635",
+      "37078593",
+      "31853065",
+      "38834066",
+      "37972161",
+      "37557170",
+      "36711804",
+      "40849322",
+      "37379212",
+      "24982178",
+      "39383864",
+      "34385391",
+      "41495894",
+      "40985776",
+      "37267904",
+      "33770501",
+      "42753721",
+      "35051352",
+      "38598855",
+      "34450043",
+      "28375731",
+      "40666904",
+      "36184667",
+      "31189177",
+      "35654042",
+      "42792750",
+      "36991112",
+      "39774105",
+      "38834067",
+      "36993517",
+      "40473912",
+      "34103093",
+      "38926614",
+      "40373119",
+      "36384163",
+      "42475469",
+      "40909480",
+      "40082411",
+      "37191877",
+      "14592987",
+      "36537206",
+      "42701218",
+      "35173349",
+      "12093750",
+      "34845024",
+      "36002571",
+      "20538004",
+      "39579910",
+      "32539804",
+      "40393858",
+      "39103341",
+      "38445989",
+      "36190192",
+      "37368499",
+      "37502928",
+      "38750051",
+      "28431230",
+      "39631148",
+      "42465468",
+      "15774720",
+      "31171706",
+      "40847421",
+      "39171866",
+      "35835111",
+      "27936513",
+      "33230293",
+      "42826193",
+      "15257292",
+      "38443218",
+      "37380027",
+      "33333018",
+      "39047725",
+      "41781609",
+      "42761512",
+      "42926408",
+      "34847728",
+      "28985564",
+      "35219382",
+      "38641067",
+      "35366394",
+      "26104363",
+      "40121081",
+      "39143216",
+      "39904990",
+      "42425802"
+    ],
+    "review": [
+      "43086443",
+      "43044597",
+      "38598855",
+      "28375731",
+      "42792750",
+      "37191877",
+      "39579910",
+      "40393858",
+      "39631148",
+      "38443218",
+      "42761512",
+      "38641067",
+      "26104363",
+      "42425802"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41586-026-11196-x",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1023",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

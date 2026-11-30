@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43086443",
+  "title": "Structural basis of RNA-guided DNA integration by type I CAST systems.",
+  "authors": "Finocchio, Giada; Oberli, Seraina; Lampe, George D; Schmitz, Michael; Sternberg, Samuel H; Jinek, Martin",
+  "journal": "Nature",
+  "published_date": "2026-11-26",
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "score": 7,
+  "one_liner_zh": "该文通过冷冻电镜解析I型CAST系统RNA引导DNA整合的逐步结构机制，虽非直接碱基编辑或交错切割，但揭示了Cas-Cascade-R环形成与转座酶组装偶联的分子机制，对理解CRISPR系统蛋白-DNA互作及工具工程化有迁移启发。",
+  "abstract": "CRISPR-associated transposases (CASTs) achieve site-specific DNA integration by combining the RNA-guided targeting action of a nuclease-deficient CRISPR-Cas system with the assembly of a Tn7-like transpososome complex(1,2). Understanding the detailed mechanisms of this elaborate process is paramount to engineering CAST systems into programmable genetic tools(3-6). Type I-F Pseudoalteromonas CAST (PseCAST) shows the highest activity in mammalian cells so far(7) and has been adapted extensively through directed evolution(8). However, its continued rational engineering requires addressing critical gaps in our understanding of transpososome assembly and activation(9). Here we perform structural analyses using cryogenic electron microscopy, validated by DNA transposition assays, to visualize the PseCAST system in a series of functional states that define the stepwise mechanism of RNA-guided DNA integration. The structures of the PseCAST targeting and transposase recruitment complexes revealed that conformational changes in the Cascade-TniQ module, induced by R-loop formation, are associated with target-DNA stabilization and TnsC heptamerization. This, in turn, results in the recruitment of the TnsAB transposase by conserved interactions with the carboxy-terminal tail of TnsB. Finally, the structure of the 1.2 MDa PseCAST transpososome holocomplex revealed allosteric coupling of TnsC-TnsB and TnsB-target-DNA interactions to the conformational remodelling of the TnsB catalytic site, activating donor-DNA integration. Together, these findings establish a unified mechanistic blueprint for RNA-guided DNA integration by type I CASTs and provide a structural framework to guide their engineering for genome-editing applications.",
+  "abstract_zh": "CRISPR相关转座酶（CRISPR-associated transposases, CASTs）通过将核酸酶缺陷型CRISPR-Cas系统的RNA引导靶向作用与Tn7样转座体复合物（transpososome complex）的组装相结合，实现位点特异性DNA整合(1,2)。理解这一复杂过程的详细机制对于将CAST系统工程化为可编程遗传工具至关重要(3-6)。I-F型假交替单胞菌CAST（Pseudoalteromonas CAST, PseCAST）目前在哺乳动物细胞中表现出最高活性(7)，并已通过定向进化被广泛改造(8)。然而，其持续理性工程化需要解决我们对转座体组装和激活理解中的关键空白(9)。在此，我们利用冷冻电子显微镜进行结构分析，并通过DNA转座实验验证，以可视化PseCAST系统在一系列功能状态下的结构，这些状态定义了RNA引导DNA整合的逐步机制。PseCAST靶向和转座酶招募复合物的结构揭示，由R-loop形成诱导的Cascade-TniQ模块构象变化与靶DNA稳定化和TnsC七聚化相关。这进而通过TnsB羧基末端尾部的保守相互作用导致TnsAB转座酶的招募。最后，1.2 MDa PseCAST转座体全复合物的结构揭示了TnsC-TnsB和TnsB-靶DNA相互作用与TnsB催化位点构象重塑的变构偶联，从而激活供体DNA整合。综合来看，这些发现为I型CAST的RNA引导DNA整合建立了统一的机制蓝图，并提供了指导其用于基因组编辑应用工程化的结构框架。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43086443/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43086443/",
+  "paper_page_path": "papers/pubmed/43086443/index.html"
+}

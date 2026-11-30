@@ -1,0 +1,230 @@
+{
+  "identity": {
+    "pmid": "43098240",
+    "doi": "10.1016/j.ijbiomac.2026.155445",
+    "title": "G-quadruplex folding uncouples cis-activation from collateral trans-cleavage by Cas12a."
+  },
+  "content": {
+    "abstract": "The CRISPR/Cas12a system is widely used in nucleic-acid diagnostics because Cas12a couples guide-directed recognition of a cis-target with indiscriminate collateral trans-cleavage of single-stranded DNA. Controlling these activities through DNA structure can tune reaction outputs, but the effects of G-quadruplex (G4) folding remain incompletely understood. Here we focused on the G4 scaffold (TGGG)(n) and tested it with LbCas12a and AsCas12a using real-time fluorescence assays, circular dichroism, Forster resonance energy transfer (FRET) and electrophoresis. The G4-forming sequences activated Cas12a as guide-complementary cis-targets, while their labelled counterparts showed almost complete suppression of collateral trans-cleavage under the tested conditions. Reporter-titration experiments with G4, linear single-stranded DNA and double-stranded DNA activators supported G4 functioning as a productive cis-target. K(+) increased G4 thermal persistence and reduced reporter-cleavage rates. FRET controls using shortened terminal segments linked G4 structural rearrangement to recognition by preassembled gRNA-Cas12a and activation measured with a separate reporter. Core disruption and G-rich non-G4 controls restored reporter cleavage, showing that resistance depends on G4 architecture rather than guanine content. Together, these results establish a sequence- and condition-dependent functional asymmetry: compact G4 folding can strongly restrict access to a trans-substrate while preserving guide-dependent activation by a cis-target. This distinction provides an experimental basis for investigating structural regulation of Cas12a reactions.",
+    "keywords": [
+      "CRISPR-Cas12a",
+      "Cis-activation",
+      "Collateral trans-cleavage",
+      "G-quadruplex",
+      "Nucleic acid diagnostics"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Safenkova, Irina V",
+        "Kamionskaya, Maria V",
+        "Samokhvalov, Alexey V",
+        "Zherdev, Anatoly V",
+        "Dzantiev, Boris B"
+      ],
+      "short_names": [
+        "Safenkova IV",
+        "Kamionskaya MV",
+        "Samokhvalov AV",
+        "Zherdev AV",
+        "Dzantiev BB"
+      ],
+      "auids": [],
+      "affiliations": [
+        "A.N. Bach Institute of Biochemistry, Research Centre of Biotechnology of the Russian Academy of Sciences, Moscow, Russia. Electronic address: safenkova@inbi.ras.ru.",
+        "A.N. Bach Institute of Biochemistry, Research Centre of Biotechnology of the Russian Academy of Sciences, Moscow, Russia.",
+        "A.N. Bach Institute of Biochemistry, Research Centre of Biotechnology of the Russian Academy of Sciences, Moscow, Russia.",
+        "A.N. Bach Institute of Biochemistry, Research Centre of Biotechnology of the Russian Academy of Sciences, Moscow, Russia.",
+        "A.N. Bach Institute of Biochemistry, Research Centre of Biotechnology of the Russian Academy of Sciences, Moscow, Russia."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Safenkova, Irina V",
+        "short_name": "Safenkova IV",
+        "identifiers": [],
+        "affiliations": [
+          "A.N. Bach Institute of Biochemistry, Research Centre of Biotechnology of the Russian Academy of Sciences, Moscow, Russia. Electronic address: safenkova@inbi.ras.ru."
+        ]
+      },
+      {
+        "full_name": "Kamionskaya, Maria V",
+        "short_name": "Kamionskaya MV",
+        "identifiers": [],
+        "affiliations": [
+          "A.N. Bach Institute of Biochemistry, Research Centre of Biotechnology of the Russian Academy of Sciences, Moscow, Russia."
+        ]
+      },
+      {
+        "full_name": "Samokhvalov, Alexey V",
+        "short_name": "Samokhvalov AV",
+        "identifiers": [],
+        "affiliations": [
+          "A.N. Bach Institute of Biochemistry, Research Centre of Biotechnology of the Russian Academy of Sciences, Moscow, Russia."
+        ]
+      },
+      {
+        "full_name": "Zherdev, Anatoly V",
+        "short_name": "Zherdev AV",
+        "identifiers": [],
+        "affiliations": [
+          "A.N. Bach Institute of Biochemistry, Research Centre of Biotechnology of the Russian Academy of Sciences, Moscow, Russia."
+        ]
+      },
+      {
+        "full_name": "Dzantiev, Boris B",
+        "short_name": "Dzantiev BB",
+        "identifiers": [],
+        "affiliations": [
+          "A.N. Bach Institute of Biochemistry, Research Centre of Biotechnology of the Russian Academy of Sciences, Moscow, Russia."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of biological macromolecules"
+    ],
+    "journal_abbrev": [
+      "Int J Biol Macromol"
+    ],
+    "pub_date": "2026 Nov 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 23:35",
+    "fetched_at": "2026-11-30 09:58:38"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43098240",
+      "30639240",
+      "40222509",
+      "31671185",
+      "42928415",
+      "39283984",
+      "42648842",
+      "39183441",
+      "36117747",
+      "36399094",
+      "38246741",
+      "42716355",
+      "38875355",
+      "32966423",
+      "35670674",
+      "36682874",
+      "38516796",
+      "40122420",
+      "41063348",
+      "33703873",
+      "40270429",
+      "38860917",
+      "36558152",
+      "42648078",
+      "26079222",
+      "40716775",
+      "35032802",
+      "40966510",
+      "42679130",
+      "43046438",
+      "42045650",
+      "38740457",
+      "38477377",
+      "34928030",
+      "39426279",
+      "39788669",
+      "33991961",
+      "41405288",
+      "34853172",
+      "40196614",
+      "41814651",
+      "39449688",
+      "40704803",
+      "33523494",
+      "34213273",
+      "37159025",
+      "38128320",
+      "42441514",
+      "41913088",
+      "34142793",
+      "42593331",
+      "41288383",
+      "39258555",
+      "41521661",
+      "27253207",
+      "29449511",
+      "38978209",
+      "42398757",
+      "42749264",
+      "42330666",
+      "28416612",
+      "40557869",
+      "41292075",
+      "32687187",
+      "43046380",
+      "40851838",
+      "36282946",
+      "41783155",
+      "40617436",
+      "41555514",
+      "34455224",
+      "38861812",
+      "39796192",
+      "27913192",
+      "35388146",
+      "35822842",
+      "42864504",
+      "37650631",
+      "38245957",
+      "41679990",
+      "37531567",
+      "32233423",
+      "41831412",
+      "36431062",
+      "41206491",
+      "32161115",
+      "39961250",
+      "42858626",
+      "40334424",
+      "35615910",
+      "40425955",
+      "42296867",
+      "38575054",
+      "28431230",
+      "34009328",
+      "35132857",
+      "41628563",
+      "33368198",
+      "43072947",
+      "38880387"
+    ],
+    "review": [
+      "43098240",
+      "31671185",
+      "42716355",
+      "42045650"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0141-8130(26)05399-7",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

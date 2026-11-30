@@ -1,0 +1,303 @@
+{
+  "identity": {
+    "pmid": "43091943",
+    "doi": "10.3390/ijms272210322",
+    "title": "Machine Learning-Guided Design of Peptide-Targeted CRISPR Vectors for Tissue-Specific Non-Coding RNA Knockdown."
+  },
+  "content": {
+    "abstract": "CRISPR-based genome/epigenome editing and RNA-targeted therapeutics offer unprecedented precision for correcting disease-causing mutations, yet clinical translation remains constrained by two unresolved bottlenecks: suboptimal guide RNA (gRNA) design limiting editing efficiency and specificity, and the absence of safe, tissue-selective delivery platforms. While machine learning (ML)-driven gRNA design and peptide-mediated delivery have each advanced substantially in isolation, to our knowledge, no existing framework jointly optimizes predictive guide-design models and delivery-vector design within a single pipeline a disconnect that likely underlies persistent efficacy-safety trade-offs in clinical translation. This review addresses that gap by critically synthesizing ML-driven guide design and peptide-engineered delivery within a single mechanistic and computational framework. We first outline the structural basis of peptide-derived vectors, emphasizing how charge, hydrophobicity, secondary structure, and receptor-targeting functionalization govern organ- and cell-type specificity. We then critically appraise ML methods for predicting on-target activity, off-target propensity, and specificity across CRISPR platforms, alongside computational approaches for non-coding RNA target identification, focusing on training-data limitations, feature representation, and cross-platform generalizability that constrain predictive reliability. We synthesize design principles for tissue-specific delivery, including nanocarrier integration, and highlight preclinical cases where ML-guided peptide engineering enabled targeted delivery of mRNA, antisense oligonucleotides, and CRISPR ribonucleoproteins. Finally, we assess persistent barriers data sparsity, limited model transferability, off-target genotoxicity, immunogenicity, and delivery constraints and propose emerging directions: multi-omics integration, AI-enabled de novo peptide design, and translational frameworks. This review establishes a convergent paradigm in which joint ML-guided optimization of guide and delivery design enhances the specificity, efficiency, and safety of next-generation precision genetic medicines.",
+    "keywords": [
+      "CRISPR/Cas system",
+      "ML guide design",
+      "ncRNAs",
+      "peptide-mediated delivery",
+      "tissue-specific targeting"
+    ],
+    "mesh_terms": [
+      "*Machine Learning",
+      "Humans",
+      "*Peptides/genetics/chemistry",
+      "*RNA, Untranslated/genetics",
+      "*RNA, Guide, CRISPR-Cas Systems/genetics",
+      "*CRISPR-Cas Systems/genetics",
+      "Animals",
+      "*Gene Editing/methods",
+      "*Genetic Vectors/genetics"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Abdullah, Snur Rasool",
+        "Smail, Shukur Wasman",
+        "Salihi, Abbas"
+      ],
+      "short_names": [
+        "Abdullah SR",
+        "Smail SW",
+        "Salihi A"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-1342-2849"
+      ],
+      "affiliations": [
+        "Department of Medical Laboratory Science, College of Health Sciences, Lebanese French University, Erbil 44001, Kurdistan Region, Iraq.",
+        "Department of Medical Science, Respiratory Medicine, and Allergology, Uppsala University and University Hospital, 75185 Uppsala, Sweden.",
+        "Department of Biology, College of Science, Salahaddin University-Erbil, Erbil 44001, Kurdistan Region, Iraq.",
+        "Department of Biology, College of Science, Salahaddin University-Erbil, Erbil 44001, Kurdistan Region, Iraq.",
+        "Center of Research and Strategic Studies, Lebanese French University, Erbil 44002, Kurdistan Region, Iraq."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Abdullah, Snur Rasool",
+        "short_name": "Abdullah SR",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medical Laboratory Science, College of Health Sciences, Lebanese French University, Erbil 44001, Kurdistan Region, Iraq."
+        ]
+      },
+      {
+        "full_name": "Smail, Shukur Wasman",
+        "short_name": "Smail SW",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medical Science, Respiratory Medicine, and Allergology, Uppsala University and University Hospital, 75185 Uppsala, Sweden.",
+          "Department of Biology, College of Science, Salahaddin University-Erbil, Erbil 44001, Kurdistan Region, Iraq."
+        ]
+      },
+      {
+        "full_name": "Salihi, Abbas",
+        "short_name": "Salihi A",
+        "identifiers": [
+          "0000-0002-1342-2849"
+        ],
+        "affiliations": [
+          "Department of Biology, College of Science, Salahaddin University-Erbil, Erbil 44001, Kurdistan Region, Iraq.",
+          "Center of Research and Strategic Studies, Lebanese French University, Erbil 44002, Kurdistan Region, Iraq."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of molecular sciences"
+    ],
+    "journal_abbrev": [
+      "Int J Mol Sci"
+    ],
+    "pub_date": "2026 Nov 17",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-30 09:58:38"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43091943",
+      "42475469",
+      "31099553",
+      "42261595",
+      "31658261",
+      "42782748",
+      "42634480",
+      "42298891",
+      "42758354",
+      "39012601",
+      "42987985",
+      "42173386",
+      "42452277",
+      "42965688",
+      "41329461",
+      "40070071",
+      "39871553",
+      "42551559",
+      "42115922",
+      "33315895",
+      "37525893",
+      "42192532",
+      "42303162",
+      "39332185",
+      "26747759",
+      "41136797",
+      "43055974",
+      "42310064",
+      "33027946",
+      "41454745",
+      "42880217",
+      "42586245",
+      "41924453",
+      "42378111",
+      "42511810",
+      "43076962",
+      "42067284",
+      "40173086",
+      "29221488",
+      "32006410",
+      "42766154",
+      "40004186",
+      "42915614",
+      "39380278",
+      "42793032",
+      "42524609",
+      "42029722",
+      "31902584",
+      "39690326",
+      "43041972",
+      "43102055",
+      "29305085",
+      "43049536",
+      "39526384",
+      "29019352",
+      "39905452",
+      "41472258",
+      "42108387",
+      "42705098",
+      "31237055",
+      "40170307",
+      "35543560",
+      "31694550",
+      "27832534",
+      "38773978",
+      "41952451",
+      "40157335",
+      "38426328",
+      "35341983",
+      "41241768",
+      "33484202",
+      "42423795",
+      "41038616",
+      "40363763",
+      "34050182",
+      "30912042",
+      "29771955",
+      "31373227",
+      "39994413",
+      "42651807",
+      "36596342",
+      "34774454",
+      "33171139",
+      "39901476",
+      "38136570",
+      "36301478",
+      "30043367",
+      "40553337",
+      "43082714",
+      "28851809",
+      "25247697",
+      "41665042",
+      "33122087",
+      "34244505",
+      "39119666",
+      "33309880",
+      "40923633",
+      "41611149",
+      "28057617",
+      "41931258"
+    ],
+    "review": [
+      "43091943",
+      "42261595",
+      "42782748",
+      "42634480",
+      "42298891",
+      "42758354",
+      "42987985",
+      "42173386",
+      "42452277",
+      "42965688",
+      "41329461",
+      "39871553",
+      "42551559",
+      "37525893",
+      "42303162",
+      "39332185",
+      "41136797",
+      "43055974",
+      "33027946",
+      "41454745",
+      "42880217",
+      "42586245",
+      "41924453",
+      "42378111",
+      "42511810",
+      "43076962",
+      "42067284",
+      "40173086",
+      "32006410",
+      "42766154",
+      "42915614",
+      "42793032",
+      "42524609",
+      "31902584",
+      "39690326",
+      "43041972",
+      "43102055",
+      "29305085",
+      "43049536",
+      "39905452",
+      "41472258",
+      "42108387",
+      "31237055",
+      "40170307",
+      "41952451",
+      "40157335",
+      "35341983",
+      "41241768",
+      "42423795",
+      "41038616",
+      "40363763",
+      "39994413",
+      "42651807",
+      "33171139",
+      "39901476",
+      "38136570",
+      "40553337",
+      "43082714",
+      "41665042",
+      "33122087",
+      "39119666",
+      "40923633",
+      "41611149"
+    ],
+    "pmc": [
+      "13804791"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=ijms272210322",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43091943/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1548",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

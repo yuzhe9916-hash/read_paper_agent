@@ -1,0 +1,282 @@
+{
+  "identity": {
+    "pmid": "43086436",
+    "doi": "10.1038/s41586-026-11287-9",
+    "title": "Licensing mechanisms during RNA-guided DNA integration by type I-F3 CAST."
+  },
+  "content": {
+    "abstract": "Precise genomic integration of large DNA cargo remains a central challenge in genome engineering. CRISPR-associated transposases (CASTs)(1,2) offer a promising solution by coupling RNA-guided DNA recognition to transposon-mediated integration. Because of their exceptional targeting fidelity, type I-F3 CASTs have been a major research focus(1), yet the structural basis of their RNA-guided DNA integration has remained unclear. Here, using cryo-electron microscopy, computational protein design and functional assays, we report the licensing mechanisms that control DNA integration activity of Vibrio cholerae CAST (VchCAST). Structural determination was enabled by zero-shot computational redesign of TnsA, which enhanced integration activity by nearly two orders of magnitude without compromising specificity. The structure of the holo integration complex reveals the conformational licensing events that govern activation of the integration machinery at the on-target site. Multiple components (Cascade-TniQ, TnsC and TnsA-TnsB) undergo conformational changes upon assembly into the holo integration complex, and the catalytically competent state is stabilized only within the full assembly. Comparison with existing CAST integration complex structures reveals conserved architectural features, suggesting a common molecular basis for RNA-guided transposition across CASTs. Our findings establish a general mechanistic framework for RNA-guided DNA integration and demonstrate that protein design is a powerful strategy for engineering highly active CAST systems.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Fatma, Shirin",
+        "Dubey, Shubham",
+        "Truong, Vinh H",
+        "Park, Seong Guk",
+        "Wallace, Hailey M",
+        "Florez Ariza, Alfredo Jose",
+        "King, Isabella",
+        "Kellogg, Elizabeth H"
+      ],
+      "short_names": [
+        "Fatma S",
+        "Dubey S",
+        "Truong VH",
+        "Park SG",
+        "Wallace HM",
+        "Florez Ariza AJ",
+        "King I",
+        "Kellogg EH"
+      ],
+      "auids": [
+        "ORCID: 0009-0007-0343-2094",
+        "ORCID: 0000-0002-9664-3179"
+      ],
+      "affiliations": [
+        "Structural Biology Department, St Jude Children's Research Hospital, Memphis, TN, USA.",
+        "Structural Biology Department, St Jude Children's Research Hospital, Memphis, TN, USA.",
+        "Structural Biology Department, St Jude Children's Research Hospital, Memphis, TN, USA.",
+        "Structural Biology Department, St Jude Children's Research Hospital, Memphis, TN, USA.",
+        "Structural Biology Department, St Jude Children's Research Hospital, Memphis, TN, USA.",
+        "Center for Protein Design, Center of Excellence for Data Driven Discovery, St Jude Children's Research Hospital, Memphis, TN, USA.",
+        "Structural Biology Department, St Jude Children's Research Hospital, Memphis, TN, USA.",
+        "San Diego State University, San Diego, CA, USA.",
+        "Structural Biology Department, St Jude Children's Research Hospital, Memphis, TN, USA. elizabeth.kellogg@stjude.org."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Fatma, Shirin",
+        "short_name": "Fatma S",
+        "identifiers": [],
+        "affiliations": [
+          "Structural Biology Department, St Jude Children's Research Hospital, Memphis, TN, USA."
+        ]
+      },
+      {
+        "full_name": "Dubey, Shubham",
+        "short_name": "Dubey S",
+        "identifiers": [],
+        "affiliations": [
+          "Structural Biology Department, St Jude Children's Research Hospital, Memphis, TN, USA."
+        ]
+      },
+      {
+        "full_name": "Truong, Vinh H",
+        "short_name": "Truong VH",
+        "identifiers": [],
+        "affiliations": [
+          "Structural Biology Department, St Jude Children's Research Hospital, Memphis, TN, USA."
+        ]
+      },
+      {
+        "full_name": "Park, Seong Guk",
+        "short_name": "Park SG",
+        "identifiers": [],
+        "affiliations": [
+          "Structural Biology Department, St Jude Children's Research Hospital, Memphis, TN, USA."
+        ]
+      },
+      {
+        "full_name": "Wallace, Hailey M",
+        "short_name": "Wallace HM",
+        "identifiers": [],
+        "affiliations": [
+          "Structural Biology Department, St Jude Children's Research Hospital, Memphis, TN, USA.",
+          "Center for Protein Design, Center of Excellence for Data Driven Discovery, St Jude Children's Research Hospital, Memphis, TN, USA."
+        ]
+      },
+      {
+        "full_name": "Florez Ariza, Alfredo Jose",
+        "short_name": "Florez Ariza AJ",
+        "identifiers": [],
+        "affiliations": [
+          "Structural Biology Department, St Jude Children's Research Hospital, Memphis, TN, USA."
+        ]
+      },
+      {
+        "full_name": "King, Isabella",
+        "short_name": "King I",
+        "identifiers": [
+          "0009-0007-0343-2094"
+        ],
+        "affiliations": [
+          "San Diego State University, San Diego, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Kellogg, Elizabeth H",
+        "short_name": "Kellogg EH",
+        "identifiers": [
+          "0000-0002-9664-3179"
+        ],
+        "affiliations": [
+          "Structural Biology Department, St Jude Children's Research Hospital, Memphis, TN, USA. elizabeth.kellogg@stjude.org."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature"
+    ],
+    "journal_abbrev": [
+      "Nature"
+    ],
+    "pub_date": "2026 Nov 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:38",
+    "fetched_at": "2026-11-30 09:58:38"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43086436",
+      "42427635",
+      "43086443",
+      "42239233",
+      "36442503",
+      "42282781",
+      "37503092",
+      "35914146",
+      "36435179",
+      "40103227",
+      "37078593",
+      "41495894",
+      "40985776",
+      "34759315",
+      "36711804",
+      "38834066",
+      "36002573",
+      "37267904",
+      "37972161",
+      "31853065",
+      "36184667",
+      "37379212",
+      "42475469",
+      "42826193",
+      "42146515",
+      "42465468",
+      "42773127",
+      "33770501",
+      "34103093",
+      "36993517",
+      "42792750",
+      "34385391",
+      "37557170",
+      "36991112",
+      "40393858",
+      "42753721",
+      "40909480",
+      "40666904",
+      "39383864",
+      "43044597",
+      "39345383",
+      "34450043",
+      "34478496",
+      "42701218",
+      "38445989",
+      "31189177",
+      "40082411",
+      "36384163",
+      "40172964",
+      "40310292",
+      "40828659",
+      "39631148",
+      "38834067",
+      "35051352",
+      "35654042",
+      "36593413",
+      "12093750",
+      "36993567",
+      "41477825",
+      "37348112",
+      "15257292",
+      "24982178",
+      "40849322",
+      "42761512",
+      "42840375",
+      "43091943",
+      "38948825",
+      "27936513",
+      "39103341",
+      "28985564",
+      "38216671",
+      "43073414",
+      "37368499",
+      "33230293",
+      "37502928",
+      "40121081",
+      "35173349",
+      "42605670",
+      "39579910",
+      "38443218",
+      "36002571",
+      "39904990",
+      "8384534",
+      "41617991",
+      "42420722",
+      "40373119",
+      "40473912",
+      "41846987",
+      "41882360",
+      "28375731",
+      "40121087",
+      "38041553",
+      "14592987",
+      "38750051",
+      "29123204",
+      "33333018",
+      "31436506",
+      "28869593",
+      "33191911",
+      "31900425"
+    ],
+    "review": [
+      "43086436",
+      "42792750",
+      "40393858",
+      "43044597",
+      "39631148",
+      "42761512",
+      "42840375",
+      "43091943",
+      "38216671",
+      "39579910",
+      "38443218",
+      "28375731",
+      "38041553"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41586-026-11287-9",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1479",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}
