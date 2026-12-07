@@ -1,0 +1,192 @@
+{
+  "identity": {
+    "pmid": "43140501",
+    "doi": "10.3389/fphar.2026.1957820",
+    "title": "Drugs and genetics: an integrated approach to undergraduate pharmacology education."
+  },
+  "content": {
+    "abstract": "Drugs and genetics: an Introduction to Personalized Medicine (BIOL 348) is an upper-level undergraduate course examining the scientific and societal dimensions of pharmacology and genomics, focusing on how these fields shape individualized treatment strategies. The course tackles big questions such as: What is a drug? Why do not drugs work the same in everyone? And how can genetic insights improve the drug discovery pipeline? Students engage with foundational pharmacological principles (pharmacokinetics, pharmacodynamics, receptor theory, etc.) through lectures, primary literature discussions, hands-on laboratory work with zebrafish and CRISPR, and real-world case studies. A central theme is neuropharmacology, explored through the lens of epilepsy, where students use zebrafish to model seizure activity and test the effects of established and experimental antiseizure drugs. Beyond epilepsy, students explore the application of pharmacological principles to other central nervous system conditions, including anxiety disorders, schizophrenia, and substance use disorders. The course features guest speakers from academia, regulatory science, pharmaceutical development, and genetic counseling, offering exposure to diverse career paths in pharmacology. To promote equity and engagement, students create an educational video explaining their experiments in accessible language and present it to local middle schoolers during an end-of-semester demonstration day. This submission describes the structure and implementation of the course, along with anonymized, university-administered Student Evaluation of Instruction (SEI) data and descriptive performance on common course-embedded assessments from Spring 2023, Spring 2024, and Fall 2025. In all semesters, students rated the course highly in areas such as the educational value of the laboratory component, increased knowledge of the subject, and stimulation of critical and analytical thinking. Written feedback also emphasized the strong integration of laboratory and lecture content. Median aggregate quiz performance across the three offerings ranged from 85.0% to 87.5%, median Exam I performance from 85.0% to 90.0%, and median Exam II performance from 86.0% to 89.3%. These course-performance data complement, rather than replace, the SEI findings and are not interpreted as pre/post learning gains. This case study offers a practical and interdisciplinary model for pharmacology education. It centers curiosity, hands-on experimentation, and career exploration, helping students connect core scientific concepts to real-world contexts and future opportunities.",
+    "keywords": [
+      "case-based learning",
+      "course-based research",
+      "in vivo models",
+      "neuroscience",
+      "personalized medicine",
+      "pharmacogenomics",
+      "science communication",
+      "undergraduate pharmacology education"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Carpenter-Swanson, Colleen"
+      ],
+      "short_names": [
+        "Carpenter-Swanson C"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Biology, University of Richmond, Richmond, VA, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Carpenter-Swanson, Colleen",
+        "short_name": "Carpenter-Swanson C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biology, University of Richmond, Richmond, VA, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Frontiers in pharmacology"
+    ],
+    "journal_abbrev": [
+      "Front Pharmacol"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/06 00:00",
+    "fetched_at": "2026-12-07 09:57:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43140501",
+      "42475469",
+      "19830923",
+      "40683067",
+      "23912807",
+      "37131375",
+      "41200976",
+      "42311364",
+      "36321557",
+      "26571290",
+      "40074373",
+      "42715549",
+      "34592576",
+      "26447004",
+      "36638081",
+      "27229632",
+      "43068063",
+      "33620822",
+      "38873396",
+      "41199200",
+      "40749989",
+      "42561539",
+      "37769043",
+      "34552437",
+      "40766941",
+      "42972556",
+      "29262162",
+      "37465594",
+      "30726003",
+      "42578381",
+      "29233376",
+      "41873092",
+      "42318284",
+      "42062992",
+      "41902660",
+      "42120866",
+      "33036834",
+      "40229858",
+      "42317680",
+      "42906148",
+      "40165612",
+      "42574599",
+      "42819464",
+      "12228102",
+      "12431949",
+      "42192423",
+      "16526933",
+      "29550853",
+      "42116982",
+      "28679578",
+      "41299399",
+      "40642148",
+      "41623990",
+      "42314524",
+      "38515169",
+      "27813682",
+      "41483796",
+      "39791333",
+      "41348914",
+      "42718537",
+      "34552440",
+      "41996353",
+      "42210350",
+      "41430203",
+      "42587403",
+      "35593869",
+      "42152047",
+      "35146492",
+      "34344633",
+      "30081448",
+      "42035074",
+      "42214378",
+      "41494647",
+      "41680727",
+      "42853850",
+      "41588498",
+      "29904527",
+      "40537379",
+      "41384738",
+      "41564300",
+      "41187606",
+      "41547763",
+      "37425620",
+      "41652434",
+      "42110685",
+      "35784063",
+      "39119808",
+      "42931094",
+      "16315738",
+      "43026529",
+      "23494013",
+      "42919314",
+      "24599211",
+      "42559609",
+      "24496795",
+      "41645196",
+      "35127756",
+      "17181124",
+      "41123129",
+      "37465448"
+    ],
+    "review": [
+      "43140501",
+      "42311364",
+      "36321557",
+      "38873396",
+      "12228102"
+    ],
+    "pmc": [
+      "13833554"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.3389/fphar.2026.1957820",
+        "provider": "Frontiers Media SA",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

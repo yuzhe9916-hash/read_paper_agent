@@ -1,0 +1,248 @@
+{
+  "identity": {
+    "pmid": "43115993",
+    "doi": "10.21769/BioProtoc.5885",
+    "title": "A Step-by-Step UniDesign Protocol for the Fully Computational Design of PAM-Relaxed CRISPR-Cas Point-Mutation Variants."
+  },
+  "content": {
+    "abstract": "Engineering CRISPR nucleases with expanded protospacer-adjacent motif (PAM) compatibility can increase the number of genomic sites accessible to genome editing. This protocol describes a fully computational UniDesign workflow for engineering point-mutant Staphylococcus aureus Cas9 (SaCas9) variants with relaxed PAM recognition. Starting from the SaCas9-sgRNA-DNA complex structure, the protocol provides step-by-step instructions for installing and configuring UniDesign, preparing PAM-altered structural models, selecting mutable and repackable residues, constructing RESFILEs, performing three iterative design steps, and analyzing the resulting variants. The first step identifies substitutions that reduce energetic discrimination among four PAM models, yielding R1015H as the fixed background for subsequent design. The second step searches for compensatory mutations that restore protein-DNA binding strength through favorable, sequence-independent interactions. The third step combines promising substitutions to generate and prioritize triple mutants based on mean PAM-binding energy, mean absolute deviation, and structural plausibility. Designed for users with limited computational experience, this protocol enables reproduction of the SaCas9 PAM-relaxation workflow and provides an adaptable framework for engineering other protein-nucleic acid interactions. Key features * Provides a step-by-step, fully computational workflow for designing PAM-relaxed SaCas9 point-mutant variants using UniDesign. * Uses mutation-count and duplicate-sequence constraints to efficiently generate diverse single, double, and triple mutants. * Integrates cross-PAM energetic analysis with structural inspection to balance relaxed PAM specificity and retained protein-DNA binding strength. * Can be adapted to other protein-nucleic acid interfaces by modifying the input structure, design sites, allowed substitutions, and mutation constraints.",
+    "keywords": [
+      "Base editing",
+      "CRISPR-Cas9",
+      "Computational protein design",
+      "Genome editing",
+      "PAM relaxation",
+      "Staphylococcus aureus Cas9",
+      "UniDesign"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wang, Ethan S",
+        "Xu, Jayson Z",
+        "Tomic, Kristijan",
+        "Chen, Y Eugene",
+        "Huang, Xiaoqiang"
+      ],
+      "short_names": [
+        "Wang ES",
+        "Xu JZ",
+        "Tomic K",
+        "Chen YE",
+        "Huang X"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Center for Advanced Models for Translational Sciences and Therapeutics, University of Michigan Medical School, Ann Arbor, MI, USA.",
+        "Center for Advanced Models for Translational Sciences and Therapeutics, University of Michigan Medical School, Ann Arbor, MI, USA.",
+        "Center for Advanced Models for Translational Sciences and Therapeutics, University of Michigan Medical School, Ann Arbor, MI, USA.",
+        "Center for Advanced Models for Translational Sciences and Therapeutics, University of Michigan Medical School, Ann Arbor, MI, USA.",
+        "Center for Advanced Models for Translational Sciences and Therapeutics, University of Michigan Medical School, Ann Arbor, MI, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wang, Ethan S",
+        "short_name": "Wang ES",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Advanced Models for Translational Sciences and Therapeutics, University of Michigan Medical School, Ann Arbor, MI, USA."
+        ]
+      },
+      {
+        "full_name": "Xu, Jayson Z",
+        "short_name": "Xu JZ",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Advanced Models for Translational Sciences and Therapeutics, University of Michigan Medical School, Ann Arbor, MI, USA."
+        ]
+      },
+      {
+        "full_name": "Tomić, Kristijan",
+        "short_name": "Tomić K",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Advanced Models for Translational Sciences and Therapeutics, University of Michigan Medical School, Ann Arbor, MI, USA."
+        ]
+      },
+      {
+        "full_name": "Chen, Y Eugene",
+        "short_name": "Chen YE",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Advanced Models for Translational Sciences and Therapeutics, University of Michigan Medical School, Ann Arbor, MI, USA."
+        ]
+      },
+      {
+        "full_name": "Huang, Xiaoqiang",
+        "short_name": "Huang X",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Advanced Models for Translational Sciences and Therapeutics, University of Michigan Medical School, Ann Arbor, MI, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bio-protocol"
+    ],
+    "journal_abbrev": [
+      "Bio Protoc"
+    ],
+    "pub_date": "2026 Nov 20",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/01 11:32",
+    "fetched_at": "2026-12-07 09:57:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43115993",
+      "42090299",
+      "41497657",
+      "37078688",
+      "26317473",
+      "32241913",
+      "30924644",
+      "41991526",
+      "26098369",
+      "41288355",
+      "26524662",
+      "31570596",
+      "41217062",
+      "32790142",
+      "31198958",
+      "41629462",
+      "30718489",
+      "30928636",
+      "39171866",
+      "39829748",
+      "42610742",
+      "40949960",
+      "39743295",
+      "40146191",
+      "43015543",
+      "40273916",
+      "36848598",
+      "35411720",
+      "26680661",
+      "26683213",
+      "31603896",
+      "29512652",
+      "41324601",
+      "36361580",
+      "26990991",
+      "40004545",
+      "40376084",
+      "33346713",
+      "35468907",
+      "28529507",
+      "39543038",
+      "41538317",
+      "30559100",
+      "43000447",
+      "28781234",
+      "39111827",
+      "28595896",
+      "29486239",
+      "34011687",
+      "29247600",
+      "26990992",
+      "37735239",
+      "30928637",
+      "27226350",
+      "27317783",
+      "41174319",
+      "38600752",
+      "39499471",
+      "38733582",
+      "41532605",
+      "33398158",
+      "37389931",
+      "39522681",
+      "39929897",
+      "43065054",
+      "27586692",
+      "39387219",
+      "32016561",
+      "42106677",
+      "40262634",
+      "30691644",
+      "32130891",
+      "40777797",
+      "36309502",
+      "36305010",
+      "36549468",
+      "35950852",
+      "26289666",
+      "38667371",
+      "34824292",
+      "33483498",
+      "34133740",
+      "27210042",
+      "28484024",
+      "30927491",
+      "38688943",
+      "27371591",
+      "35804405",
+      "25079318",
+      "41254256",
+      "34661426",
+      "39409191",
+      "32494703",
+      "43108133",
+      "32258048",
+      "26875867",
+      "30239882",
+      "25398355",
+      "32327447",
+      "33636398"
+    ],
+    "review": [
+      "43115993",
+      "32016561",
+      "36305010",
+      "33483498"
+    ],
+    "pmc": [
+      "13817922"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43115993/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3445",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://bio-protocol.org/e5885",
+        "provider": "Bio-Protocol, LLC",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

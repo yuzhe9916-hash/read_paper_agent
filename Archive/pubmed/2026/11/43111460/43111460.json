@@ -1,0 +1,288 @@
+{
+  "identity": {
+    "pmid": "43111460",
+    "doi": "10.1007/s00425-026-05232-3",
+    "title": "Evolutionary genomics and molecular breeding of tea tree (Melaleuca alternifolia): a synthesis of evolutionary, genomic, and biotechnological approaches."
+  },
+  "content": {
+    "abstract": "This study establishes a comprehensive TPS evolutionary framework and delivers candidate genes to accelerate precision breeding for enhanced tea tree oil production. Melaleuca alternifolia, widely recognized as the tea tree, is a globally significant source of essential oil (TTO) valued for its potent antimicrobial and therapeutic properties. Despite its economic importance, a comprehensive synthesis linking its evolutionary history with modern biotechnological advancements remains lacking. The evolutionary analyses place M. alternifolia within the Melaleuceae family, revealing a shared ancestry and strong genomic synteny with eucalypts. While eucalypts possess massive terpene synthase (TPS) gene families, M. alternifolia features a more specialized repertoire of 58 functional TPS genes, predominantly organized in tandem clusters. Chemotypic diversity in this species is largely governed by a 400-kb TPS supergene region, which underlies the Mendelian-like inheritance of essential oil profiles. This review highlights the role of molecular markers, ranging from traditional SSRs to high-throughput SNPs, in analyzing population structure, underpinning genome-wide association studies (GWAS) to identify trait-linked loci, and enabling marker-assisted selection (MAS) to improve oil yield and quality. The advanced genetic tools, such as CRISPR/Cas genome editing and genomic selection, enable optimization of commercially important traits while preserving adaptive potential. This integrative perspective supports the development of sustainable production systems that balance industrial demands with long-term ecological resilience and the conservation of biodiversity for this iconic Australian species.",
+    "keywords": [
+      "Biotechnology",
+      "Genetics",
+      "Plant tissue culture",
+      "Tea tree",
+      "Terpenes"
+    ],
+    "mesh_terms": [
+      "*Melaleuca/genetics/metabolism",
+      "Genomics",
+      "Tea Tree Oil/metabolism",
+      "*Plant Breeding/methods",
+      "Biotechnology",
+      "*Evolution, Molecular",
+      "Genome, Plant/genetics",
+      "Alkyl and Aryl Transferases/genetics/metabolism",
+      "Genome-Wide Association Study"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Mudasir, Muhammad",
+        "Javed, Muhammad Uzair",
+        "Mahmood, Tehreem",
+        "Abeyawardana, Oushadee A J",
+        "Palove-Balang, Peter",
+        "Viehmannova, Iva"
+      ],
+      "short_names": [
+        "Mudasir M",
+        "Javed MU",
+        "Mahmood T",
+        "Abeyawardana OAJ",
+        "Palove-Balang P",
+        "Viehmannova I"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-2033-8768"
+      ],
+      "affiliations": [
+        "Department of Crop Science and Agroforestry, Faculty of Tropical AgriSciences, Czech University of Life Sciences Prague, Kamycka 129, 165 00, Prague-Suchdol, Czech Republic. mudasir@ftz.czu.cz.",
+        "Department of Crop Science and Agroforestry, Faculty of Tropical AgriSciences, Czech University of Life Sciences Prague, Kamycka 129, 165 00, Prague-Suchdol, Czech Republic.",
+        "Department of Crop Science and Agroforestry, Faculty of Tropical AgriSciences, Czech University of Life Sciences Prague, Kamycka 129, 165 00, Prague-Suchdol, Czech Republic.",
+        "Czech Agrifood Research Center, Prague 6-Ruzyne, Czech Republic.",
+        "Institute of Biology and Ecology, Faculty of Science, P.J. Safarik University in Kosice, Kosice, Slovakia.",
+        "Department of Crop Science and Agroforestry, Faculty of Tropical AgriSciences, Czech University of Life Sciences Prague, Kamycka 129, 165 00, Prague-Suchdol, Czech Republic. viehmann@ftz.czu.cz."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Mudasir, Muhammad",
+        "short_name": "Mudasir M",
+        "identifiers": [
+          "0000-0002-2033-8768"
+        ],
+        "affiliations": [
+          "Department of Crop Science and Agroforestry, Faculty of Tropical AgriSciences, Czech University of Life Sciences Prague, Kamýcká 129, 165 00, Prague-Suchdol, Czech Republic. mudasir@ftz.czu.cz."
+        ]
+      },
+      {
+        "full_name": "Javed, Muhammad Uzair",
+        "short_name": "Javed MU",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Crop Science and Agroforestry, Faculty of Tropical AgriSciences, Czech University of Life Sciences Prague, Kamýcká 129, 165 00, Prague-Suchdol, Czech Republic."
+        ]
+      },
+      {
+        "full_name": "Mahmood, Tehreem",
+        "short_name": "Mahmood T",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Crop Science and Agroforestry, Faculty of Tropical AgriSciences, Czech University of Life Sciences Prague, Kamýcká 129, 165 00, Prague-Suchdol, Czech Republic."
+        ]
+      },
+      {
+        "full_name": "Abeyawardana, Oushadee A J",
+        "short_name": "Abeyawardana OAJ",
+        "identifiers": [],
+        "affiliations": [
+          "Czech Agrifood Research Center, Prague 6-Ruzyně, Czech Republic."
+        ]
+      },
+      {
+        "full_name": "Paľove-Balang, Peter",
+        "short_name": "Paľove-Balang P",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Biology and Ecology, Faculty of Science, P.J. Šafárik University in Košice, Košice, Slovakia."
+        ]
+      },
+      {
+        "full_name": "Viehmannová, Iva",
+        "short_name": "Viehmannová I",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Crop Science and Agroforestry, Faculty of Tropical AgriSciences, Czech University of Life Sciences Prague, Kamýcká 129, 165 00, Prague-Suchdol, Czech Republic. viehmann@ftz.czu.cz."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Planta"
+    ],
+    "journal_abbrev": [
+      "Planta"
+    ],
+    "pub_date": "2026 Nov 30",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/30 18:34",
+    "fetched_at": "2026-12-07 09:57:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43111460",
+      "37737003",
+      "42475469",
+      "28978322",
+      "41068364",
+      "36513867",
+      "36824337",
+      "39506826",
+      "38175288",
+      "28771760",
+      "41313490",
+      "32709943",
+      "40076733",
+      "40869008",
+      "20509043",
+      "41229065",
+      "40856885",
+      "29523839",
+      "33918244",
+      "28797912",
+      "42754670",
+      "34638922",
+      "40155810",
+      "28078415",
+      "31066055",
+      "42218276",
+      "39304579",
+      "42389853",
+      "39587483",
+      "26239409",
+      "28782167",
+      "41468955",
+      "40434651",
+      "42788903",
+      "34685914",
+      "37455134",
+      "41965514",
+      "41081913",
+      "31513654",
+      "23256150",
+      "15009716",
+      "42470460",
+      "27499678",
+      "37640030",
+      "22083482",
+      "42970151",
+      "39094571",
+      "40806519",
+      "32097972",
+      "42439591",
+      "38963439",
+      "41595513",
+      "37175338",
+      "41096818",
+      "42690503",
+      "23544156",
+      "11131302",
+      "42245112",
+      "29228905",
+      "40097782",
+      "40612601",
+      "41064763",
+      "41546796",
+      "41592905",
+      "37046207",
+      "30421144",
+      "36293169",
+      "37569803",
+      "41391185",
+      "15148100",
+      "30524463",
+      "32131725",
+      "42551681",
+      "32450202",
+      "41213911",
+      "41555063",
+      "11275586",
+      "42196225",
+      "42277668",
+      "31405506",
+      "21443633",
+      "37033604",
+      "15473330",
+      "21854197",
+      "15817219",
+      "39858541",
+      "22398149",
+      "36324064",
+      "37494068",
+      "42304680",
+      "30893764",
+      "36626923",
+      "23481659",
+      "40407329",
+      "33119236",
+      "29891736",
+      "42496826",
+      "24315850",
+      "42210061",
+      "41483119"
+    ],
+    "review": [
+      "43111460",
+      "41068364",
+      "39506826",
+      "41313490",
+      "40869008",
+      "40856885",
+      "34638922",
+      "39304579",
+      "42389853",
+      "26239409",
+      "28782167",
+      "41468955",
+      "40434651",
+      "34685914",
+      "37455134",
+      "41081913",
+      "42970151",
+      "40806519",
+      "42690503",
+      "42245112",
+      "40612601",
+      "41064763",
+      "41546796",
+      "41592905",
+      "36293169",
+      "30524463",
+      "42551681",
+      "32450202",
+      "42196225",
+      "21443633",
+      "37033604",
+      "15473330",
+      "42304680",
+      "33119236",
+      "41483119"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.doi.org/10.1007/s00425-026-05232-3",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

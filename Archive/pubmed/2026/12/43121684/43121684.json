@@ -1,0 +1,353 @@
+{
+  "identity": {
+    "pmid": "43121684",
+    "doi": "10.2147/IJN.S653268",
+    "title": "Nanotechnology for Blood-Brain Barrier Drug Delivery: A Review of Mechanisms, Therapeutic Platforms, and Emerging Precision Strategies."
+  },
+  "content": {
+    "abstract": "Neurological disorders, including Alzheimer's disease, Parkinson's disease, epilepsy, and glioblastoma, impose a substantial global health burden, and effective treatment remains constrained by the blood-brain barrier (BBB), which restricts the delivery of most pharmacological and biological agents to the central nervous system (CNS). This review aims to provide an integrated overview of nanotechnology-based strategies for BBB drug delivery, covering the structure and principal transport mechanisms of the BBB (receptor-mediated, adsorptive-mediated, and transporter-mediated), major nanocarrier platforms (liposomes, polymeric nanoparticles, dendrimers, solid lipid nanoparticles, exosomes, hydrogels, and lipid nanoparticles), the delivery of nucleic acid therapeutics such as mRNA, siRNA, and CRISPR-based genome-editing systems, and emerging precision approaches informed by connectomics, functional neuroimaging, single-cell and spatial omics, and artificial intelligence. Key knowledge gaps include the limited comparability of brain-exposure data across studies, incomplete understanding of intracellular trafficking after endothelial uptake, and limited cell-type-specific delivery, while the main translational challenges relate to safety, immunogenicity, reproducible manufacturing, and clinical validation. Overall, combining improved BBB-transport design with molecular, cellular, and network-level information may support more precise and individualized CNS therapies, but clinical progress will depend on standardized evaluation, rigorous safety assessment, and validation in clinically relevant models.",
+    "keywords": [
+      "blood brain barrier",
+      "drug delivery",
+      "lipid nanoparticles",
+      "nanotechnology",
+      "precision nanomedicine"
+    ],
+    "mesh_terms": [
+      "*Blood-Brain Barrier/metabolism",
+      "Humans",
+      "Animals",
+      "*Drug Delivery Systems/methods",
+      "*Nanotechnology/methods",
+      "Nanoparticles/chemistry",
+      "Nanomedicine",
+      "Precision Medicine"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ahmadirad, Nooshin",
+        "Sabermahani, Farveh",
+        "Zolfaghari, Samira",
+        "Abouei Mehrizi, Sarina Sadat",
+        "Joghataei, Mohammad Taghi"
+      ],
+      "short_names": [
+        "Ahmadirad N",
+        "Sabermahani F",
+        "Zolfaghari S",
+        "Abouei Mehrizi SS",
+        "Joghataei MT"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Cellular and Molecular Research Center, Iran University of Medical Sciences, Tehran, Iran.",
+        "National Brain Center, Iran University of Medical Sciences, Tehran, Iran.",
+        "Department of Artificial Intelligence in Medicine, Faculty of Advanced Technologies in Medicine, Iran University of Medical Sciences, Tehran, Iran.",
+        "Cellular and Molecular Research Center, Iran University of Medical Sciences, Tehran, Iran.",
+        "Department of Tissue Engineering & Regenerative Medicine, Faculty of Advanced Technologies in Medicine, Iran University of Medical Sciences, Tehran, Iran.",
+        "Eye Research Center, The Five Senses Health Institute, Moheb Kowsar Hospital, Iran University of Medical Sciences, Tehran, Iran.",
+        "Student Research Committee, Iran University of Medical Sciences, Tehran, Iran.",
+        "Cellular and Molecular Research Center, Iran University of Medical Sciences, Tehran, Iran.",
+        "National Brain Center, Iran University of Medical Sciences, Tehran, Iran.",
+        "Department of Artificial Intelligence in Medicine, Faculty of Advanced Technologies in Medicine, Iran University of Medical Sciences, Tehran, Iran.",
+        "Department of Tissue Engineering & Regenerative Medicine, Faculty of Advanced Technologies in Medicine, Iran University of Medical Sciences, Tehran, Iran.",
+        "Department of Neuroscience, Faculty of Advanced Technologies in Medicine, Iran University of Medical Sciences, Tehran, Iran."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ahmadirad, Nooshin",
+        "short_name": "Ahmadirad N",
+        "identifiers": [],
+        "affiliations": [
+          "Cellular and Molecular Research Center, Iran University of Medical Sciences, Tehran, Iran.",
+          "National Brain Center, Iran University of Medical Sciences, Tehran, Iran."
+        ]
+      },
+      {
+        "full_name": "Sabermahani, Farveh",
+        "short_name": "Sabermahani F",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Artificial Intelligence in Medicine, Faculty of Advanced Technologies in Medicine, Iran University of Medical Sciences, Tehran, Iran."
+        ]
+      },
+      {
+        "full_name": "Zolfaghari, Samira",
+        "short_name": "Zolfaghari S",
+        "identifiers": [],
+        "affiliations": [
+          "Cellular and Molecular Research Center, Iran University of Medical Sciences, Tehran, Iran.",
+          "Department of Tissue Engineering & Regenerative Medicine, Faculty of Advanced Technologies in Medicine, Iran University of Medical Sciences, Tehran, Iran."
+        ]
+      },
+      {
+        "full_name": "Abouei Mehrizi, Sarina Sadat",
+        "short_name": "Abouei Mehrizi SS",
+        "identifiers": [],
+        "affiliations": [
+          "Eye Research Center, The Five Senses Health Institute, Moheb Kowsar Hospital, Iran University of Medical Sciences, Tehran, Iran.",
+          "Student Research Committee, Iran University of Medical Sciences, Tehran, Iran."
+        ]
+      },
+      {
+        "full_name": "Joghataei, Mohammad Taghi",
+        "short_name": "Joghataei MT",
+        "identifiers": [],
+        "affiliations": [
+          "Cellular and Molecular Research Center, Iran University of Medical Sciences, Tehran, Iran.",
+          "National Brain Center, Iran University of Medical Sciences, Tehran, Iran.",
+          "Department of Artificial Intelligence in Medicine, Faculty of Advanced Technologies in Medicine, Iran University of Medical Sciences, Tehran, Iran.",
+          "Department of Tissue Engineering & Regenerative Medicine, Faculty of Advanced Technologies in Medicine, Iran University of Medical Sciences, Tehran, Iran.",
+          "Department of Neuroscience, Faculty of Advanced Technologies in Medicine, Iran University of Medical Sciences, Tehran, Iran."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of nanomedicine"
+    ],
+    "journal_abbrev": [
+      "Int J Nanomedicine"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/02 11:33",
+    "fetched_at": "2026-12-07 09:57:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43121684",
+      "42168994",
+      "41930767",
+      "40264324",
+      "42899172",
+      "41272752",
+      "42991728",
+      "38551038",
+      "42311424",
+      "40911028",
+      "42886392",
+      "42298558",
+      "42136242",
+      "42742907",
+      "42287757",
+      "41981211",
+      "35909283",
+      "42101470",
+      "41321379",
+      "41354641",
+      "41453462",
+      "43046100",
+      "42547457",
+      "31982574",
+      "42492068",
+      "24910011",
+      "39769066",
+      "42788230",
+      "42886329",
+      "41340272",
+      "42610050",
+      "41950645",
+      "42945283",
+      "40415330",
+      "30308256",
+      "42758253",
+      "40949612",
+      "42788327",
+      "42083542",
+      "32842530",
+      "42861801",
+      "41254247",
+      "42925050",
+      "42749965",
+      "42576814",
+      "36770950",
+      "41924453",
+      "41663025",
+      "42891984",
+      "40828479",
+      "42664828",
+      "40624508",
+      "32851962",
+      "35970274",
+      "20199661",
+      "42813639",
+      "40697447",
+      "39980282",
+      "41131967",
+      "41340279",
+      "42149294",
+      "41266712",
+      "41873211",
+      "39638950",
+      "42862306",
+      "42832092",
+      "41031431",
+      "24550672",
+      "29466890",
+      "39788400",
+      "42403537",
+      "22100125",
+      "42252165",
+      "41570650",
+      "34479020",
+      "42719214",
+      "42797450",
+      "42083963",
+      "41590318",
+      "41865126",
+      "35650613",
+      "41518071",
+      "42292037",
+      "40032217",
+      "40350610",
+      "41666794",
+      "30721725",
+      "42983547",
+      "42883810",
+      "39297726",
+      "39513304",
+      "27678173",
+      "40114579",
+      "39832031",
+      "41910152",
+      "40921132",
+      "37424345",
+      "41869396",
+      "37776736",
+      "42764574"
+    ],
+    "review": [
+      "43121684",
+      "42168994",
+      "41930767",
+      "40264324",
+      "42899172",
+      "41272752",
+      "42991728",
+      "38551038",
+      "42311424",
+      "40911028",
+      "42886392",
+      "42298558",
+      "42136242",
+      "42742907",
+      "42287757",
+      "41981211",
+      "35909283",
+      "42101470",
+      "41321379",
+      "41354641",
+      "41453462",
+      "43046100",
+      "42547457",
+      "31982574",
+      "42492068",
+      "24910011",
+      "39769066",
+      "42788230",
+      "42886329",
+      "42610050",
+      "42945283",
+      "40415330",
+      "30308256",
+      "42758253",
+      "40949612",
+      "42788327",
+      "32842530",
+      "41254247",
+      "42925050",
+      "42749965",
+      "42576814",
+      "36770950",
+      "41924453",
+      "41663025",
+      "42891984",
+      "40828479",
+      "42664828",
+      "40624508",
+      "32851962",
+      "35970274",
+      "20199661",
+      "40697447",
+      "39980282",
+      "41131967",
+      "42149294",
+      "41266712",
+      "41873211",
+      "39638950",
+      "42862306",
+      "42832092",
+      "41031431",
+      "24550672",
+      "29466890",
+      "39788400",
+      "42403537",
+      "22100125",
+      "42252165",
+      "41570650",
+      "34479020",
+      "42719214",
+      "42797450",
+      "42083963",
+      "41590318",
+      "41865126",
+      "35650613",
+      "41518071",
+      "42292037",
+      "40032217",
+      "40350610",
+      "41666794",
+      "30721725",
+      "42983547",
+      "42883810",
+      "39297726",
+      "39513304",
+      "27678173",
+      "40114579",
+      "39832031",
+      "41910152",
+      "40921132",
+      "37424345",
+      "41869396",
+      "37776736"
+    ],
+    "pmc": [
+      "13821096"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43121684/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.2147/IJN.S653268",
+        "provider": "Dove Medical Press",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

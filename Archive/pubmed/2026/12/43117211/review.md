@@ -1,0 +1,71 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Conceptual design, claimed mechanism, and stated performance metrics as reported in the abstract
+- **Shared manuscript claim summary** The authors report a CRISPR-Cas12a system gated by endogenous HClO via a phosphorothioate (PS) linker attached to the crRNA 3'-terminus. The system is claimed to remain dormant until HClO cleaves the PS linker, releasing steric blockade and enabling Cas12a trans-cleavage only when both HClO and miR-155 are present, achieving high-fidelity imaging in inflamed cells.
+- **Visible evidence base** Abstract text only; no figures, experimental protocols, or quantitative data provided
+- **Missing materials affecting confidence** Full experimental details, characterization data (gel shifts, cleavage kinetics, fluorescence traces), cell imaging data, specificity controls, cytotoxicity data, and comparison with existing methods
+
+## Reviewer
+- **Overall assessment** The conceptual design is clever and potentially impactful, combining an endogenous chemical trigger (HClO) with CRISPR-Cas12a for inflammation-associated miRNA imaging. The PS-linker-based steric gating strategy is mechanistically plausible and addresses a real need for activatable CRISPR systems. However, the abstract alone provides no quantitative evidence for the key claims: gating efficiency, signal-to-background ratio, specificity in complex biological environments, or functional performance in living cells. The case is conceptually attractive but experimentally unverified from the supplied material.
+- **Who would be interested in the results, and why** Researchers in CRISPR-based diagnostics and imaging, chemical biology groups developing activatable probes for reactive oxygen species, and investigators studying inflammation-associated biomarkers. The gating strategy could also interest those working on spatiotemporally controlled gene editing or biosensing.
+- **Major strengths** The design logic is clear and elegant. Using an endogenous disease-associated chemical stimulus rather than exogenous triggers is a meaningful advance. The dual-requirement logic (HClO AND miR-155) for activation is a sound approach to reduce false positives. The PS linker chemistry is well-precedented and likely to be robust.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "In the absence of HClO, the hairpin structure sterically hinders the assembly of the functional Cas12a ribonucleoprotein complex, maintaining the system in a dormant state."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract claims complete dormancy in the absence of HClO, but no quantitative data are presented on the extent of steric blockade, residual background activity, or the fold-activation upon HClO addition. Without these numbers, the "dormant state" claim is unsubstantiated.
+  - **Why it matters** The entire value proposition rests on low background in normal cells. If the hairpin only partially inhibits Cas12a assembly, the system would produce significant false-positive signals, undermining the claimed high-fidelity imaging.
+  - **Resolution test** Provide gel-shift or fluorescence data showing the fraction of active RNP complex in the absence vs. presence of HClO, with quantified fold-activation and residual activity levels.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Specificity evidence
+  - **Claim pointer** "This system works only when HClO and miR-155 are simultaneously present, enabling high-fidelity imaging in inflamed cells while minimizing background noise in normal cells."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract claims AND-gate behavior, but no data are shown for the four possible input combinations (HClO+/miR-155+, HClO+/miR-155−, HClO−/miR-155+, HClO−/miR-155−). Cross-reactivity with other reactive oxygen species or structurally similar miRNAs is not addressed.
+  - **Why it matters** Inflammatory environments contain multiple ROS species simultaneously. If other oxidants also cleave the PS linker, the system would not be HClO-specific. Similarly, miR-155 family members or other miRNAs could potentially activate Cas12a if guide complementarity is not perfect.
+  - **Resolution test** Provide a specificity matrix showing fluorescence output for all four input combinations, plus a panel of other ROS (H2O2, ONOO−, •OH, etc.) and a panel of off-target miRNAs.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** In vivo relevance
+  - **Claim pointer** "enabling high-fidelity imaging in inflamed cells"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** No imaging data are presented. The abstract claims successful imaging in inflamed cells, but no cell images, quantification of fluorescence, or comparison with controls are shown.
+  - **Why it matters** The title and abstract promise a working imaging system in living cells. Without actual imaging data, the central claim of the paper is unverified.
+  - **Resolution test** Provide representative fluorescence images of inflamed vs. normal cells, with quantified signal-to-background ratios and appropriate controls (e.g., miR-155 knockdown, HClO scavenger treatment).
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Mechanistic clarity
+  - **Affected element** PS linker cleavage mechanism
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract states the PS linker undergoes "specific oxidative cleavage" by HClO, but the exact chemistry (e.g., sulfur oxidation to sulfonate, strand scission) is not described.
+  - **Required correction** Briefly describe the chemical mechanism of PS cleavage by HClO, or cite the relevant precedent.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Generalizability
+  - **Affected element** "versatile paradigm" claim
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract claims this is a "versatile paradigm" for other CRISPR systems, but only one crRNA/miRNA pair is demonstrated.
+  - **Required correction** Either temper the generalizability claim or provide at least one additional example with a different crRNA target.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Quantitative context
+  - **Affected element** Performance comparison
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** No comparison with existing activatable CRISPR systems or alternative miRNA imaging probes is provided.
+  - **Required correction** Add a sentence or table comparing detection limits, activation kinetics, or signal-to-background with prior art.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (dormancy quantification), R1-M2 (AND-gate specificity matrix), R1-M3 (actual imaging data in cells)
+- **Assessment against Nature-style criteria** Originality: the PS-linker gating concept is novel and distinct from prior photo- or small-molecule-gated CRISPR systems. Scientific importance: inflammation-associated miRNA imaging is clinically relevant, and an endogenous-trigger approach could have broad utility. Interdisciplinary readership: the work bridges chemical biology, CRISPR technology, and inflammation biology, which would appeal to a broad audience. Technical soundness: the mechanism is plausible, but the abstract provides no experimental verification, so technical soundness cannot be assessed. Readability for nonspecialists: the abstract is well-written and accessible, with clear logic and minimal jargon.
+- **Recommendation posture** Currently not established from the provided evidence. The concept is promising and the design is elegant, but the abstract alone does not provide sufficient experimental support for the central claims. A full manuscript with quantitative characterization and imaging data could change this assessment.
+
+## Risk / unsupported claims
+- "Maintaining the system in a dormant state" is unsupported without quantitative background activity data.
+- "High-fidelity imaging in inflamed cells" is unsupported without actual imaging data.
+- "Minimizing background noise in normal cells" is unsupported without quantitative signal-to-background measurements.
+- "Versatile paradigm" is an overreach based on a single demonstration.
+- The specificity of HClO over other ROS is claimed but not demonstrated.

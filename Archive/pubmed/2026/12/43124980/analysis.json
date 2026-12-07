@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43124980",
+  "title": "Structure-Guided Engineering of Cas12a Activators for Uracil-DNA Glycosylase Activity Detection.",
+  "authors": "Zhang, Jianhong; He, Xin; Huang, Jing; Fu, Siyi; Xia, Ruili; Cheng, Cheng; He, Guowei; Cao, Ling; Chen, Jianmei; Guo, Lirong; Lv, Xiang; Deng, Liping; Shi, Jing; Li, Pu",
+  "journal": "ACS synthetic biology",
+  "published_date": "2026-12-02",
+  "window": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "score": 5,
+  "one_liner_zh": "该文通过结构引导设计Cas12a激活子，将UDG引发的碱基切除修复与Cas12a反式切割偶联用于UDG活性检测，虽涉及Cas12a激活机制和DNA修复，但核心是生物传感应用而非碱基编辑或交错切割的分子机制研究。",
+  "abstract": "Directly transducing enzyme-induced DNA remodeling into programmable CRISPR output remains challenging. Here, we report a structure-guided Cas12a activation strategy that couples uracil-DNA glycosylase (UDG)-initiated base excision repair to amplified fluorescence signaling. By exploiting the distinct activation requirements of double-stranded and single-stranded DNA under different protospacer-adjacent motif contexts, we defined a structural gating rule and incorporated it into a repair-responsive DNA activator. UDG-mediated uracil excision followed by apurinic/apyrimidinic endonuclease 1 (APE1) cleavage exposed a concealed toehold, triggered toehold-mediated strand displacement with crRNA, and activated Cas12a trans-cleavage. Under optimized conditions, the system enabled kinetic quantification of UDG activity over 0.005-0.5 U/mL, with an estimated detection limit of 9.5 x 10-4 U/mL and high specificity. Cell-number-dependent responses were further obtained from MCF-7 and MCF-10A cell lysates. These findings demonstrate that rational engineering of Cas12a activator architecture enables the development of a structurally gated biosensor for sensitive UDG activity detection.",
+  "abstract_zh": "直接将酶诱导的DNA重塑转导为可编程的CRISPR输出仍具挑战性。在此，我们报告了一种结构引导的Cas12a激活策略，该策略将尿嘧啶-DNA糖基化酶（UDG）启动的碱基切除修复与放大荧光信号偶联。通过利用双链和单链DNA在不同前间隔区邻近基序背景下的不同激活要求，我们定义了一个结构门控规则，并将其整合到一种修复响应性DNA激活子中。UDG介导的尿嘧啶切除随后由脱嘌呤/脱嘧啶核酸内切酶1（APE1）切割，暴露隐藏的立足点，触发与crRNA的立足点介导链置换，并激活Cas12a反式切割。在优化条件下，该系统实现了对UDG活性的动力学定量，检测范围为0.005-0.5 U/mL，估计检测限为9.5 x 10-4 U/mL，且具有高特异性。进一步从MCF-7和MCF-10A细胞裂解物中获得了细胞数量依赖性响应。这些发现表明，对Cas12a激活子架构的合理工程能够开发出用于灵敏UDG活性检测的结构门控生物传感器。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43124980/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43124980/",
+  "paper_page_path": "papers/pubmed/43124980/index.html"
+}

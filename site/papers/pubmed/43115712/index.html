@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biological network organization, not generic graph topology, drives graph-based gene essentiality prediction. · CRISPR and repair</title>
+  <link rel="stylesheet" href="/read_paper_agent/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/read_paper_agent/">CRISPR and repair</a>
+    <nav>
+      <a href="/read_paper_agent/">本周</a>
+      <a href="/read_paper_agent/archive.html">归档</a>
+      <a href="/read_paper_agent/search.html">搜索</a>
+    </nav>
+  </header>
+  <main>
+<article class="paper">
+  <div class="paper-head">
+    <span class="score score-low">2</span>
+    <div>
+      <h1>Biological network organization, not generic graph topology, drives graph-based gene essentiality prediction.</h1>
+      <div class="meta">Rahimi, Setareh; Bonner, Stephen; Afzal, Avid; Milo, Marta; Morrissey, Edward; Petsalaki, Evangelia</div>
+      <div class="meta muted">
+        
+        <span class="journal">Bioinformatics advances</span>
+        · 2026-12-01
+         · 全文(pmc)
+         · <a href="https://pubmed.ncbi.nlm.nih.gov/43115712/">原文</a>
+      </div>
+      <p class="one-liner">该研究利用图神经网络预测基因必需性，关注网络拓扑与特征对齐，但对象为基因必需性预测，不涉及CRISPR、交错切割或碱基编辑的分子机制，仅边缘相关。</p>
+    </div>
+  </div>
+  
+  <section>
+    <h2>摘要</h2>
+    <div class="md">MOTIVATION: Predicting gene essentiality can reveal cancer vulnerabilities, but whether graph neural networks benefit from biologically meaningful connectivity rather than generic graph structure remains unclear. RESULTS: We evaluated 2741 genes across three tissues using repeated gene-level cross-validation. GraphSAGE outperformed a capacity-matched multilayer perceptron and achieved comparable mean squared error to random forest, with higher Matthews correlation coefficients. The biological interaction network outperformed 25 degree-preserving rewired and 25 fully random networks, with no randomized realization matching its performance. Removing network-derived features minimally affected the biological network but substantially impaired randomized networks, suggesting that message passing exploits biological connectivity. Permuting stable gene-level or complete gene feature profiles also reduced performance, demonstrating the importance of biologically aligned features. However, per-gene correlations remained near zero, indicating limited prediction of context-specific variation. Adding global attention did not improve performance over local message passing. These findings support complementary contributions from biological network organization and aligned gene features to generalization across unseen genes. AVAILABILITY AND IMPLEMENTATION: Data are publicly available from the Cancer Dependency Map and STRING databases. Code is available at https://github.com/Whole-Cell-Signalling/gnn-sko-essentiality.</div>
+  </section>
+  
+  
+  <section>
+    <h2>摘要翻译</h2>
+    <div class="md">动机：预测基因必需性可以揭示癌症的脆弱性，但图神经网络是否受益于具有生物学意义的连接性而非通用图结构仍不清楚。结果：我们使用重复的基因水平交叉验证，在三种组织中评估了2741个基因。GraphSAGE优于容量匹配的多层感知器，并实现了与随机森林相当的均方误差，且具有更高的马修斯相关系数。生物相互作用网络优于25个保持度数的重连网络和25个完全随机网络，没有随机化实现能达到其性能。移除网络衍生特征对生物网络影响最小，但显著损害了随机化网络，这表明消息传递利用了生物连接性。置换稳定的基因水平或完整基因特征谱也降低了性能，证明了生物学对齐特征的重要性。然而，每个基因的相关性仍接近零，表明对上下文特异性变化的预测有限。添加全局注意力并未比局部消息传递提高性能。这些发现支持生物网络组织和对齐基因特征对跨未见基因泛化的互补贡献。可用性和实现：数据可从癌症依赖性图谱和STRING数据库公开获取。代码可在https://github.com/Whole-Cell-Signalling/gnn-sko-essentiality获取。</div>
+  </section>
+  
+  
+  
+</article>
+</main>
+</body>
+</html>

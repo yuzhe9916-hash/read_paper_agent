@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43117211",
+  "title": "Endogenous HClO-Activatable CRISPR-Cas12a System for Inflammation-Associated MicroRNA Imaging in Living Cells.",
+  "authors": "Li, Sheng; Teng, Yuling; Li, Han; Pu, Xingxiang; Jiang, Ling; Deng, Wenfang; Xiong, Erhu; Yang, Ronghua",
+  "journal": "Analytical chemistry",
+  "published_date": "2026-12-01",
+  "window": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "score": 6,
+  "one_liner_zh": "该文构建了内源性HClO激活的CRISPR-Cas12a系统用于炎症相关miRNA成像，通过PS连接子化学门控调控Cas12a核糖核蛋白组装，虽涉及Cas12a活性调控但机制深度有限，偏重工具应用而非切割/碱基编辑分子机制。",
+  "abstract": "Precise imaging of inflammation-associated microRNAs could prompt early disease diagnosis and guide therapeutic interventions. However, developing molecular tools capable of specifically sensing these miRNAs in inflamed cells remains a significant challenge. Herein, we leverage endogenous hypochlorous acid (HClO)a characteristic reactive oxygen species that preferentially accumulates in inflamed cellsas a chemical trigger to construct an activatable CRISPR-Cas12a system for imaging of microRNA-155 (miR-155) with high specificity. This system is engineered by attaching a hairpin-shaped steric hindrance effector to the 3'-terminus of the crRNA scaffold through a phosphorothioate (PS) linker. In the absence of HClO, the hairpin structure sterically hinders the assembly of the functional Cas12a ribonucleoprotein complex, maintaining the system in a dormant state. Upon exposure to HClO, the PS linker undergoes specific oxidative cleavage, releasing the steric blockade and restoring Cas12a-mediated trans-cleavage. This system works only when HClO and miR-155 are simultaneously present, enabling high-fidelity imaging in inflamed cells while minimizing background noise in normal cells. This PS-based chemical gating strategy offers a versatile paradigm for endowing CRISPR-Cas12a systems with responsiveness to endogenous oxidative stress, significantly expanding the toolbox for imaging inflammation-associated biomarkers in living systems.",
+  "abstract_zh": "炎症相关微小RNA的精准成像可促进疾病早期诊断并指导治疗干预。然而，开发能够在炎症细胞中特异性感知这些miRNA的分子工具仍是一项重大挑战。在此，我们利用内源性次氯酸（HClO）——一种优先在炎症细胞中积累的特征性活性氧物种——作为化学触发器，构建了一种可激活的CRISPR-Cas12a系统，用于高特异性成像microRNA-155（miR-155）。该系统通过将发夹状空间位阻效应子经硫代磷酸酯（PS）连接子附着于crRNA支架的3‘末端而工程化设计。在无HClO存在时，发夹结构在空间上阻碍功能性Cas12a核糖核蛋白复合物的组装，使系统保持休眠状态。当暴露于HClO时，PS连接子发生特异性氧化裂解，释放空间阻断并恢复Cas12a介导的反式切割活性。该系统仅在HClO和miR-155同时存在时工作，能够在炎症细胞中实现高保真成像，同时将正常细胞中的背景噪声降至最低。这种基于PS的化学门控策略为赋予CRISPR-Cas12a系统对内源性氧化应激的响应性提供了一种通用范式，显著扩展了活体系统中炎症相关生物标志物成像的工具箱。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43117211/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43117211/",
+  "paper_page_path": "papers/pubmed/43117211/index.html"
+}

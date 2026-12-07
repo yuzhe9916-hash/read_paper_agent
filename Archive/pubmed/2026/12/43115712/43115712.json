@@ -1,0 +1,255 @@
+{
+  "identity": {
+    "pmid": "43115712",
+    "doi": "10.1093/bioadv/vbag344",
+    "title": "Biological network organization, not generic graph topology, drives graph-based gene essentiality prediction."
+  },
+  "content": {
+    "abstract": "MOTIVATION: Predicting gene essentiality can reveal cancer vulnerabilities, but whether graph neural networks benefit from biologically meaningful connectivity rather than generic graph structure remains unclear. RESULTS: We evaluated 2741 genes across three tissues using repeated gene-level cross-validation. GraphSAGE outperformed a capacity-matched multilayer perceptron and achieved comparable mean squared error to random forest, with higher Matthews correlation coefficients. The biological interaction network outperformed 25 degree-preserving rewired and 25 fully random networks, with no randomized realization matching its performance. Removing network-derived features minimally affected the biological network but substantially impaired randomized networks, suggesting that message passing exploits biological connectivity. Permuting stable gene-level or complete gene feature profiles also reduced performance, demonstrating the importance of biologically aligned features. However, per-gene correlations remained near zero, indicating limited prediction of context-specific variation. Adding global attention did not improve performance over local message passing. These findings support complementary contributions from biological network organization and aligned gene features to generalization across unseen genes. AVAILABILITY AND IMPLEMENTATION: Data are publicly available from the Cancer Dependency Map and STRING databases. Code is available at https://github.com/Whole-Cell-Signalling/gnn-sko-essentiality.",
+    "keywords": [
+      "CRISPR screening",
+      "Gene essentialityGraph neural networks",
+      "Network topology",
+      "Protein-protein interaction networks",
+      "protamine toroid"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Rahimi, Setareh",
+        "Bonner, Stephen",
+        "Afzal, Avid",
+        "Milo, Marta",
+        "Morrissey, Edward",
+        "Petsalaki, Evangelia"
+      ],
+      "short_names": [
+        "Rahimi S",
+        "Bonner S",
+        "Afzal A",
+        "Milo M",
+        "Morrissey E",
+        "Petsalaki E"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-8294-2995"
+      ],
+      "affiliations": [
+        "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Cambridge, United Kingdom.",
+        "AI for Science Innovation, AstraZeneca, Cambridge, CB2 0AA, United Kingdom.",
+        "Data Sciences and Quantitative Biology, Discovery Sciences, R&D, AstraZeneca, Cambridge, CB2 0AA, United Kingdom.",
+        "Data Sciences and Quantitative Biology, Discovery Sciences, R&D, AstraZeneca, Cambridge, CB2 0AA, United Kingdom.",
+        "AI for Science Innovation, AstraZeneca, Cambridge, CB2 0AA, United Kingdom.",
+        "Data Sciences and Quantitative Biology, Discovery Sciences, R&D, AstraZeneca, Cambridge, CB2 0AA, United Kingdom.",
+        "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Cambridge, United Kingdom."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Rahimi, Setareh",
+        "short_name": "Rahimi S",
+        "identifiers": [],
+        "affiliations": [
+          "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Cambridge, United Kingdom.",
+          "AI for Science Innovation, AstraZeneca, Cambridge, CB2 0AA, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Bonner, Stephen",
+        "short_name": "Bonner S",
+        "identifiers": [],
+        "affiliations": [
+          "Data Sciences and Quantitative Biology, Discovery Sciences, R&D, AstraZeneca, Cambridge, CB2 0AA, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Afzal, Avid",
+        "short_name": "Afzal A",
+        "identifiers": [],
+        "affiliations": [
+          "Data Sciences and Quantitative Biology, Discovery Sciences, R&D, AstraZeneca, Cambridge, CB2 0AA, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Milo, Marta",
+        "short_name": "Milo M",
+        "identifiers": [],
+        "affiliations": [
+          "AI for Science Innovation, AstraZeneca, Cambridge, CB2 0AA, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Morrissey, Edward",
+        "short_name": "Morrissey E",
+        "identifiers": [],
+        "affiliations": [
+          "Data Sciences and Quantitative Biology, Discovery Sciences, R&D, AstraZeneca, Cambridge, CB2 0AA, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Petsalaki, Evangelia",
+        "short_name": "Petsalaki E",
+        "identifiers": [
+          "0000-0002-8294-2995"
+        ],
+        "affiliations": [
+          "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Cambridge, United Kingdom."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bioinformatics advances"
+    ],
+    "journal_abbrev": [
+      "Bioinform Adv"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/01 11:32",
+    "fetched_at": "2026-12-07 09:57:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43115712",
+      "41945943",
+      "42475469",
+      "36321557",
+      "37862225",
+      "42265619",
+      "42832525",
+      "41291726",
+      "41134033",
+      "34706640",
+      "40602636",
+      "42721585",
+      "38000328",
+      "38643595",
+      "40790157",
+      "33371891",
+      "42304175",
+      "33497339",
+      "38269610",
+      "40588070",
+      "42042913",
+      "41505730",
+      "33842944",
+      "43081916",
+      "42576503",
+      "42854309",
+      "40580449",
+      "34571537",
+      "40777493",
+      "35171981",
+      "40123934",
+      "38255770",
+      "35575379",
+      "42074175",
+      "42910915",
+      "36124788",
+      "42872682",
+      "39708510",
+      "42226293",
+      "39997997",
+      "36933628",
+      "36958237",
+      "41540516",
+      "37985457",
+      "40857391",
+      "42316799",
+      "35997568",
+      "41750401",
+      "36699394",
+      "35157021",
+      "42842388",
+      "41757003",
+      "40784875",
+      "36818727",
+      "35511108",
+      "40245487",
+      "38833802",
+      "41486996",
+      "38679191",
+      "33294129",
+      "30543651",
+      "31584634",
+      "42162147",
+      "40159647",
+      "38640481",
+      "37385267",
+      "42432514",
+      "39801779",
+      "34888618",
+      "42288985",
+      "34252965",
+      "40073281",
+      "36692145",
+      "37643501",
+      "41871930",
+      "43088249",
+      "39982679",
+      "43093726",
+      "40779893",
+      "40614480",
+      "42482180",
+      "36688699",
+      "42574814",
+      "40705403",
+      "39847542",
+      "43052758",
+      "41276805",
+      "41689976",
+      "42296381",
+      "40505083",
+      "36699450",
+      "35150255",
+      "41691161",
+      "35929807",
+      "39582056",
+      "40814228",
+      "36592060",
+      "40920362",
+      "41520229",
+      "36464123"
+    ],
+    "review": [
+      "43115712",
+      "36321557",
+      "33842944"
+    ],
+    "pmc": [
+      "13817455"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43115712/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/bioinformaticsadvances/article-lookup/doi/10.1093/bioadv/vbag344",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

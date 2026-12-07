@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43139892",
+  "title": "Rapid degradation of ribosomal proteins determines the role of r-proteins on the ribosome.",
+  "authors": "Barin, Ersilia; Darge, Nikolai; Nambiar, Deepika R; Becker, Thomas; Beckmann, Roland; Ordureau, Alban; An, Heeseon",
+  "journal": "Nature chemical biology",
+  "published_date": "2026-12-05",
+  "window": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "score": 2,
+  "one_liner_zh": "该研究利用CRISPR基因编辑和靶向蛋白降解系统研究核糖体蛋白功能，虽涉及CRISPR但非碱基编辑或交错切割机制，与本课题核心无关。",
+  "abstract": "Human ribosomes consist of four ribosomal RNAs (rRNAs) and 80 ribosomal proteins (r-proteins). While the rRNAs catalyze peptide-bond formation, the roles of individual r-proteins in mature ribosomes remain poorly defined because genetic depletion disrupts ribosome biogenesis. Here we develop a targeted proteolysis system to acutely and reversibly remove individual r-proteins. Unlike siRNA knockdown of an r-protein, which alters 29% of the proteome, our approach selectively depletes only the targeted r-protein. Applying this to several r-proteins reveals diverse outcomes; RPL29 removal does not affect ribosome structure or global translation, whereas RPL24 loss impairs subunit joining and activates ribosome biogenesis. Cryo-electron microscopy analysis of Deltar-protein ribosomes at 2.93-A resolution confirms the presence of translationally active ribosomes lacking a single r-protein. The reversible nature of the system also allows for studying r-protein exchange on mature ribosomes. Together, this study provides a framework for dissecting the functions of individual components in macromolecular complexes. A workflow investigates the roles of ribosomal proteins by using CRISPR gene editing followed by rapid targeted proteolysis to produce a ribosome lacking an r-protein. The resulting ribosome is studied using quantitative proteomics, cryo-electron microscopy and tests of translation efficiency and selectivity.",
+  "abstract_zh": "人类核糖体由四种核糖体RNA（rRNAs）和80种核糖体蛋白（r-proteins）组成。虽然rRNAs催化肽键形成，但成熟核糖体中单个r-proteins的作用仍不明确，因为基因耗竭会破坏核糖体生物发生。在此，我们开发了一种靶向蛋白水解系统，可急性且可逆地去除单个r-proteins。与r-protein的siRNA敲低（会改变29%的蛋白质组）不同，我们的方法仅选择性耗竭目标r-protein。将其应用于几种r-proteins揭示了不同的结果；RPL29的去除不影响核糖体结构或全局翻译，而RPL24的缺失损害亚基结合并激活核糖体生物发生。对Δr-protein核糖体在2.93-Å分辨率下的冷冻电子显微镜分析确认了缺乏单个r-protein但仍具有翻译活性的核糖体的存在。该系统的可逆性还允许研究成熟核糖体上r-protein的交换。总之，本研究为解析大分子复合物中单个组分的功能提供了一个框架。一项工作流程通过使用CRISPR基因编辑，随后进行快速靶向蛋白水解，以产生缺乏r-protein的核糖体，从而研究核糖体蛋白的作用。所得核糖体通过定量蛋白质组学、冷冻电子显微镜以及翻译效率和选择性测试进行研究。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43139892/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43139892/",
+  "paper_page_path": "papers/pubmed/43139892/index.html"
+}

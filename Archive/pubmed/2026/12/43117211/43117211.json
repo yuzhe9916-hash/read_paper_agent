@@ -1,0 +1,275 @@
+{
+  "identity": {
+    "pmid": "43117211",
+    "doi": "10.1021/acs.analchem.6c06799",
+    "title": "Endogenous HClO-Activatable CRISPR-Cas12a System for Inflammation-Associated MicroRNA Imaging in Living Cells."
+  },
+  "content": {
+    "abstract": "Precise imaging of inflammation-associated microRNAs could prompt early disease diagnosis and guide therapeutic interventions. However, developing molecular tools capable of specifically sensing these miRNAs in inflamed cells remains a significant challenge. Herein, we leverage endogenous hypochlorous acid (HClO)a characteristic reactive oxygen species that preferentially accumulates in inflamed cellsas a chemical trigger to construct an activatable CRISPR-Cas12a system for imaging of microRNA-155 (miR-155) with high specificity. This system is engineered by attaching a hairpin-shaped steric hindrance effector to the 3'-terminus of the crRNA scaffold through a phosphorothioate (PS) linker. In the absence of HClO, the hairpin structure sterically hinders the assembly of the functional Cas12a ribonucleoprotein complex, maintaining the system in a dormant state. Upon exposure to HClO, the PS linker undergoes specific oxidative cleavage, releasing the steric blockade and restoring Cas12a-mediated trans-cleavage. This system works only when HClO and miR-155 are simultaneously present, enabling high-fidelity imaging in inflamed cells while minimizing background noise in normal cells. This PS-based chemical gating strategy offers a versatile paradigm for endowing CRISPR-Cas12a systems with responsiveness to endogenous oxidative stress, significantly expanding the toolbox for imaging inflammation-associated biomarkers in living systems.",
+    "keywords": [
+      "CRISPR-Cas12a",
+      "HClO",
+      "cell imaging",
+      "miR-155",
+      "phosphorothioate"
+    ],
+    "mesh_terms": [
+      "*MicroRNAs/analysis/metabolism/genetics",
+      "*CRISPR-Cas Systems/genetics",
+      "Humans",
+      "*Inflammation/metabolism/genetics",
+      "*Hypochlorous Acid/metabolism/chemistry",
+      "Animals"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Li, Sheng",
+        "Teng, Yuling",
+        "Li, Han",
+        "Pu, Xingxiang",
+        "Jiang, Ling",
+        "Deng, Wenfang",
+        "Xiong, Erhu",
+        "Yang, Ronghua"
+      ],
+      "short_names": [
+        "Li S",
+        "Teng Y",
+        "Li H",
+        "Pu X",
+        "Jiang L",
+        "Deng W",
+        "Xiong E",
+        "Yang R"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-9085-1858",
+        "ORCID: 0000-0001-7873-6892"
+      ],
+      "affiliations": [
+        "Key Laboratory of Chemical Biology & Traditional Chinese Medicine Research (Ministry of Education), Institute of Interdisciplinary Studies, Key Laboratory of Phytochemical R&D of Hunan Province, College of Chemistry and Chemical Engineering, Hunan Normal University, Changsha410081, China.",
+        "Key Laboratory of Chemical Biology & Traditional Chinese Medicine Research (Ministry of Education), Institute of Interdisciplinary Studies, Key Laboratory of Phytochemical R&D of Hunan Province, College of Chemistry and Chemical Engineering, Hunan Normal University, Changsha410081, China.",
+        "Key Laboratory of Chemical Biology & Traditional Chinese Medicine Research (Ministry of Education), Institute of Interdisciplinary Studies, Key Laboratory of Phytochemical R&D of Hunan Province, College of Chemistry and Chemical Engineering, Hunan Normal University, Changsha410081, China.",
+        "Department of Medical Oncology, Lung Cancer and Gastrointestinal Unit, Hunan Cancer Hospital & The Affiliated Cancer Hospital of Xiangya School of Medicine, Central South University, Changsha410013, China.",
+        "Key Laboratory of Chemical Biology & Traditional Chinese Medicine Research (Ministry of Education), Institute of Interdisciplinary Studies, Key Laboratory of Phytochemical R&D of Hunan Province, College of Chemistry and Chemical Engineering, Hunan Normal University, Changsha410081, China.",
+        "Key Laboratory of Chemical Biology & Traditional Chinese Medicine Research (Ministry of Education), Institute of Interdisciplinary Studies, Key Laboratory of Phytochemical R&D of Hunan Province, College of Chemistry and Chemical Engineering, Hunan Normal University, Changsha410081, China.",
+        "Key Laboratory of Chemical Biology & Traditional Chinese Medicine Research (Ministry of Education), Institute of Interdisciplinary Studies, Key Laboratory of Phytochemical R&D of Hunan Province, College of Chemistry and Chemical Engineering, Hunan Normal University, Changsha410081, China.",
+        "Key Laboratory of Chemical Biology & Traditional Chinese Medicine Research (Ministry of Education), Institute of Interdisciplinary Studies, Key Laboratory of Phytochemical R&D of Hunan Province, College of Chemistry and Chemical Engineering, Hunan Normal University, Changsha410081, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Li, Sheng",
+        "short_name": "Li S",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Chemical Biology & Traditional Chinese Medicine Research (Ministry of Education), Institute of Interdisciplinary Studies, Key Laboratory of Phytochemical R&D of Hunan Province, College of Chemistry and Chemical Engineering, Hunan Normal University, Changsha410081, China."
+        ]
+      },
+      {
+        "full_name": "Teng, Yuling",
+        "short_name": "Teng Y",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Chemical Biology & Traditional Chinese Medicine Research (Ministry of Education), Institute of Interdisciplinary Studies, Key Laboratory of Phytochemical R&D of Hunan Province, College of Chemistry and Chemical Engineering, Hunan Normal University, Changsha410081, China."
+        ]
+      },
+      {
+        "full_name": "Li, Han",
+        "short_name": "Li H",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Chemical Biology & Traditional Chinese Medicine Research (Ministry of Education), Institute of Interdisciplinary Studies, Key Laboratory of Phytochemical R&D of Hunan Province, College of Chemistry and Chemical Engineering, Hunan Normal University, Changsha410081, China."
+        ]
+      },
+      {
+        "full_name": "Pu, Xingxiang",
+        "short_name": "Pu X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medical Oncology, Lung Cancer and Gastrointestinal Unit, Hunan Cancer Hospital & The Affiliated Cancer Hospital of Xiangya School of Medicine, Central South University, Changsha410013, China."
+        ]
+      },
+      {
+        "full_name": "Jiang, Ling",
+        "short_name": "Jiang L",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Chemical Biology & Traditional Chinese Medicine Research (Ministry of Education), Institute of Interdisciplinary Studies, Key Laboratory of Phytochemical R&D of Hunan Province, College of Chemistry and Chemical Engineering, Hunan Normal University, Changsha410081, China."
+        ]
+      },
+      {
+        "full_name": "Deng, Wenfang",
+        "short_name": "Deng W",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Chemical Biology & Traditional Chinese Medicine Research (Ministry of Education), Institute of Interdisciplinary Studies, Key Laboratory of Phytochemical R&D of Hunan Province, College of Chemistry and Chemical Engineering, Hunan Normal University, Changsha410081, China."
+        ]
+      },
+      {
+        "full_name": "Xiong, Erhu",
+        "short_name": "Xiong E",
+        "identifiers": [
+          "0000-0002-9085-1858"
+        ],
+        "affiliations": [
+          "Key Laboratory of Chemical Biology & Traditional Chinese Medicine Research (Ministry of Education), Institute of Interdisciplinary Studies, Key Laboratory of Phytochemical R&D of Hunan Province, College of Chemistry and Chemical Engineering, Hunan Normal University, Changsha410081, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Ronghua",
+        "short_name": "Yang R",
+        "identifiers": [
+          "0000-0001-7873-6892"
+        ],
+        "affiliations": [
+          "Key Laboratory of Chemical Biology & Traditional Chinese Medicine Research (Ministry of Education), Institute of Interdisciplinary Studies, Key Laboratory of Phytochemical R&D of Hunan Province, College of Chemistry and Chemical Engineering, Hunan Normal University, Changsha410081, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Analytical chemistry"
+    ],
+    "journal_abbrev": [
+      "Anal Chem"
+    ],
+    "pub_date": "2026 Dec 1",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/01 11:32",
+    "fetched_at": "2026-12-07 09:57:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43117211",
+      "40814131",
+      "43072947",
+      "41638184",
+      "39516870",
+      "39932706",
+      "41615337",
+      "41240694",
+      "40354613",
+      "38604773",
+      "40610153",
+      "42753299",
+      "39982896",
+      "40300299",
+      "42790075",
+      "42424186",
+      "41533584",
+      "39183441",
+      "40575085",
+      "37531567",
+      "42858625",
+      "41935002",
+      "41330674",
+      "40492356",
+      "41073014",
+      "37922816",
+      "41628563",
+      "39704707",
+      "40811645",
+      "35786883",
+      "41960606",
+      "34011151",
+      "42546382",
+      "41555514",
+      "39718242",
+      "38245957",
+      "40199100",
+      "41747377",
+      "39362038",
+      "32272843",
+      "43074628",
+      "38820543",
+      "40749504",
+      "40930528",
+      "32809800",
+      "42734821",
+      "40447601",
+      "38489095",
+      "35306273",
+      "39912765",
+      "35605545",
+      "38609257",
+      "41793179",
+      "42263201",
+      "39744795",
+      "41489552",
+      "40745870",
+      "39980302",
+      "40254669",
+      "37657377",
+      "42894985",
+      "43009987",
+      "33043922",
+      "38849560",
+      "39813236",
+      "39788669",
+      "40344384",
+      "40441113",
+      "42659818",
+      "41913088",
+      "36318504",
+      "35308851",
+      "42068913",
+      "41873844",
+      "40179681",
+      "41085147",
+      "43015759",
+      "41389042",
+      "42919464",
+      "37683439",
+      "42752710",
+      "38284432",
+      "42000659",
+      "36412588",
+      "43046380",
+      "38573977",
+      "42838679",
+      "42628890",
+      "42925592",
+      "38305871",
+      "38358883",
+      "39283984",
+      "39315702",
+      "42335458",
+      "40122420",
+      "35195982",
+      "39367442",
+      "41992303",
+      "42441514",
+      "39739998"
+    ],
+    "review": [
+      "43117211",
+      "38489095"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/ancham/article-lookup/doi/10.1021/acs.analchem.6c06799",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

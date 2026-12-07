@@ -1,0 +1,286 @@
+{
+  "identity": {
+    "pmid": "43139892",
+    "doi": "10.1038/s41589-026-02405-9",
+    "title": "Rapid degradation of ribosomal proteins determines the role of r-proteins on the ribosome."
+  },
+  "content": {
+    "abstract": "Human ribosomes consist of four ribosomal RNAs (rRNAs) and 80 ribosomal proteins (r-proteins). While the rRNAs catalyze peptide-bond formation, the roles of individual r-proteins in mature ribosomes remain poorly defined because genetic depletion disrupts ribosome biogenesis. Here we develop a targeted proteolysis system to acutely and reversibly remove individual r-proteins. Unlike siRNA knockdown of an r-protein, which alters 29% of the proteome, our approach selectively depletes only the targeted r-protein. Applying this to several r-proteins reveals diverse outcomes; RPL29 removal does not affect ribosome structure or global translation, whereas RPL24 loss impairs subunit joining and activates ribosome biogenesis. Cryo-electron microscopy analysis of Deltar-protein ribosomes at 2.93-A resolution confirms the presence of translationally active ribosomes lacking a single r-protein. The reversible nature of the system also allows for studying r-protein exchange on mature ribosomes. Together, this study provides a framework for dissecting the functions of individual components in macromolecular complexes. A workflow investigates the roles of ribosomal proteins by using CRISPR gene editing followed by rapid targeted proteolysis to produce a ribosome lacking an r-protein. The resulting ribosome is studied using quantitative proteomics, cryo-electron microscopy and tests of translation efficiency and selectivity.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Barin, Ersilia",
+        "Darge, Nikolai",
+        "Nambiar, Deepika R",
+        "Becker, Thomas",
+        "Beckmann, Roland",
+        "Ordureau, Alban",
+        "An, Heeseon"
+      ],
+      "short_names": [
+        "Barin E",
+        "Darge N",
+        "Nambiar DR",
+        "Becker T",
+        "Beckmann R",
+        "Ordureau A",
+        "An H"
+      ],
+      "auids": [
+        "ORCID: 0009-0006-4732-7184",
+        "ORCID: 0000-0001-8458-2738",
+        "ORCID: 0000-0003-4291-3898",
+        "ORCID: 0000-0002-4924-8520",
+        "ORCID: 0000-0002-8518-4077"
+      ],
+      "affiliations": [
+        "Chemical Biology Program, Sloan Kettering Institute, Memorial Sloan Kettering Cancer Center, New York, NY, USA.",
+        "Pharmacology Program of the Weill Cornell Graduate School of Medical Sciences, New York, NY, USA.",
+        "Department of Biochemistry, Gene Center, University of Munich, Munich, Germany.",
+        "Research Group Molecular Mechanism of Membrane Trafficking, Max Planck Institute for Multidisciplinary Sciences, Gottingen, Germany.",
+        "Chemical Biology Program, Sloan Kettering Institute, Memorial Sloan Kettering Cancer Center, New York, NY, USA.",
+        "Tri-Institutional PhD Program in Chemical Biology, Memorial Sloan Kettering Cancer Center, New York, NY, USA.",
+        "Department of Biochemistry, Gene Center, University of Munich, Munich, Germany.",
+        "Department of Biochemistry, Gene Center, University of Munich, Munich, Germany.",
+        "Cell Biology Program, Sloan Kettering Institute, Memorial Sloan Kettering Cancer Center, New York, NY, USA.",
+        "Chemical Biology Program, Sloan Kettering Institute, Memorial Sloan Kettering Cancer Center, New York, NY, USA. anh@mskcc.org.",
+        "Pharmacology Program of the Weill Cornell Graduate School of Medical Sciences, New York, NY, USA. anh@mskcc.org.",
+        "Tri-Institutional PhD Program in Chemical Biology, Memorial Sloan Kettering Cancer Center, New York, NY, USA. anh@mskcc.org."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Barin, Ersilia",
+        "short_name": "Barin E",
+        "identifiers": [],
+        "affiliations": [
+          "Chemical Biology Program, Sloan Kettering Institute, Memorial Sloan Kettering Cancer Center, New York, NY, USA.",
+          "Pharmacology Program of the Weill Cornell Graduate School of Medical Sciences, New York, NY, USA."
+        ]
+      },
+      {
+        "full_name": "Darge, Nikolai",
+        "short_name": "Darge N",
+        "identifiers": [
+          "0009-0006-4732-7184"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, Gene Center, University of Munich, Munich, Germany.",
+          "Research Group Molecular Mechanism of Membrane Trafficking, Max Planck Institute for Multidisciplinary Sciences, Göttingen, Germany."
+        ]
+      },
+      {
+        "full_name": "Nambiar, Deepika R",
+        "short_name": "Nambiar DR",
+        "identifiers": [],
+        "affiliations": [
+          "Chemical Biology Program, Sloan Kettering Institute, Memorial Sloan Kettering Cancer Center, New York, NY, USA.",
+          "Tri-Institutional PhD Program in Chemical Biology, Memorial Sloan Kettering Cancer Center, New York, NY, USA."
+        ]
+      },
+      {
+        "full_name": "Becker, Thomas",
+        "short_name": "Becker T",
+        "identifiers": [
+          "0000-0001-8458-2738"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, Gene Center, University of Munich, Munich, Germany."
+        ]
+      },
+      {
+        "full_name": "Beckmann, Roland",
+        "short_name": "Beckmann R",
+        "identifiers": [
+          "0000-0003-4291-3898"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, Gene Center, University of Munich, Munich, Germany."
+        ]
+      },
+      {
+        "full_name": "Ordureau, Alban",
+        "short_name": "Ordureau A",
+        "identifiers": [
+          "0000-0002-4924-8520"
+        ],
+        "affiliations": [
+          "Cell Biology Program, Sloan Kettering Institute, Memorial Sloan Kettering Cancer Center, New York, NY, USA."
+        ]
+      },
+      {
+        "full_name": "An, Heeseon",
+        "short_name": "An H",
+        "identifiers": [
+          "0000-0002-8518-4077"
+        ],
+        "affiliations": [
+          "Chemical Biology Program, Sloan Kettering Institute, Memorial Sloan Kettering Cancer Center, New York, NY, USA. anh@mskcc.org.",
+          "Pharmacology Program of the Weill Cornell Graduate School of Medical Sciences, New York, NY, USA. anh@mskcc.org.",
+          "Tri-Institutional PhD Program in Chemical Biology, Memorial Sloan Kettering Cancer Center, New York, NY, USA. anh@mskcc.org."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature chemical biology"
+    ],
+    "journal_abbrev": [
+      "Nat Chem Biol"
+    ],
+    "pub_date": "2026 Dec 4",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/05 05:34",
+    "fetched_at": "2026-12-07 09:57:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43139892",
+      "36817958",
+      "38737506",
+      "32924932",
+      "32744327",
+      "18697920",
+      "27932527",
+      "42475469",
+      "21121048",
+      "37604686",
+      "26232565",
+      "22431976",
+      "17548477",
+      "34253058",
+      "30843788",
+      "32612236",
+      "4201305",
+      "39722009",
+      "35357307",
+      "35980033",
+      "41942871",
+      "18042701",
+      "40914243",
+      "39840464",
+      "34544284",
+      "26801560",
+      "31434747",
+      "25861818",
+      "35678541",
+      "43134233",
+      "36651729",
+      "32123037",
+      "36254602",
+      "23874617",
+      "22306461",
+      "38139282",
+      "23090316",
+      "26457300",
+      "30518861",
+      "31270172",
+      "32050486",
+      "23395961",
+      "32138239",
+      "16689638",
+      "31391282",
+      "27036125",
+      "32105657",
+      "25995445",
+      "41121194",
+      "27791004",
+      "35790407",
+      "35441050",
+      "33227977",
+      "31649153",
+      "24653719",
+      "30076205",
+      "24214533",
+      "28986221",
+      "30366442",
+      "42167236",
+      "32443616",
+      "17446074",
+      "26151772",
+      "30566372",
+      "37865285",
+      "24272962",
+      "23462953",
+      "26586915",
+      "31858996",
+      "36121290",
+      "32820719",
+      "16376378",
+      "33500394",
+      "42734357",
+      "27929371",
+      "30359641",
+      "32571953",
+      "1764521",
+      "28685140",
+      "41569156",
+      "38474204",
+      "17517959",
+      "18400176",
+      "8636226",
+      "30608212",
+      "27875256",
+      "21154551",
+      "37419664",
+      "21714483",
+      "24706018",
+      "26713541",
+      "38844527",
+      "37247644",
+      "6129626",
+      "19779612",
+      "9281428",
+      "25144938",
+      "35063766",
+      "25119672",
+      "27912064"
+    ],
+    "review": [
+      "43139892",
+      "36817958",
+      "35678541",
+      "36254602",
+      "26457300",
+      "32050486",
+      "16689638",
+      "32105657",
+      "35790407",
+      "33227977",
+      "30366442",
+      "32443616",
+      "30566372",
+      "31858996",
+      "42734357",
+      "38474204",
+      "27875256",
+      "6129626"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41589-026-02405-9",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43140501",
+  "title": "Drugs and genetics: an integrated approach to undergraduate pharmacology education.",
+  "authors": "Carpenter-Swanson, Colleen",
+  "journal": "Frontiers in pharmacology",
+  "published_date": "2026-12-06",
+  "window": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "score": 0,
+  "one_liner_zh": "该文描述一门将药理学与遗传学结合的本科教学课程，涉及CRISPR实验但仅为教学工具，无分子机制研究，与本课题无关。",
+  "abstract": "Drugs and genetics: an Introduction to Personalized Medicine (BIOL 348) is an upper-level undergraduate course examining the scientific and societal dimensions of pharmacology and genomics, focusing on how these fields shape individualized treatment strategies. The course tackles big questions such as: What is a drug? Why do not drugs work the same in everyone? And how can genetic insights improve the drug discovery pipeline? Students engage with foundational pharmacological principles (pharmacokinetics, pharmacodynamics, receptor theory, etc.) through lectures, primary literature discussions, hands-on laboratory work with zebrafish and CRISPR, and real-world case studies. A central theme is neuropharmacology, explored through the lens of epilepsy, where students use zebrafish to model seizure activity and test the effects of established and experimental antiseizure drugs. Beyond epilepsy, students explore the application of pharmacological principles to other central nervous system conditions, including anxiety disorders, schizophrenia, and substance use disorders. The course features guest speakers from academia, regulatory science, pharmaceutical development, and genetic counseling, offering exposure to diverse career paths in pharmacology. To promote equity and engagement, students create an educational video explaining their experiments in accessible language and present it to local middle schoolers during an end-of-semester demonstration day. This submission describes the structure and implementation of the course, along with anonymized, university-administered Student Evaluation of Instruction (SEI) data and descriptive performance on common course-embedded assessments from Spring 2023, Spring 2024, and Fall 2025. In all semesters, students rated the course highly in areas such as the educational value of the laboratory component, increased knowledge of the subject, and stimulation of critical and analytical thinking. Written feedback also emphasized the strong integration of laboratory and lecture content. Median aggregate quiz performance across the three offerings ranged from 85.0% to 87.5%, median Exam I performance from 85.0% to 90.0%, and median Exam II performance from 86.0% to 89.3%. These course-performance data complement, rather than replace, the SEI findings and are not interpreted as pre/post learning gains. This case study offers a practical and interdisciplinary model for pharmacology education. It centers curiosity, hands-on experimentation, and career exploration, helping students connect core scientific concepts to real-world contexts and future opportunities.",
+  "abstract_zh": "药物与遗传学：个性化医学导论（BIOL 348）是一门高年级本科课程，探讨药理学和基因组学的科学与社会维度，重点关注这些领域如何塑造个体化治疗策略。课程涉及重大议题，如：什么是药物？为什么药物在不同个体中效果不同？以及遗传学见解如何改进药物发现流程？学生通过讲座、原始文献讨论、斑马鱼和CRISPR的实验室实践操作以及现实案例研究，参与学习基础药理学原理（药代动力学、药效学、受体理论等）。核心主题之一是神经药理学，通过癫痫的视角进行探索，学生利用斑马鱼模拟癫痫发作活动，并测试已确立和实验性抗癫痫药物的效果。除癫痫外，学生还将药理学原理应用于其他中枢神经系统疾病，包括焦虑障碍、精神分裂症和物质使用障碍。课程邀请来自学术界、监管科学、药物开发和遗传咨询领域的客座演讲者，提供药理学多样化职业路径的接触机会。为促进公平和参与，学生制作教育视频，以通俗语言解释其实验，并在学期末的演示日向当地中学生展示。本提交材料描述了课程的结构和实施情况，以及2023年春季、2024年春季和2025年秋季由大学管理的匿名学生教学评价（SEI）数据和常见课程嵌入式评估的描述性表现。在所有学期中，学生在实验室部分的教育价值、对学科知识的增长以及批判性和分析性思维的激发等方面给予课程高度评价。书面反馈也强调了实验室与讲座内容的紧密结合。三个学期中，测验综合成绩中位数范围为85.0%至87.5%，考试I成绩中位数范围为85.0%至90.0%，考试II成绩中位数范围为86.0%至89.3%。这些课程表现数据补充而非替代SEI结果，且不被解释为前后学习增益。本案例研究为药理学教育提供了实用且跨学科的模型，以好奇心、动手实验和职业探索为核心，帮助学生将核心科学概念与现实世界情境及未来机会联系起来。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43140501/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43140501/",
+  "paper_page_path": "papers/pubmed/43140501/index.html"
+}

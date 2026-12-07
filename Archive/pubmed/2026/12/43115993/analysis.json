@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43115993",
+  "title": "A Step-by-Step UniDesign Protocol for the Fully Computational Design of PAM-Relaxed CRISPR-Cas Point-Mutation Variants.",
+  "authors": "Wang, Ethan S; Xu, Jayson Z; Tomic, Kristijan; Chen, Y Eugene; Huang, Xiaoqiang",
+  "journal": "Bio-protocol",
+  "published_date": "2026-12-01",
+  "window": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "score": 7,
+  "one_liner_zh": "该文提供了一种全计算设计PAM松弛型SaCas9点突变体的UniDesign流程，通过能量分析与结构检查优化蛋白-DNA互作，虽为方法学协议且非直接机制研究，但对碱基编辑工具中Cas变体工程化具有直接借鉴价值。",
+  "abstract": "Engineering CRISPR nucleases with expanded protospacer-adjacent motif (PAM) compatibility can increase the number of genomic sites accessible to genome editing. This protocol describes a fully computational UniDesign workflow for engineering point-mutant Staphylococcus aureus Cas9 (SaCas9) variants with relaxed PAM recognition. Starting from the SaCas9-sgRNA-DNA complex structure, the protocol provides step-by-step instructions for installing and configuring UniDesign, preparing PAM-altered structural models, selecting mutable and repackable residues, constructing RESFILEs, performing three iterative design steps, and analyzing the resulting variants. The first step identifies substitutions that reduce energetic discrimination among four PAM models, yielding R1015H as the fixed background for subsequent design. The second step searches for compensatory mutations that restore protein-DNA binding strength through favorable, sequence-independent interactions. The third step combines promising substitutions to generate and prioritize triple mutants based on mean PAM-binding energy, mean absolute deviation, and structural plausibility. Designed for users with limited computational experience, this protocol enables reproduction of the SaCas9 PAM-relaxation workflow and provides an adaptable framework for engineering other protein-nucleic acid interactions. Key features * Provides a step-by-step, fully computational workflow for designing PAM-relaxed SaCas9 point-mutant variants using UniDesign. * Uses mutation-count and duplicate-sequence constraints to efficiently generate diverse single, double, and triple mutants. * Integrates cross-PAM energetic analysis with structural inspection to balance relaxed PAM specificity and retained protein-DNA binding strength. * Can be adapted to other protein-nucleic acid interfaces by modifying the input structure, design sites, allowed substitutions, and mutation constraints.",
+  "abstract_zh": "工程化具有扩展前间隔序列邻近基序（PAM）兼容性的CRISPR核酸酶可增加基因组编辑可及的基因组位点数量。本方案描述了一种全计算UniDesign工作流程，用于工程化具有松弛PAM识别的点突变金黄色葡萄球菌Cas9（SaCas9）变体。从SaCas9-sgRNA-DNA复合物结构出发，该方案提供了安装和配置UniDesign、制备PAM改变的结构模型、选择可突变和可重打包残基、构建RESFILE、执行三个迭代设计步骤以及分析所得变体的逐步说明。第一步识别减少四种PAM模型间能量区分的替换，产生R1015H作为后续设计的固定背景。第二步搜索通过有利的、序列无关的相互作用恢复蛋白质-DNA结合强度的补偿性突变。第三步组合有前景的替换，基于平均PAM结合能、平均绝对偏差和结构合理性生成并优先排序三重突变体。本方案面向计算经验有限的用户设计，能够复现SaCas9 PAM松弛工作流程，并为工程化其他蛋白质-核酸相互作用提供适应性框架。关键特征 * 提供使用UniDesign设计PAM松弛SaCas9点突变变体的逐步全计算工作流程。 * 使用突变计数和重复序列约束高效生成多样的单、双和三重突变体。 * 整合跨PAM能量分析与结构检查，以平衡松弛PAM特异性和保留的蛋白质-DNA结合强度。 * 通过修改输入结构、设计位点、允许替换和突变约束，可适应其他蛋白质-核酸界面。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43115993/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43115993/",
+  "paper_page_path": "papers/pubmed/43115993/index.html"
+}

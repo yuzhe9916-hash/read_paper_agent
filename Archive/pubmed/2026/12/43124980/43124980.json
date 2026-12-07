@@ -1,0 +1,350 @@
+{
+  "identity": {
+    "pmid": "43124980",
+    "doi": "10.1021/acssynbio.6c00929",
+    "title": "Structure-Guided Engineering of Cas12a Activators for Uracil-DNA Glycosylase Activity Detection."
+  },
+  "content": {
+    "abstract": "Directly transducing enzyme-induced DNA remodeling into programmable CRISPR output remains challenging. Here, we report a structure-guided Cas12a activation strategy that couples uracil-DNA glycosylase (UDG)-initiated base excision repair to amplified fluorescence signaling. By exploiting the distinct activation requirements of double-stranded and single-stranded DNA under different protospacer-adjacent motif contexts, we defined a structural gating rule and incorporated it into a repair-responsive DNA activator. UDG-mediated uracil excision followed by apurinic/apyrimidinic endonuclease 1 (APE1) cleavage exposed a concealed toehold, triggered toehold-mediated strand displacement with crRNA, and activated Cas12a trans-cleavage. Under optimized conditions, the system enabled kinetic quantification of UDG activity over 0.005-0.5 U/mL, with an estimated detection limit of 9.5 x 10-4 U/mL and high specificity. Cell-number-dependent responses were further obtained from MCF-7 and MCF-10A cell lysates. These findings demonstrate that rational engineering of Cas12a activator architecture enables the development of a structurally gated biosensor for sensitive UDG activity detection.",
+    "keywords": [
+      "CRISPR/Cas12a",
+      "DNA activator engineering",
+      "DNA repair",
+      "signal transduction",
+      "structural gating",
+      "uracil-DNA glycosylase"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhang, Jianhong",
+        "He, Xin",
+        "Huang, Jing",
+        "Fu, Siyi",
+        "Xia, Ruili",
+        "Cheng, Cheng",
+        "He, Guowei",
+        "Cao, Ling",
+        "Chen, Jianmei",
+        "Guo, Lirong",
+        "Lv, Xiang",
+        "Deng, Liping",
+        "Shi, Jing",
+        "Li, Pu"
+      ],
+      "short_names": [
+        "Zhang J",
+        "He X",
+        "Huang J",
+        "Fu S",
+        "Xia R",
+        "Cheng C",
+        "He G",
+        "Cao L",
+        "Chen J",
+        "Guo L",
+        "Lv X",
+        "Deng L",
+        "Shi J",
+        "Li P"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-9152-3143"
+      ],
+      "affiliations": [
+        "Department of Clinical Laboratory, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China.",
+        "Department of Clinical Laboratory, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China.",
+        "Office of Hospital Administration, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China.",
+        "Department of Clinical Laboratory, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China.",
+        "School of Mary Queen, Nanchang University, Nanchang330031, China.",
+        "Department of Clinical Laboratory, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China.",
+        "Office of Hospital Administration, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China.",
+        "Department of Clinical Laboratory, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China.",
+        "Department of Clinical Laboratory, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China.",
+        "Department of Laboratory Medicine, The Affiliated Hospital of Southwest Medical University, Luzhou, Sichuan646000, China.",
+        "Department of ICU, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China.",
+        "Department of Pediatrics, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China.",
+        "Department of Clinical Laboratory, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China.",
+        "Department of Clinical Laboratory, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China.",
+        "Department of Laboratory Medicine, The First Affiliated Hospital of Chongqing Medical University, Chongqing400016, China.",
+        "Department of Clinical Laboratory, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhang, Jianhong",
+        "short_name": "Zhang J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Clinical Laboratory, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China."
+        ]
+      },
+      {
+        "full_name": "He, Xin",
+        "short_name": "He X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Clinical Laboratory, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China."
+        ]
+      },
+      {
+        "full_name": "Huang, Jing",
+        "short_name": "Huang J",
+        "identifiers": [],
+        "affiliations": [
+          "Office of Hospital Administration, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China."
+        ]
+      },
+      {
+        "full_name": "Fu, Siyi",
+        "short_name": "Fu S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Clinical Laboratory, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China.",
+          "School of Mary Queen, Nanchang University, Nanchang330031, China."
+        ]
+      },
+      {
+        "full_name": "Xia, Ruili",
+        "short_name": "Xia R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Clinical Laboratory, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China."
+        ]
+      },
+      {
+        "full_name": "Cheng, Cheng",
+        "short_name": "Cheng C",
+        "identifiers": [],
+        "affiliations": [
+          "Office of Hospital Administration, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China."
+        ]
+      },
+      {
+        "full_name": "He, Guowei",
+        "short_name": "He G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Clinical Laboratory, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China."
+        ]
+      },
+      {
+        "full_name": "Cao, Ling",
+        "short_name": "Cao L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Clinical Laboratory, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China.",
+          "Department of Laboratory Medicine, The Affiliated Hospital of Southwest Medical University, Luzhou, Sichuan646000, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Jianmei",
+        "short_name": "Chen J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of ICU, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China."
+        ]
+      },
+      {
+        "full_name": "Guo, Lirong",
+        "short_name": "Guo L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pediatrics, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China."
+        ]
+      },
+      {
+        "full_name": "Lv, Xiang",
+        "short_name": "Lv X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Clinical Laboratory, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China."
+        ]
+      },
+      {
+        "full_name": "Deng, Liping",
+        "short_name": "Deng L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Clinical Laboratory, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China."
+        ]
+      },
+      {
+        "full_name": "Shi, Jing",
+        "short_name": "Shi J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Laboratory Medicine, The First Affiliated Hospital of Chongqing Medical University, Chongqing400016, China."
+        ]
+      },
+      {
+        "full_name": "Li, Pu",
+        "short_name": "Li P",
+        "identifiers": [
+          "0000-0002-9152-3143"
+        ],
+        "affiliations": [
+          "Department of Clinical Laboratory, Chongqing University Jiangjin Hospital, School of Medicine, Chongqing University, Chongqing402260, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "ACS synthetic biology"
+    ],
+    "journal_abbrev": [
+      "ACS Synth Biol"
+    ],
+    "pub_date": "2026 Nov 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/02 20:23",
+    "fetched_at": "2026-12-07 09:57:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43124980",
+      "41793179",
+      "37220689",
+      "38987221",
+      "27825529",
+      "29999513",
+      "40015794",
+      "35679648",
+      "36806764",
+      "43074646",
+      "38876521",
+      "38372397",
+      "32375473",
+      "28306242",
+      "39467442",
+      "41671237",
+      "41073013",
+      "30771014",
+      "34364480",
+      "39954412",
+      "29171849",
+      "29031294",
+      "42753299",
+      "43072947",
+      "40751732",
+      "34074415",
+      "25660509",
+      "33069955",
+      "26899234",
+      "31404881",
+      "33076139",
+      "33079213",
+      "33254084",
+      "38284432",
+      "40157150",
+      "34048234",
+      "36240131",
+      "29178619",
+      "41022494",
+      "35050578",
+      "31652769",
+      "40617436",
+      "30625549",
+      "39286175",
+      "29911858",
+      "40059750",
+      "31459598",
+      "36283790",
+      "31403279",
+      "39516870",
+      "39392054",
+      "39637570",
+      "31657505",
+      "35532273",
+      "35272156",
+      "27401302",
+      "41505087",
+      "29310268",
+      "36368142",
+      "40245473",
+      "36641157",
+      "41001650",
+      "39035885",
+      "42242804",
+      "10777501",
+      "9724657",
+      "42720009",
+      "41648912",
+      "34011151",
+      "41603277",
+      "41605395",
+      "40023139",
+      "42669262",
+      "41628563",
+      "32056973",
+      "31780717",
+      "30590231",
+      "42543507",
+      "32864084",
+      "29291794",
+      "37328254",
+      "31357368",
+      "42925592",
+      "42296867",
+      "41493213",
+      "31041464",
+      "30268365",
+      "26185800",
+      "36641031",
+      "37968435",
+      "24023064",
+      "43010390",
+      "30637581",
+      "42648842",
+      "30771006",
+      "38217497",
+      "26544872",
+      "42067668",
+      "40527291",
+      "41587498"
+    ],
+    "review": [
+      "43124980",
+      "41587498"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-APEX1-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-23",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/asbcd6/article-lookup/doi/10.1021/acssynbio.6c00929",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}
