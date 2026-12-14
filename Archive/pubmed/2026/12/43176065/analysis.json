@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43176065",
+  "title": "CRISPR/Cas12a Editing of Coding and 5'-UTR Regions of FOXC1 Reveals Functional and Transcriptional Effects in Triple-Negative Breast Cancer.",
+  "authors": "Urdanibia, Izaskun; Gabas, Joel; Marques, Marta; Cano-Cruellas, Maria; Pont, Mariona; Sorolla, Maria Alba; Parisi, Eva; Montal, Robert; Alves, Rui; Vilardell, Felip; Morales, Serafin; Salud, Antonieta; Sorolla, Anabel",
+  "journal": "International journal of molecular sciences",
+  "published_date": "2026-12-12",
+  "window": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "score": 5,
+  "one_liner_zh": "该研究用CRISPR/Cas12a RNP编辑TNBC中FOXC1的编码区和5'-UTR，分析编辑产物及转录组效应，但侧重功能表型而非切割/碱基编辑分子机制，故机制深度有限。",
+  "abstract": "Triple-negative breast cancer (TNBC) is an aggressive subtype with limited targeted therapeutic options. Forkhead box C1 (FOXC1), a transcription factor enriched in basal-like TNBC, contributes to tumor progression and metastasis. Here, we used CRISPR/Cas12a ribonucleoproteins (RNPs) to edit coding and 5' untranslated regions (5'-UTRs) of FOXC1 in two TNBC cell lines and characterized the resulting molecular, functional, and transcriptional effects. Three CRISPR RNAs (crRNAs) with high predicted specificity were selected. Editing outcomes were characterized by amplicon sequencing, protein structure prediction, and transcriptomic profiling. The generated variants were predominantly deletions, including a 5'-UTR mutation predicted to alter mRNA secondary structure. FOXC1 downregulation significantly impaired cell viability, proliferation, migration, and invasion, with pooled crRNA producing the most robust effects. RNA sequencing identified directionally concordant transcriptional changes across cell lines, with upregulated genes showing a functional shift toward immune and stress-response activity, whereas downregulated genes were associated with extracellular organization, signaling, metabolism, development, and cell population control. Among the latter, GMDS, AKR1C1, AKR1C2, AKR1C3, and ANGPT1 emerged as notable candidates, most of which have not yet been associated with TNBC. These findings show that editing distinct FOXC1 regions produces functional and transcriptional consequences and further support the biological relevance of FOXC1 in TNBC.",
+  "abstract_zh": "三阴性乳腺癌（TNBC）是一种侵袭性亚型，其靶向治疗选择有限。叉头框蛋白C1（FOXC1）是一种在基底样TNBC中富集的转录因子，参与肿瘤进展和转移。在本研究中，我们利用CRISPR/Cas12a核糖核蛋白（RNPs）对两种TNBC细胞系中FOXC1的编码区和5'非翻译区（5'-UTRs）进行编辑，并表征了由此产生的分子、功能和转录效应。我们选择了三种预测特异性高的CRISPR RNA（crRNAs）。通过扩增子测序、蛋白质结构预测和转录组分析对编辑结果进行了表征。产生的变异主要为缺失，包括一个预测会改变mRNA二级结构的5'-UTR突变。FOXC1下调显著损害了细胞活力、增殖、迁移和侵袭能力，其中混合crRNA处理产生了最显著的效果。RNA测序鉴定出跨细胞系方向一致的转录变化，上调基因显示出向免疫和应激反应活性的功能转变，而下调基因则与细胞外组织、信号传导、代谢、发育和细胞群体控制相关。在下调基因中，GMDS、AKR1C1、AKR1C2、AKR1C3和ANGPT1成为值得关注的候选基因，其中大多数尚未与TNBC相关联。这些发现表明，编辑FOXC1的不同区域会产生功能和转录后果，并进一步支持FOXC1在TNBC中的生物学相关性。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43176065/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43176065/",
+  "paper_page_path": "papers/pubmed/43176065/index.html"
+}

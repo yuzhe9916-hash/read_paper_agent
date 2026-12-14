@@ -1,0 +1,168 @@
+{
+  "identity": {
+    "pmid": "43153736",
+    "doi": "10.1016/j.bios.2026.119491",
+    "title": "Structure-licensed dual-signal biosensor for high-fidelity and broad-range detection of junction-defined circRNA in diabetic foot ulcers."
+  },
+  "content": {
+    "abstract": "Diabetic foot ulcers (DFUs) are chronic non-healing wounds in which circRNA dysregulation, exemplified by circMT-RNR2, impairs fibroblast function, yet sensitive and specific circRNA detection remains challenging because the back-splicing junction (BSJ) provides only a short recognition window. Herein, we report a dual-signal biosensor that integrates FEN1 (flap endonuclease 1) structure-specific cleavage, rolling circle amplification (RCA), and Cas12a/crRNA-mediated trans-cleavage (FRCD). A sensing probe spanning the BSJ forms a double-flap structure only upon faithful junction engagement, enabling FEN1 to cleave the 5' flap and T4 DNA ligase to seal the nick into a circular template. RCA then generates repeated BSJ-derived sequences that activate Cas12a/crRNA, providing a second sequence-level verification of the ligation product. Activated Cas12a cleaves the linker of an AuNP/FAM reporter, simultaneously restoring FAM fluorescence and producing a colorimetric change. This hierarchical recognition cascade suppressed signals from linear RNA, closely related miRNAs, and mismatched targets, while the dual-mode readouts extended the effective detection range. The fluorescence mode achieved a detection limit of 0.85 fM, and the fluorescence and colorimetric readouts were linear over their respective subranges, jointly covering an effective detection range of approximately 1 fM-5 nM (approximately seven orders of magnitude). The assay quantified circMT-RNR2 in dermal fibroblasts and in clinical serum samples, discriminating DFU patients from healthy controls based on lower serum circMT-RNR2 levels. The FRCD platform thus provides a sensitive, high-fidelity, and broad-range strategy for circRNA profiling in DFU healing assessment and for junction-defined nucleic acid targets.",
+    "keywords": [
+      "Back-splicing junction",
+      "CRISPR-Cas12a dual-signal readout",
+      "Circular RNA",
+      "Flap endonuclease 1",
+      "Rolling circle amplification"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Tian, Ye",
+        "Li, Xinxi",
+        "Yeerbao, ZaiYing",
+        "Ru, Xiangxiang",
+        "Zhang, Lei",
+        "Muertizha, Halimulati",
+        "Yang, Zhenwei",
+        "Wang, Huguo"
+      ],
+      "short_names": [
+        "Tian Y",
+        "Li X",
+        "Yeerbao Z",
+        "Ru X",
+        "Zhang L",
+        "Muertizha H",
+        "Yang Z",
+        "Wang H"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Vascular and Thyroid Surgery, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, Xinjiang Uygur Autonomous Region, 830000, China. Electronic address: chinese1018@126.com.",
+        "Department of Vascular and Thyroid Surgery, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, Xinjiang Uygur Autonomous Region, 830000, China.",
+        "Department of Vascular and Thyroid Surgery, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, Xinjiang Uygur Autonomous Region, 830000, China.",
+        "Department of Vascular and Thyroid Surgery, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, Xinjiang Uygur Autonomous Region, 830000, China.",
+        "Department of Vascular and Thyroid Surgery, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, Xinjiang Uygur Autonomous Region, 830000, China.",
+        "Department of Vascular and Thyroid Surgery, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, Xinjiang Uygur Autonomous Region, 830000, China.",
+        "Department of Vascular and Thyroid Surgery, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, Xinjiang Uygur Autonomous Region, 830000, China.",
+        "Department of Vascular and Thyroid Surgery, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, Xinjiang Uygur Autonomous Region, 830000, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Tian, Ye",
+        "short_name": "Tian Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Vascular and Thyroid Surgery, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, Xinjiang Uygur Autonomous Region, 830000, China. Electronic address: chinese1018@126.com."
+        ]
+      },
+      {
+        "full_name": "Li, Xinxi",
+        "short_name": "Li X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Vascular and Thyroid Surgery, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, Xinjiang Uygur Autonomous Region, 830000, China."
+        ]
+      },
+      {
+        "full_name": "Yeerbao, ZaiYing",
+        "short_name": "Yeerbao Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Vascular and Thyroid Surgery, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, Xinjiang Uygur Autonomous Region, 830000, China."
+        ]
+      },
+      {
+        "full_name": "Ru, Xiangxiang",
+        "short_name": "Ru X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Vascular and Thyroid Surgery, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, Xinjiang Uygur Autonomous Region, 830000, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Lei",
+        "short_name": "Zhang L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Vascular and Thyroid Surgery, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, Xinjiang Uygur Autonomous Region, 830000, China."
+        ]
+      },
+      {
+        "full_name": "Muertizha, Halimulati",
+        "short_name": "Muertizha H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Vascular and Thyroid Surgery, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, Xinjiang Uygur Autonomous Region, 830000, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Zhenwei",
+        "short_name": "Yang Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Vascular and Thyroid Surgery, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, Xinjiang Uygur Autonomous Region, 830000, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Huguo",
+        "short_name": "Wang H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Vascular and Thyroid Surgery, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, Xinjiang Uygur Autonomous Region, 830000, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biosensors & bioelectronics"
+    ],
+    "journal_abbrev": [
+      "Biosens Bioelectron"
+    ],
+    "pub_date": "2026 Dec 6",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/09 03:22",
+    "fetched_at": "2026-12-14 15:50:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43153736"
+    ],
+    "review": [
+      "43153736"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0956-5663(26)01124-3",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-700",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

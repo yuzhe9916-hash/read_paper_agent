@@ -1,0 +1,122 @@
+{
+  "identity": {
+    "pmid": "43147205",
+    "doi": "10.1007/s10142-026-02157-8",
+    "title": "Global research trends and emerging frontiers in CRISPR​-based gene editing in plants: A bibliometric analysis (2015-2025)."
+  },
+  "content": {
+    "abstract": "CRISPR-based gene editing technologies have revolutionized modern plant biotechnology by enabling precise, efficient, and cost-effective genome engineering for crop improvement and sustainable agriculture. The objective of this study was to comprehensively evaluate global research trends, scientific productivity, collaborative networks, and emerging research themes on CRISPR-based gene editing in plants through a bibliometric analysis of publications from 2015 to 2025. Bibliographic data were retrieved from the Scopus database using a comprehensive search strategy, and 15,240 English-language research articles were analyzed using bibliometric indicators and VOSviewer software. The analysis examined publication trends, leading journals, prolific authors, influential institutions, country-level contributions, collaboration networks, co-citation patterns, and keyword co-occurrence. The results revealed a marked increase in publications, reflecting the rapid growth of CRISPR-mediated plant genome editing research. China and the United States emerged as the leading contributors in terms of publications, citations, and international collaboration, while Frontiers in Plant Science, Plant Biotechnology Journal, and Nature Communications were identified as the most influential publication sources. Keyword co-occurrence analysis showed that genetics, CRISPR/Cas systems, gene editing, metabolism, and plant breeding constitute the major research themes, with recent studies increasingly emphasizing precision genome engineering, sustainable crop improvement, bioinformatics, omics technologies, and precision agriculture. Overall, this study provides a comprehensive overview of the intellectual structure, collaborative landscape, and evolving research frontiers of CRISPR-based plant genome editing, offering valuable insights for researchers, policymakers, and funding agencies to guide future research and innovation in plant biotechnology.",
+    "keywords": [
+      "Bibliometric analysis",
+      "CRISPR/Cas",
+      "Plant biotechnology",
+      "Plant genome editing",
+      "Research trends",
+      "Scopus",
+      "VOSviewer"
+    ],
+    "mesh_terms": [
+      "*Bibliometrics",
+      "*Gene Editing/trends",
+      "*CRISPR-Cas Systems",
+      "Genome, Plant",
+      "*Plants/genetics",
+      "Research/trends",
+      "Plant Breeding"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Kumar, Arvind",
+        "Kumar, Narendra",
+        "Amir, Asad"
+      ],
+      "short_names": [
+        "Kumar A",
+        "Kumar N",
+        "Amir A"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-5578-3255"
+      ],
+      "affiliations": [
+        "Department of Biotechnology, Noida Institute of Engineering and Technology, Greater Noida, Uttar Pradesh, 201306, India.",
+        "Department of Biotechnology, Noida Institute of Engineering and Technology, Greater Noida, Uttar Pradesh, 201306, India. narendra.kumar@niet.co.in.",
+        "Department of Biotechnology, Noida Institute of Engineering and Technology, Greater Noida, Uttar Pradesh, 201306, India."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Kumar, Arvind",
+        "short_name": "Kumar A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biotechnology, Noida Institute of Engineering and Technology, Greater Noida, Uttar Pradesh, 201306, India."
+        ]
+      },
+      {
+        "full_name": "Kumar, Narendra",
+        "short_name": "Kumar N",
+        "identifiers": [
+          "0000-0002-5578-3255"
+        ],
+        "affiliations": [
+          "Department of Biotechnology, Noida Institute of Engineering and Technology, Greater Noida, Uttar Pradesh, 201306, India. narendra.kumar@niet.co.in."
+        ]
+      },
+      {
+        "full_name": "Amir, Asad",
+        "short_name": "Amir A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biotechnology, Noida Institute of Engineering and Technology, Greater Noida, Uttar Pradesh, 201306, India."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Functional & integrative genomics"
+    ],
+    "journal_abbrev": [
+      "Funct Integr Genomics"
+    ],
+    "pub_date": "2026 Dec 7",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/07 18:39",
+    "fetched_at": "2026-12-14 15:50:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43147205"
+    ],
+    "review": [
+      "43147205"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.doi.org/10.1007/s10142-026-02157-8",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

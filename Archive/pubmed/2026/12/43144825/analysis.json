@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43144825",
+  "title": "Interfacial loops of the anti-CRISPR protein AcrIIA27 show distinct conformational dynamics in the free state.",
+  "authors": "Kim, Iktae; An, So Young; Kim, Eun-Hee; Suh, Jeong-Yong",
+  "journal": "Journal of magnetic resonance (San Diego, Calif. : 1997)",
+  "published_date": "2026-12-07",
+  "window": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "score": 7,
+  "one_liner_zh": "该文通过NMR和分子动力学研究游离态AcrIIA27界面环的构象动态，揭示其与Cas9结合前的预组装机制，虽对象为抗CRISPR蛋白而非碱基编辑工具，但为Cas9-DNA互作和蛋白界面动态提供了可迁移的机制见解。",
+  "abstract": "Anti-CRISPR (Acr) proteins are phage-encoded anti-defense factors that suppress CRISPR-Cas immunity in bacteria. AcrIIA27, identified from Streptococcus mobile genetic elements, is a potent inhibitor of SpyCas9, and a recent cryo-EM structure of the complex showed that three positively charged loops of AcrIIA27 constitute the key interface with SpyCas9-sgRNA, occluding the nucleic acid binding channel. However, it remains unknown whether these loops pre-assemble the interaction surface before binding. Here we determined the solution structure of free AcrIIA27 by NMR spectroscopy. AcrIIA27 adopts a five-stranded beta-sheet with a single alpha-helix, and the overall fold closely resembles that of AcrIIA27 in the complex. In contrast, the three interfacial loops are structurally heterogeneous in the NMR ensemble, and their backbone amide resonances are broadened beyond detection, indicating conformational exchange on the microsecond-to-millisecond timescale. Three independent 1 mus molecular dynamics simulations revealed that the loops differ markedly in their mobility: Loop 1 fluctuated with the largest amplitude, Loop 3 was intermediate, and the Loop 2 backbone showed the smallest deviation from its bound conformation. Loops 1 and 3 transiently visited conformations resembling the bound state, although not concurrently within the sampled trajectories. Our results show that the individual loops of free AcrIIA27 differ in the amplitude and range of their motions, and suggest that conformational heterogeneity at the binding interface may contribute to the inhibition of diverse Cas9 orthologs.",
+  "abstract_zh": "抗CRISPR（Acr）蛋白是噬菌体编码的抗防御因子，可抑制细菌中的CRISPR-Cas免疫。AcrIIA27，鉴定自链球菌移动遗传元件，是SpyCas9的有效抑制剂，近期该复合物的冷冻电镜结构显示，AcrIIA27的三个正电荷环构成与SpyCas9-sgRNA的关键界面，封闭核酸结合通道。然而，这些环在结合前是否预先组装相互作用表面仍属未知。在此，我们通过核磁共振波谱法测定了游离AcrIIA27的溶液结构。AcrIIA27采用五股β-折叠片层结构，并含有一个单一α-螺旋，其整体折叠与复合物中的AcrIIA27高度相似。相反，三个界面环在核磁共振系综中结构异质性明显，其骨架酰胺共振展宽至检测限以下，表明存在微秒至毫秒时间尺度的构象交换。三次独立的1微秒分子动力学模拟显示，这些环在运动性上差异显著：环1波动幅度最大，环3居中，而环2骨架与其结合构象的偏差最小。环1和环3瞬时访问了类似结合态的构象，尽管在所采样的轨迹中并非同时发生。我们的结果表明，游离AcrIIA27的各个环在运动幅度和范围上存在差异，并提示结合界面的构象异质性可能有助于抑制多种Cas9同源物。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43144825/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43144825/",
+  "paper_page_path": "papers/pubmed/43144825/index.html"
+}

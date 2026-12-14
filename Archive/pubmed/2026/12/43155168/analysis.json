@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43155168",
+  "title": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing.",
+  "authors": "Li, Jiayi; Wei, Xiaoxu; Dou, Haoqing; Tang, Huixian; Yu, Ying; Yi, Zongyi; Wei, Wensheng",
+  "journal": "Nature biotechnology",
+  "published_date": "2026-12-09",
+  "window": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "score": 9,
+  "one_liner_zh": "该研究将ADAR脱氨酶重编程为CRISPR-Cas9切口酶引导的错配编程DNA碱基编辑器，实现高精度腺嘌呤和胞嘧啶编辑，深入解析了DNA-RNA杂合体中的脱氨机制与编辑产物形成，对碱基编辑工具工程化和脱靶评估具有直接启发。",
+  "abstract": "Precise correction of pathogenic point mutations by DNA base editors is often limited by bystander editing. Here we developed a mismatch-programmed base-editing strategy by repurposing adenosine deaminases acting on RNA (ADARs) to catalyze DNA deamination within CRISPR-induced DNA-RNA hybrids. We identified an ADAR homolog that functioned as a mismatch-programmed adenine base editor (MP-ABE) when fused to Cas9 nickase and guided by a mismatch-programming RNA (mpRNA). MP-ABE selectively deaminated adenines within engineered A-C mismatches while minimizing bystander editing. Structure-guided protein engineering and optimization of the mismatch-programming RNA increased editing efficiencies to up to 32.9% across 73 endogenous loci in HEK293T cells. Rational mutagenesis further enabled cytidine deamination, generating a complementary mismatch-programmed cytosine base editor with editing efficiencies of up to 3% at endogenous sites. Genome-wide and transcriptome-wide analyses revealed minimal off-target activity. MP-ABE-mediated correction of pathogenic variants associated with Hurler syndrome and TP53 splice-site mutations restored functional gene expression, achieving up to 160-fold greater target-to-bystander editing accuracy than TadA-based ABE.",
+  "abstract_zh": "DNA碱基编辑器对致病点突变的精确校正常受限于旁观者编辑。在此，我们开发了一种错配编程的碱基编辑策略，通过重新利用作用于RNA的腺苷脱氨酶（ADARs）在CRISPR诱导的DNA-RNA杂交体中催化DNA脱氨。我们鉴定了一个ADAR同源物，当其与Cas9切口酶融合并由错配编程RNA（mpRNA）引导时，可作为错配编程腺嘌呤碱基编辑器（MP-ABE）发挥作用。MP-ABE选择性地脱氨工程化A-C错配中的腺嘌呤，同时最小化旁观者编辑。结构引导的蛋白质工程和错配编程RNA的优化将编辑效率提高至HEK293T细胞中73个内源位点的最高32.9%。理性突变进一步实现了胞嘧啶脱氨，生成了一种互补的错配编程胞嘧啶碱基编辑器，在内源位点的编辑效率最高达3%。全基因组和全转录组分析显示脱靶活性极低。MP-ABE介导的与Hurler综合征和TP53剪接位点突变相关的致病变异校正恢复了功能性基因表达，实现了比基于TadA的ABE高至160倍的目标对旁观者编辑精度。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43155168/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43155168/",
+  "paper_page_path": "papers/pubmed/43155168/index.html"
+}

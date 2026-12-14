@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43169128",
+  "title": "Measuring Functional and Structural Muscle Properties in Drosophila Larvae for Testing Genetic Variants Involved in Neuromuscular Disorders.",
+  "authors": "Zmojdzian, Monika; Jagla, Teresa; Jagla, Krzysztof; Sarret, Catherine",
+  "journal": "Bio-protocol",
+  "published_date": "2026-12-11",
+  "window": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "score": 3,
+  "one_liner_zh": "该文描述用CRISPR构建果蝇模型并评估肌肉功能/结构以测试神经肌肉疾病相关基因变异，CRISPR仅作为建模工具，不涉及切割或碱基编辑的分子机制，与本课题核心机制研究关联弱。",
+  "abstract": "Drosophila melanogaster has emerged as a powerful model for investigating the genetic control of muscle development and muscle function in both normal and pathological conditions. To date, several Drosophila models of human neuromuscular disorders (NMDs) have been generated and characterized, allowing a better understanding of disease mechanisms, improving diagnosis, and testing of new therapeutic strategies. Conserved genes encoding large muscle proteins such as Titin or Ryanodine receptor (RyR) harbor hundreds of variant mutations, many of which remain variants of unknown significance (VUS). Here, we describe procedures for generating a CRISPR-engineered Drosophila model of a VUS and an integrated workflow for quantitative assessment of functional and structural muscle properties, providing an indication of VUS pathogenicity. The protocol combines larval locomotor assays, muscle morphometry, and structural muscle properties assessment. The workflow enables systematic evaluation of muscle structure and function and provides a versatile platform for studying genetic variants and their involvement in NMDs. Key features * Generation of CRISPR-engineered Drosophila models of human muscular disease mutations. * Quantitative evaluation of larval muscle performance using three complementary locomotor assays. * Standardized workflow for skeletal muscle morphometric analysis. * Applicable to characterization of neuromuscular disease-associated genetic variants.",
+  "abstract_zh": "黑腹果蝇（Drosophila melanogaster）已成为研究正常和病理条件下肌肉发育及肌肉功能遗传控制的有力模型。迄今为止，已生成并表征了多种人类神经肌肉疾病（NMDs）的果蝇模型，从而增进了对疾病机制的理解、改善了诊断，并测试了新的治疗策略。编码大型肌肉蛋白（如肌联蛋白（Titin）或兰尼碱受体（Ryanodine receptor, RyR））的保守基因携带数百种变异突变，其中许多仍为意义未明的变异（variants of unknown significance, VUS）。在此，我们描述了生成CRISPR工程化VUS果蝇模型的程序，以及用于定量评估功能和结构性肌肉特性的整合工作流程，从而提供VUS致病性的指示。该方案结合了幼虫运动能力测定、肌肉形态计量学和结构性肌肉特性评估。该工作流程能够系统评估肌肉结构和功能，并为研究遗传变异及其在NMDs中的作用提供了一个多功能平台。关键特征 * 生成人类肌肉疾病突变的CRISPR工程化果蝇模型。 * 使用三种互补的运动能力测定法对幼虫肌肉性能进行定量评估。 * 标准化骨骼肌形态计量学分析工作流程。 * 适用于神经肌肉疾病相关遗传变异的表征。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43169128/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43169128/",
+  "paper_page_path": "papers/pubmed/43169128/index.html"
+}

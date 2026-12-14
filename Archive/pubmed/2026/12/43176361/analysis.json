@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43176361",
+  "title": "The Meta-Analysis of the Structures of Type II and V CRISPR-Cas Effectors Obtained by Cryo-EM and X-Ray Crystallography.",
+  "authors": "Pivovarov, Egor M; Stanishneva-Konovalova, Tatiana B; Yaroshevich, Igor A; Shmakov, Sergey A; Sokolova, Olga S",
+  "journal": "International journal of molecular sciences",
+  "published_date": "2026-12-12",
+  "window": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "score": 7,
+  "one_liner_zh": "该文对CRISPR-Cas9/Cas12效应蛋白的冷冻电镜与晶体结构进行元分析，系统梳理了切割通路各状态的结构覆盖偏差，虽非直接机制研究，但为理解Cas-DNA互作与切割机制的结构基础提供了重要资源与迁移启发。",
+  "abstract": "Cas9 (type II) and Cas12 (type V), the effectors of Class 2 CRISPR-Cas systems, are single-protein RNA-guided DNA nucleases and widely used genome-editing tools; they share a DNA-cleavage pathway but differ in domain architecture and evolutionary origin. We curated 437 cryo-EM and X-ray structures of these effectors from the Protein Data Bank and mapped their distribution across the pathway. The record is strongly biased toward experimentally trapped precatalytic complexes with fully formed R-loops (49% of entries), whereas early and late states remain underrepresented. In the curated catalog, cryo-EM accounts for 70% of deposits and all entries deposited in 2025-2026. X-ray entries report finer median nominal resolution across the full catalog (2.83 vs. 3.14 A) and underpin most residue-level PAM descriptions. Type II is represented by many snapshots of few Cas9 orthologues (SpCas9 alone, 46% of type II entries), whereas type V coverage is broader but thinner across subtypes. We show how sampling, annotation boundaries, and domain placement constrain comparisons of structures and molecular interfaces and identify practical checks needed before transferring functional interpretations between effectors. Finally, we outline how structure-guided engineering and AI-based modeling can both compensate for and reproduce this bias.",
+  "abstract_zh": "Cas9（II型）和Cas12（V型）是Class 2 CRISPR-Cas系统的效应器，属于单蛋白RNA引导的DNA核酸酶，并被广泛用作基因组编辑工具；它们共享一条DNA切割途径，但在结构域架构和进化起源上有所不同。我们从蛋白质数据银行（Protein Data Bank）中整理了这些效应器的437个冷冻电镜（cryo-EM）和X射线晶体结构，并绘制了它们在该途径中的分布。记录强烈偏向于实验捕获的、具有完全形成R-loop的预催化复合物（占条目的49%），而早期和晚期状态则代表性不足。在整理目录中，冷冻电镜占沉积物的70%，且所有2025-2026年沉积的条目均来自冷冻电镜。X射线条目在整个目录中报告了更精细的中位标称分辨率（2.83 Å对比3.14 Å），并支撑了大多数残基级别的PAM描述。II型以少数Cas9同源物的多个快照为代表（仅SpCas9就占II型条目的46%），而V型在各亚型中的覆盖范围更广但更稀疏。我们展示了采样、注释边界和结构域放置如何限制结构及分子界面的比较，并确定了在效应器之间转移功能解释前所需的实际检查。最后，我们概述了结构引导工程和基于AI的建模如何既能补偿又能再现这种偏差。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43176361/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43176361/",
+  "paper_page_path": "papers/pubmed/43176361/index.html"
+}

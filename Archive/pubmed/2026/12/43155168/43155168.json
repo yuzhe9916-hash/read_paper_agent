@@ -1,0 +1,173 @@
+{
+  "identity": {
+    "pmid": "43155168",
+    "doi": "10.1038/s41587-026-03367-y",
+    "title": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing."
+  },
+  "content": {
+    "abstract": "Precise correction of pathogenic point mutations by DNA base editors is often limited by bystander editing. Here we developed a mismatch-programmed base-editing strategy by repurposing adenosine deaminases acting on RNA (ADARs) to catalyze DNA deamination within CRISPR-induced DNA-RNA hybrids. We identified an ADAR homolog that functioned as a mismatch-programmed adenine base editor (MP-ABE) when fused to Cas9 nickase and guided by a mismatch-programming RNA (mpRNA). MP-ABE selectively deaminated adenines within engineered A-C mismatches while minimizing bystander editing. Structure-guided protein engineering and optimization of the mismatch-programming RNA increased editing efficiencies to up to 32.9% across 73 endogenous loci in HEK293T cells. Rational mutagenesis further enabled cytidine deamination, generating a complementary mismatch-programmed cytosine base editor with editing efficiencies of up to 3% at endogenous sites. Genome-wide and transcriptome-wide analyses revealed minimal off-target activity. MP-ABE-mediated correction of pathogenic variants associated with Hurler syndrome and TP53 splice-site mutations restored functional gene expression, achieving up to 160-fold greater target-to-bystander editing accuracy than TadA-based ABE.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Li, Jiayi",
+        "Wei, Xiaoxu",
+        "Dou, Haoqing",
+        "Tang, Huixian",
+        "Yu, Ying",
+        "Yi, Zongyi",
+        "Wei, Wensheng"
+      ],
+      "short_names": [
+        "Li J",
+        "Wei X",
+        "Dou H",
+        "Tang H",
+        "Yu Y",
+        "Yi Z",
+        "Wei W"
+      ],
+      "auids": [
+        "ORCID: 0009-0009-4691-1575",
+        "ORCID: 0000-0002-8053-2423"
+      ],
+      "affiliations": [
+        "Biomedical Pioneering Innovation Center, Peking-Tsinghua Center for Life Sciences, Peking University Genome Editing Research Center, State Key Laboratory of Gene Function and Modulation Research, School of Life Sciences, Peking University, Beijing, P. R. China.",
+        "Academy for Advanced Interdisciplinary Studies, Peking University, Beijing, P. R. China.",
+        "Biomedical Pioneering Innovation Center, Peking-Tsinghua Center for Life Sciences, Peking University Genome Editing Research Center, State Key Laboratory of Gene Function and Modulation Research, School of Life Sciences, Peking University, Beijing, P. R. China.",
+        "Academy for Advanced Interdisciplinary Studies, Peking University, Beijing, P. R. China.",
+        "Academy for Advanced Interdisciplinary Studies, Peking University, Beijing, P. R. China.",
+        "College of Life Sciences, Jilin University, Changchun, P. R. China.",
+        "Biomedical Pioneering Innovation Center, Peking-Tsinghua Center for Life Sciences, Peking University Genome Editing Research Center, State Key Laboratory of Gene Function and Modulation Research, School of Life Sciences, Peking University, Beijing, P. R. China.",
+        "Biomedical Pioneering Innovation Center, Peking-Tsinghua Center for Life Sciences, Peking University Genome Editing Research Center, State Key Laboratory of Gene Function and Modulation Research, School of Life Sciences, Peking University, Beijing, P. R. China.",
+        "School of Pharmaceutical Sciences, Tsinghua Medicine, Tsinghua University, Beijing, P. R. China. yizongyi@mail.tsinghua.edu.cn.",
+        "Biomedical Pioneering Innovation Center, Peking-Tsinghua Center for Life Sciences, Peking University Genome Editing Research Center, State Key Laboratory of Gene Function and Modulation Research, School of Life Sciences, Peking University, Beijing, P. R. China. wswei@pku.edu.cn.",
+        "Academy for Advanced Interdisciplinary Studies, Peking University, Beijing, P. R. China. wswei@pku.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Li, Jiayi",
+        "short_name": "Li J",
+        "identifiers": [
+          "0009-0009-4691-1575"
+        ],
+        "affiliations": [
+          "Biomedical Pioneering Innovation Center, Peking-Tsinghua Center for Life Sciences, Peking University Genome Editing Research Center, State Key Laboratory of Gene Function and Modulation Research, School of Life Sciences, Peking University, Beijing, P. R. China.",
+          "Academy for Advanced Interdisciplinary Studies, Peking University, Beijing, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Wei, Xiaoxu",
+        "short_name": "Wei X",
+        "identifiers": [],
+        "affiliations": [
+          "Biomedical Pioneering Innovation Center, Peking-Tsinghua Center for Life Sciences, Peking University Genome Editing Research Center, State Key Laboratory of Gene Function and Modulation Research, School of Life Sciences, Peking University, Beijing, P. R. China.",
+          "Academy for Advanced Interdisciplinary Studies, Peking University, Beijing, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Dou, Haoqing",
+        "short_name": "Dou H",
+        "identifiers": [],
+        "affiliations": [
+          "Academy for Advanced Interdisciplinary Studies, Peking University, Beijing, P. R. China.",
+          "College of Life Sciences, Jilin University, Changchun, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Tang, Huixian",
+        "short_name": "Tang H",
+        "identifiers": [],
+        "affiliations": [
+          "Biomedical Pioneering Innovation Center, Peking-Tsinghua Center for Life Sciences, Peking University Genome Editing Research Center, State Key Laboratory of Gene Function and Modulation Research, School of Life Sciences, Peking University, Beijing, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Yu, Ying",
+        "short_name": "Yu Y",
+        "identifiers": [],
+        "affiliations": [
+          "Biomedical Pioneering Innovation Center, Peking-Tsinghua Center for Life Sciences, Peking University Genome Editing Research Center, State Key Laboratory of Gene Function and Modulation Research, School of Life Sciences, Peking University, Beijing, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Yi, Zongyi",
+        "short_name": "Yi Z",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmaceutical Sciences, Tsinghua Medicine, Tsinghua University, Beijing, P. R. China. yizongyi@mail.tsinghua.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Wei, Wensheng",
+        "short_name": "Wei W",
+        "identifiers": [
+          "0000-0002-8053-2423"
+        ],
+        "affiliations": [
+          "Biomedical Pioneering Innovation Center, Peking-Tsinghua Center for Life Sciences, Peking University Genome Editing Research Center, State Key Laboratory of Gene Function and Modulation Research, School of Life Sciences, Peking University, Beijing, P. R. China. wswei@pku.edu.cn.",
+          "Academy for Advanced Interdisciplinary Studies, Peking University, Beijing, P. R. China. wswei@pku.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature biotechnology"
+    ],
+    "journal_abbrev": [
+      "Nat Biotechnol"
+    ],
+    "pub_date": "2026 Dec 8",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/09 05:33",
+    "fetched_at": "2026-12-14 15:50:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43155168"
+    ],
+    "review": [
+      "43155168"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41587-026-03367-y",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-TP53-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-951",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

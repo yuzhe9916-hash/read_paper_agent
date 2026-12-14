@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43153736",
+  "title": "Structure-licensed dual-signal biosensor for high-fidelity and broad-range detection of junction-defined circRNA in diabetic foot ulcers.",
+  "authors": "Tian, Ye; Li, Xinxi; Yeerbao, ZaiYing; Ru, Xiangxiang; Zhang, Lei; Muertizha, Halimulati; Yang, Zhenwei; Wang, Huguo",
+  "journal": "Biosensors & bioelectronics",
+  "published_date": "2026-12-09",
+  "window": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "score": 4,
+  "one_liner_zh": "该文开发了基于FEN1结构特异性切割和Cas12a反式切割的circRNA双信号生物传感器，虽涉及Cas12a切割机制，但核心是检测应用而非碱基编辑或交错切割的分子机制研究。",
+  "abstract": "Diabetic foot ulcers (DFUs) are chronic non-healing wounds in which circRNA dysregulation, exemplified by circMT-RNR2, impairs fibroblast function, yet sensitive and specific circRNA detection remains challenging because the back-splicing junction (BSJ) provides only a short recognition window. Herein, we report a dual-signal biosensor that integrates FEN1 (flap endonuclease 1) structure-specific cleavage, rolling circle amplification (RCA), and Cas12a/crRNA-mediated trans-cleavage (FRCD). A sensing probe spanning the BSJ forms a double-flap structure only upon faithful junction engagement, enabling FEN1 to cleave the 5' flap and T4 DNA ligase to seal the nick into a circular template. RCA then generates repeated BSJ-derived sequences that activate Cas12a/crRNA, providing a second sequence-level verification of the ligation product. Activated Cas12a cleaves the linker of an AuNP/FAM reporter, simultaneously restoring FAM fluorescence and producing a colorimetric change. This hierarchical recognition cascade suppressed signals from linear RNA, closely related miRNAs, and mismatched targets, while the dual-mode readouts extended the effective detection range. The fluorescence mode achieved a detection limit of 0.85 fM, and the fluorescence and colorimetric readouts were linear over their respective subranges, jointly covering an effective detection range of approximately 1 fM-5 nM (approximately seven orders of magnitude). The assay quantified circMT-RNR2 in dermal fibroblasts and in clinical serum samples, discriminating DFU patients from healthy controls based on lower serum circMT-RNR2 levels. The FRCD platform thus provides a sensitive, high-fidelity, and broad-range strategy for circRNA profiling in DFU healing assessment and for junction-defined nucleic acid targets.",
+  "abstract_zh": "糖尿病足溃疡（DFU）是慢性不愈合创面，其中circRNA失调（以circMT-RNR2为例）损害成纤维细胞功能，然而，由于反向剪接连接点（BSJ）仅提供短识别窗口，灵敏且特异的circRNA检测仍具挑战性。本文报道了一种双信号生物传感器，整合了FEN1（flap endonuclease 1）结构特异性切割、滚环扩增（RCA）和Cas12a/crRNA介导的反式切割（FRCD）。跨越BSJ的传感探针仅在忠实连接点结合时形成双瓣结构，使FEN1切割5'瓣，T4 DNA连接酶将切口封闭成环状模板。随后RCA生成重复的BSJ衍生序列，激活Cas12a/crRNA，对连接产物提供第二层序列级验证。激活的Cas12a切割AuNP/FAM报告分子的连接子，同时恢复FAM荧光并产生比色变化。这一层级识别级联抑制了来自线性RNA、密切相关miRNA和错配靶标的信号，而双模式读数扩展了有效检测范围。荧光模式达到0.85 fM的检测限，荧光和比色读数在其各自子范围内呈线性，共同覆盖约1 fM–5 nM（约七个数量级）的有效检测范围。该测定定量了真皮成纤维细胞和临床血清样本中的circMT-RNR2，基于较低的血清circMT-RNR2水平区分DFU患者与健康对照。因此，FRCD平台为DFU愈合评估中的circRNA谱分析和连接点定义的核酸靶标提供了一种灵敏、高保真且宽范围的策略。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43153736/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43153736/",
+  "paper_page_path": "papers/pubmed/43153736/index.html"
+}

@@ -1,0 +1,215 @@
+{
+  "identity": {
+    "pmid": "43144825",
+    "doi": "10.1016/j.jmr.2026.108220",
+    "title": "Interfacial loops of the anti-CRISPR protein AcrIIA27 show distinct conformational dynamics in the free state."
+  },
+  "content": {
+    "abstract": "Anti-CRISPR (Acr) proteins are phage-encoded anti-defense factors that suppress CRISPR-Cas immunity in bacteria. AcrIIA27, identified from Streptococcus mobile genetic elements, is a potent inhibitor of SpyCas9, and a recent cryo-EM structure of the complex showed that three positively charged loops of AcrIIA27 constitute the key interface with SpyCas9-sgRNA, occluding the nucleic acid binding channel. However, it remains unknown whether these loops pre-assemble the interaction surface before binding. Here we determined the solution structure of free AcrIIA27 by NMR spectroscopy. AcrIIA27 adopts a five-stranded beta-sheet with a single alpha-helix, and the overall fold closely resembles that of AcrIIA27 in the complex. In contrast, the three interfacial loops are structurally heterogeneous in the NMR ensemble, and their backbone amide resonances are broadened beyond detection, indicating conformational exchange on the microsecond-to-millisecond timescale. Three independent 1 mus molecular dynamics simulations revealed that the loops differ markedly in their mobility: Loop 1 fluctuated with the largest amplitude, Loop 3 was intermediate, and the Loop 2 backbone showed the smallest deviation from its bound conformation. Loops 1 and 3 transiently visited conformations resembling the bound state, although not concurrently within the sampled trajectories. Our results show that the individual loops of free AcrIIA27 differ in the amplitude and range of their motions, and suggest that conformational heterogeneity at the binding interface may contribute to the inhibition of diverse Cas9 orthologs.",
+    "keywords": [
+      "AcrIIA27 | anti-CRISPR | CRISPR-Cas | solution structure |"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Kim, Iktae",
+        "An, So Young",
+        "Kim, Eun-Hee",
+        "Suh, Jeong-Yong"
+      ],
+      "short_names": [
+        "Kim I",
+        "An SY",
+        "Kim EH",
+        "Suh JY"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Research Institute of Agriculture and Life Sciences, Seoul National University, Seoul 08826, Republic of Korea.",
+        "Research Institute of Agriculture and Life Sciences, Seoul National University, Seoul 08826, Republic of Korea; Advanced Analysis Data Center, Korea Institute of Science and Technology, Seoul 02792, Republic of Korea.",
+        "Center for Protein Structure and Drug Mechanism Research, Korea Basic Science Institute, Ochang 28119, Republic of Korea.",
+        "Research Institute of Agriculture and Life Sciences, Seoul National University, Seoul 08826, Republic of Korea; Department of Agricultural Biotechnology, Seoul National University, Seoul 08826, Republic of Korea. Electronic address: jysuh@snu.ac.kr."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Kim, Iktae",
+        "short_name": "Kim I",
+        "identifiers": [],
+        "affiliations": [
+          "Research Institute of Agriculture and Life Sciences, Seoul National University, Seoul 08826, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "An, So Young",
+        "short_name": "An SY",
+        "identifiers": [],
+        "affiliations": [
+          "Research Institute of Agriculture and Life Sciences, Seoul National University, Seoul 08826, Republic of Korea; Advanced Analysis Data Center, Korea Institute of Science and Technology, Seoul 02792, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Kim, Eun-Hee",
+        "short_name": "Kim EH",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Protein Structure and Drug Mechanism Research, Korea Basic Science Institute, Ochang 28119, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Suh, Jeong-Yong",
+        "short_name": "Suh JY",
+        "identifiers": [],
+        "affiliations": [
+          "Research Institute of Agriculture and Life Sciences, Seoul National University, Seoul 08826, Republic of Korea; Department of Agricultural Biotechnology, Seoul National University, Seoul 08826, Republic of Korea. Electronic address: jysuh@snu.ac.kr."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of magnetic resonance (San Diego, Calif. : 1997)"
+    ],
+    "journal_abbrev": [
+      "J Magn Reson"
+    ],
+    "pub_date": "2026 Dec 3",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/07 00:42",
+    "fetched_at": "2026-12-14 15:50:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43144825",
+      "29497118",
+      "41555077",
+      "41553775",
+      "42223080",
+      "35188577",
+      "30606466",
+      "41723978",
+      "9692981",
+      "29145633",
+      "41144873",
+      "28448066",
+      "38842649",
+      "8973173",
+      "27342128",
+      "28602637",
+      "33019770",
+      "34900128",
+      "41161091",
+      "18175325",
+      "12049637",
+      "32733478",
+      "38987591",
+      "40414010",
+      "30514786",
+      "10080895",
+      "9194185",
+      "31604602",
+      "32544231",
+      "11838236",
+      "40613714",
+      "25574774",
+      "9054979",
+      "37587688",
+      "42156407",
+      "15661656",
+      "12850148",
+      "8676386",
+      "32170016",
+      "32218510",
+      "38235361",
+      "11226876",
+      "37494395",
+      "30595438",
+      "22506277",
+      "24086308",
+      "15736951",
+      "41453247",
+      "11425309",
+      "11560490",
+      "35085557",
+      "34644300",
+      "10884357",
+      "24455881",
+      "31449839",
+      "39826547",
+      "36744495",
+      "42662772",
+      "33332569",
+      "19994901",
+      "19603796",
+      "17400918",
+      "24870410",
+      "30872121",
+      "35163047",
+      "38726868",
+      "28652374",
+      "21220113",
+      "33338493",
+      "10698632",
+      "29372907",
+      "12392550",
+      "23201338",
+      "40345379",
+      "8639560",
+      "32730741",
+      "11502178",
+      "9325113",
+      "19343225",
+      "35628231",
+      "7972119",
+      "33723285",
+      "24064452",
+      "42996047",
+      "21152000",
+      "38196191",
+      "42162184",
+      "10369775",
+      "1591246",
+      "9753434",
+      "20018744",
+      "11531333",
+      "12939141",
+      "31445064",
+      "41630633",
+      "23872143",
+      "17020769",
+      "40810510",
+      "42079440",
+      "9370431"
+    ],
+    "review": [
+      "43144825",
+      "11838236",
+      "25574774",
+      "24064452"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S1090-7807(26)00210-7",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

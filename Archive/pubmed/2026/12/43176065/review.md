@@ -1,0 +1,88 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no access to full text, figures, tables, or supplementary materials
+- **Shared manuscript claim summary** The authors report that CRISPR/Cas12a RNP-mediated editing of coding and 5'-UTR regions of FOXC1 in two TNBC cell lines produces predominantly deletion variants, reduces FOXC1 expression, impairs cell viability/proliferation/migration/invasion, and induces concordant transcriptional changes across cell lines, with upregulated genes enriched for immune/stress-response functions and downregulated genes enriched for extracellular organization, signaling, metabolism, development, and cell population control. Five candidate genes (GMDS, AKR1C1, AKR1C2, AKR1C3, ANGPT1) are highlighted as potentially novel TNBC-relevant targets.
+- **Visible evidence base** Abstract text only; no quantitative data, statistical measures, figure references, or methodological details are provided
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, amplicon sequencing data, RNA-seq analysis details, cell line identifiers and culture conditions, crRNA sequences and on/off-target validation, protein structure prediction methodology, statistical analysis details, and any validation experiments
+
+## Reviewer
+- **Overall assessment** The abstract describes a technically plausible application of CRISPR/Cas12a editing to interrogate FOXC1 function in TNBC, with a reasonable progression from editing design to phenotypic and transcriptomic readouts. However, the abstract as provided lacks quantitative results, effect sizes, statistical support, and methodological detail. The core claims of functional impairment and transcriptional concordance are stated qualitatively, and the novelty of the five candidate genes is asserted without comparative evidence. The work may be of interest to the TNBC and FOXC1 research communities, but the current evidence base is insufficient to evaluate technical soundness or the strength of the conclusions.
+- **Who would be interested in the results, and why** Researchers studying FOXC1 as a transcription factor in basal-like breast cancer; investigators using CRISPR-based gene editing to perturb non-coding regulatory regions; those interested in transcriptional networks downstream of FOXC1 and potential new therapeutic targets in TNBC. The candidate gene list (GMDS, AKR1C family, ANGPT1) may attract interest from groups working on TNBC metabolism, steroid hormone signaling, and angiogenesis.
+- **Major strengths** 
+  - The use of CRISPR/Cas12a RNPs to target both coding and 5'-UTR regions is a relevant and contemporary approach, and the inclusion of a 5'-UTR mutation with predicted mRNA secondary structure change adds a regulatory dimension beyond simple knockout.
+  - The combination of amplicon sequencing, protein structure prediction, and transcriptomic profiling provides a multi-layered characterization strategy.
+  - The observation of directionally concordant transcriptional changes across two cell lines strengthens the likelihood that observed effects are FOXC1-dependent rather than cell-line-specific artifacts.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "FOXC1 downregulation significantly impaired cell viability, proliferation, migration, and invasion"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract states that FOXC1 downregulation "significantly impaired" four phenotypic outcomes, but no quantitative data, effect magnitudes, statistical tests, or P values are reported. It is unclear whether all four assays were performed for all three crRNAs, whether the pooled crRNA condition was compared against each individual crRNA, and whether the effects were consistent across both cell lines.
+  - **Why it matters** The central functional claim of the paper rests on these phenotypic assays. Without quantitative reporting, the reader cannot assess the robustness or biological significance of the observed impairments, nor can the claim of "most robust effects" for pooled crRNA be evaluated.
+  - **Resolution test** Provide effect sizes, confidence intervals, and statistical comparisons for each assay, each crRNA condition, and each cell line, ideally in figure form with clear annotation of replicates and tests used.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical validation
+  - **Claim pointer** "Three CRISPR RNAs (crRNAs) with high predicted specificity were selected" and "Editing outcomes were characterized by amplicon sequencing"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not report editing efficiencies, the distribution of mutation types beyond "predominantly deletions," the zygosity of edited alleles, or any on-target/off-target validation. The claim of "high predicted specificity" is based on prediction only, and no experimental verification is described.
+  - **Why it matters** CRISPR editing outcomes are highly variable by locus, cell line, and RNP delivery. Without editing efficiency and specificity data, the phenotypic and transcriptional results cannot be confidently attributed to FOXC1 disruption rather than off-target effects or incomplete editing.
+  - **Resolution test** Report per-crRNA editing efficiency, allele frequency spectra, and off-target assessment (e.g., targeted sequencing of predicted off-target sites or unbiased detection methods) for both cell lines.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Transcriptomic interpretation
+  - **Claim pointer** "RNA sequencing identified directionally concordant transcriptional changes across cell lines, with upregulated genes showing a functional shift toward immune and stress-response activity, whereas downregulated genes were associated with extracellular organization, signaling, metabolism, development, and cell population control"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract provides no information on the number of differentially expressed genes, the thresholds used, the statistical method, or how concordance was defined and measured. The gene set enrichment descriptions are qualitative and lack any measure of significance or effect size.
+  - **Why it matters** Transcriptomic claims of this nature require clear differential expression analysis parameters and enrichment statistics. Without these, the reader cannot determine whether the described functional shifts are robust, reproducible, or biologically meaningful.
+  - **Resolution test** Provide the number of DEGs per cell line and per crRNA condition, the overlap statistics between cell lines, and enrichment analysis results with adjusted P values and gene set sizes.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Novelty claim
+  - **Claim pointer** "GMDS, AKR1C1, AKR1C2, AKR1C3, and ANGPT1 emerged as notable candidates, most of which have not yet been associated with TNBC"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The claim that "most" of these genes have not been associated with TNBC is presented without supporting literature context or a systematic comparison. AKR1C family members, for instance, have been studied in breast cancer contexts, and ANGPT1 has been investigated in tumor angiogenesis.
+  - **Why it matters** The novelty of the candidate genes is a key selling point of the paper. If the claim is inaccurate or overstated, it weakens the contribution and may mislead readers.
+  - **Resolution test** Provide a systematic literature search summary or explicit comparison with prior TNBC-related studies for each candidate gene, with appropriate citations.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Reproducibility
+  - **Affected element** Cell line identification
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The two TNBC cell lines are not named in the abstract.
+  - **Required correction** Specify the cell line names and, if relevant, their molecular subtypes (e.g., basal-like) in the abstract or methods.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** 5'-UTR mutation description
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract states that a 5'-UTR mutation was "predicted to alter mRNA secondary structure," but does not indicate whether this prediction was experimentally validated or whether it affected translation efficiency or mRNA stability.
+  - **Required correction** Clarify whether the structural prediction was tested experimentally, or temper the claim accordingly.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Protein structure prediction
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract mentions protein structure prediction as part of the characterization but does not describe any structural findings or their relevance.
+  - **Required correction** Either remove this mention from the abstract or provide a brief summary of what the prediction revealed and why it matters.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (quantitative phenotypic data), R1-M2 (editing efficiency and specificity validation), R1-M3 (differential expression and enrichment statistics)
+- **Assessment against Nature-style criteria** 
+  - Originality: The approach of editing both coding and 5'-UTR regions of FOXC1 is not entirely novel, but the specific focus on 5'-UTR regulatory effects in TNBC adds a modest new angle. The candidate gene list may offer some novelty, but this is not yet substantiated.
+  - Scientific importance: FOXC1 is a recognized driver in basal-like TNBC, and understanding its downstream transcriptional programs is of genuine importance. However, the abstract does not yet demonstrate that the findings materially advance this understanding beyond what is already known.
+  - Interdisciplinary readership: The work sits at the intersection of CRISPR gene editing, cancer biology, and transcriptional regulation, which could appeal to a broad readership. However, the abstract is too thin to engage non-specialists effectively.
+  - Technical soundness: The experimental design is reasonable in principle, but the absence of quantitative data and validation details prevents an assessment of technical soundness.
+  - Readability for nonspecialists: The abstract is readable and logically structured, but the lack of numbers and context limits its accessibility and impact.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract describes a plausible study, but the absence of quantitative results, statistical support, and validation details means the core claims cannot be evaluated. The authors should be encouraged to resubmit with a fully detailed manuscript, at which point a proper assessment can be made.
+
+## Risk / unsupported claims
+- The claim of "significant" impairment of viability, proliferation, migration, and invasion is unsupported without quantitative data and statistical tests.
+- The claim of "high predicted specificity" for the crRNAs is based on prediction only and is not experimentally verified.
+- The claim of "directionally concordant transcriptional changes" is unquantified and lacks statistical support.
+- The claim that "most" of the five candidate genes have not been associated with TNBC is unsubstantiated without literature context.
+- The predicted 5'-UTR mRNA secondary structure change is presented without experimental validation or functional consequence.

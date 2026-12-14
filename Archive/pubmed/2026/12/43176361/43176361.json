@@ -1,0 +1,154 @@
+{
+  "identity": {
+    "pmid": "43176361",
+    "doi": "10.3390/ijms272310923",
+    "title": "The Meta-Analysis of the Structures of Type II and V CRISPR-Cas Effectors Obtained by Cryo-EM and X-Ray Crystallography."
+  },
+  "content": {
+    "abstract": "Cas9 (type II) and Cas12 (type V), the effectors of Class 2 CRISPR-Cas systems, are single-protein RNA-guided DNA nucleases and widely used genome-editing tools; they share a DNA-cleavage pathway but differ in domain architecture and evolutionary origin. We curated 437 cryo-EM and X-ray structures of these effectors from the Protein Data Bank and mapped their distribution across the pathway. The record is strongly biased toward experimentally trapped precatalytic complexes with fully formed R-loops (49% of entries), whereas early and late states remain underrepresented. In the curated catalog, cryo-EM accounts for 70% of deposits and all entries deposited in 2025-2026. X-ray entries report finer median nominal resolution across the full catalog (2.83 vs. 3.14 A) and underpin most residue-level PAM descriptions. Type II is represented by many snapshots of few Cas9 orthologues (SpCas9 alone, 46% of type II entries), whereas type V coverage is broader but thinner across subtypes. We show how sampling, annotation boundaries, and domain placement constrain comparisons of structures and molecular interfaces and identify practical checks needed before transferring functional interpretations between effectors. Finally, we outline how structure-guided engineering and AI-based modeling can both compensate for and reproduce this bias.",
+    "keywords": [
+      "CRISPR-Cas",
+      "Cas12",
+      "Cas9",
+      "Protein Data Bank",
+      "R-loop",
+      "X-ray crystallography",
+      "cryo-electron microscopy",
+      "domain architecture"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Pivovarov, Egor M",
+        "Stanishneva-Konovalova, Tatiana B",
+        "Yaroshevich, Igor A",
+        "Shmakov, Sergey A",
+        "Sokolova, Olga S"
+      ],
+      "short_names": [
+        "Pivovarov EM",
+        "Stanishneva-Konovalova TB",
+        "Yaroshevich IA",
+        "Shmakov SA",
+        "Sokolova OS"
+      ],
+      "auids": [
+        "ORCID: 0009-0006-3938-8278",
+        "ORCID: 0000-0002-8525-5568",
+        "ORCID: 0000-0003-4678-232X"
+      ],
+      "affiliations": [
+        "Department of Biology, Lomonosov Moscow State University, 119234 Moscow, Russia.",
+        "Department of Biology, Lomonosov Moscow State University, 119234 Moscow, Russia.",
+        "Department of Biology, Lomonosov Moscow State University, 119234 Moscow, Russia.",
+        "Department of Biology, Lomonosov Moscow State University, 119234 Moscow, Russia.",
+        "Department of Biology, Lomonosov Moscow State University, 119234 Moscow, Russia.",
+        "Faculty of Biology, Shenzhen MSU-BIT University, Shenzhen 518172, China.",
+        "Key Laboratory of Forest Plant Ecology, Ministry of Education, Northeast Forestry University, Harbin 150040, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Pivovarov, Egor M",
+        "short_name": "Pivovarov EM",
+        "identifiers": [
+          "0009-0006-3938-8278"
+        ],
+        "affiliations": [
+          "Department of Biology, Lomonosov Moscow State University, 119234 Moscow, Russia."
+        ]
+      },
+      {
+        "full_name": "Stanishneva-Konovalova, Tatiana B",
+        "short_name": "Stanishneva-Konovalova TB",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biology, Lomonosov Moscow State University, 119234 Moscow, Russia."
+        ]
+      },
+      {
+        "full_name": "Yaroshevich, Igor A",
+        "short_name": "Yaroshevich IA",
+        "identifiers": [
+          "0000-0002-8525-5568"
+        ],
+        "affiliations": [
+          "Department of Biology, Lomonosov Moscow State University, 119234 Moscow, Russia."
+        ]
+      },
+      {
+        "full_name": "Shmakov, Sergey A",
+        "short_name": "Shmakov SA",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biology, Lomonosov Moscow State University, 119234 Moscow, Russia."
+        ]
+      },
+      {
+        "full_name": "Sokolova, Olga S",
+        "short_name": "Sokolova OS",
+        "identifiers": [
+          "0000-0003-4678-232X"
+        ],
+        "affiliations": [
+          "Department of Biology, Lomonosov Moscow State University, 119234 Moscow, Russia.",
+          "Faculty of Biology, Shenzhen MSU-BIT University, Shenzhen 518172, China.",
+          "Key Laboratory of Forest Plant Ecology, Ministry of Education, Northeast Forestry University, Harbin 150040, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of molecular sciences"
+    ],
+    "journal_abbrev": [
+      "Int J Mol Sci"
+    ],
+    "pub_date": "2026 Dec 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/12 05:33",
+    "fetched_at": "2026-12-14 15:50:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43176361"
+    ],
+    "review": [
+      "43176361"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=ijms272310923",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3445",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

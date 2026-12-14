@@ -1,0 +1,64 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as stated in the abstract; no access to figures, methods, or supplementary material
+- **Shared manuscript claim summary** The authors report the NMR solution structure of free AcrIIA27, showing a five-stranded beta-sheet with a single alpha-helix. They find that three interfacial loops are structurally heterogeneous, with backbone amide resonances broadened beyond detection, indicating microsecond-to-millisecond conformational exchange. Three independent 1 µs MD simulations show differential loop mobility, with Loops 1 and 3 transiently sampling bound-like conformations. The authors conclude that individual loops differ in motional amplitude and range, and suggest that conformational heterogeneity may contribute to inhibition of diverse Cas9 orthologs.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary data provided
+- **Missing materials affecting confidence** Full methods (NMR data collection, structure calculation statistics, MD simulation parameters and force fields), all figures and tables, ensemble statistics (RMSD, restraint violations), relaxation dispersion data, and any validation of the MD trajectories
+
+## Reviewer
+- **Overall assessment** The abstract reports a technically demanding NMR study of a free anti-CRISPR protein and addresses a mechanistically relevant question, namely whether the Cas9-binding loops of AcrIIA27 are pre-formed in the unbound state. The finding that the loops are dynamic and only transiently sample bound-like conformations is potentially interesting for understanding Acr function and specificity. However, the abstract alone provides insufficient detail to evaluate the quality of the structure determination, the robustness of the dynamics conclusions, or the strength of the link between the observed conformational heterogeneity and the proposed functional implications. The claim regarding contribution to inhibition of diverse Cas9 orthologs is speculative and not supported by functional data presented in the abstract.
+- **Who would be interested in the results, and why** Researchers in the CRISPR biology and anti-CRISPR field, particularly those interested in the molecular mechanisms of Cas9 inhibition and the evolution of Acr proteins. The work may also appeal to structural biologists studying conformational dynamics of protein-protein interaction interfaces by NMR, and to computational biologists using MD simulations to characterize conformational ensembles.
+- **Major strengths** The study addresses a clear and mechanistically relevant question about the pre-organization of a binding interface. The combination of NMR spectroscopy and MD simulations is appropriate for characterizing conformational dynamics on the microsecond-to-millisecond timescale. The observation that the overall fold is conserved between free and bound states while the loops are dynamic provides a nuanced picture of the binding mechanism.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that backbone amide resonances of the three interfacial loops are "broadened beyond detection, indicating conformational exchange on the microsecond-to-millisecond timescale"
+  - **Evidence pointer** Abstract text; location not provided
+  - **Concern** The abstract states that loop resonances are broadened beyond detection and attributes this to microsecond-to-millisecond conformational exchange. However, no supporting data are shown, such as 15N relaxation dispersion profiles, CPMG experiments, or line shape analyses. Alternative explanations for missing resonances, such as intermediate exchange on a different timescale, chemical exchange with a minor conformation, or simply poor spectral quality in those regions, are not excluded.
+  - **Why it matters** The timescale assignment is central to the conclusion that the loops undergo conformational exchange. If the broadening is due to a different mechanism, the interpretation of the MD results and the overall dynamics narrative would be weakened.
+  - **Resolution test** Provide relaxation dispersion data or line shape analysis for the loop residues, or clearly state the criteria used to assign the microsecond-to-millisecond timescale. If such data are not available, temper the claim accordingly.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that "three independent 1 µs molecular dynamics simulations revealed that the loops differ markedly in their mobility"
+  - **Evidence pointer** Abstract text; location not provided
+  - **Concern** The abstract reports results from three independent 1 µs MD simulations but provides no information on the force field, water model, temperature/pressure coupling, equilibration protocol, or convergence criteria. Three 1 µs simulations may be insufficient to sample the conformational space of flexible loops, particularly if the loops are undergoing transitions on longer timescales. No metrics of convergence or sampling adequacy are mentioned.
+  - **Why it matters** The MD results are used to support the central claim of differential loop mobility. Without evidence of convergence and adequate sampling, the observed differences between loops could be artifacts of insufficient simulation time or poor sampling.
+  - **Resolution test** Provide simulation details, convergence metrics (e.g., RMSD stability, cluster analysis, replica convergence), and justification for the simulation length. If possible, show that the observed loop dynamics are reproducible across independent simulations.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Claim strength
+  - **Claim pointer** The suggestion that "conformational heterogeneity at the binding interface may contribute to the inhibition of diverse Cas9 orthologs"
+  - **Evidence pointer** Abstract text; location not provided
+  - **Concern** This statement extends the findings beyond the data presented. The abstract reports structural and dynamic characterization of free AcrIIA27 but provides no functional data linking the observed conformational heterogeneity to inhibition of different Cas9 orthologs. The connection is speculative.
+  - **Why it matters** This claim may overstate the functional relevance of the observed dynamics. If the manuscript does not include functional assays or comparative analysis with other Acr proteins, this statement should be framed as a hypothesis rather than a conclusion.
+  - **Resolution test** Either provide functional data (e.g., inhibition assays with different Cas9 orthologs) or reframe the statement as a speculative hypothesis in the discussion.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Abstract wording
+  - **Evidence pointer** Abstract text
+  - **Issue** The phrase "structurally heterogeneous in the NMR ensemble" is vague. It is unclear whether this refers to high RMSD among ensemble members, poor convergence of loop conformations, or something else.
+  - **Required correction** Specify the metric used to define structural heterogeneity (e.g., backbone RMSD, dihedral angle variability) and provide quantitative values.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Abstract
+  - **Evidence pointer** Abstract text
+  - **Issue** The abstract does not state the number of NMR structures in the ensemble, the resolution of the structure determination, or any validation statistics (e.g., Ramachandran analysis, restraint violations).
+  - **Required correction** Include key structure quality metrics in the abstract or indicate where they are presented in the main text.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Interpretation
+  - **Affected element** Abstract statement on transient bound-like conformations
+  - **Evidence pointer** Abstract text
+  - **Issue** The statement that Loops 1 and 3 "transiently visited conformations resembling the bound state, although not concurrently" is interesting but the criterion for "resembling" is not defined. It is unclear what RMSD threshold or structural similarity measure was used.
+  - **Required correction** Define the criterion used to classify a conformation as "resembling the bound state" and report the frequency or occupancy of such states.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (timescale assignment for line broadening), R1-M2 (MD simulation adequacy and convergence)
+- **Assessment against Nature-style criteria** Originality: the question of whether AcrIIA27 loops are pre-formed is a reasonable and somewhat novel angle, though the general concept of conformational selection in protein-protein interactions is well established. Scientific importance: moderate; the findings are of interest to the anti-CRISPR field but the functional implications are not yet demonstrated. Interdisciplinary readership: limited; the work is primarily of interest to structural biologists and CRISPR researchers. Technical soundness: cannot be fully assessed from the abstract; the NMR and MD approaches are appropriate in principle, but key technical details and validation are missing. Readability for nonspecialists: the abstract is reasonably clear but uses field-specific terminology without sufficient context for a general audience.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents a plausible and technically appropriate study, but the absence of supporting data for the key claims regarding conformational exchange timescales and MD sampling prevents full evaluation. The functional speculation regarding diverse Cas9 orthologs is not supported by the presented evidence.

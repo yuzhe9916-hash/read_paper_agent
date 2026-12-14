@@ -1,0 +1,80 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as stated in the abstract; no figures, tables, methods, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors curated 437 cryo-EM and X-ray structures of Cas9 (type II) and Cas12 (type V) effectors from the PDB, mapped their distribution across the DNA-cleavage pathway, and report a strong bias toward precatalytic R-loop complexes. They report that cryo-EM accounts for 70% of deposits and all 2025–2026 entries, that X-ray entries have finer median nominal resolution (2.83 vs. 3.14 Å) and underpin most residue-level PAM descriptions, that type II coverage is concentrated on few orthologues (SpCas9 alone, 46% of type II entries) while type V coverage is broader but thinner, and that sampling, annotation boundaries, and domain placement constrain structural comparisons. They propose practical checks for cross-effector functional transfer and discuss how structure-guided engineering and AI-based modeling relate to the observed bias.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, statistical analyses, or data files were provided
+- **Missing materials affecting confidence** Full text, methods, all figures and tables, the curated dataset itself, PDB entry lists, resolution distributions, statistical tests, and any code or analysis scripts
+
+## Reviewer
+- **Overall assessment** The abstract describes a potentially useful meta-analysis of the structural biology literature on Cas9 and Cas12 effectors. The topic is timely and the curated dataset of 437 structures could be a valuable community resource. However, the abstract alone provides insufficient detail to evaluate the rigor of the curation, the statistical claims, or the practical recommendations. Several quantitative claims are presented without supporting methodology, and the conceptual framing around "bias" and its implications for structure-guided engineering and AI-based modeling is asserted rather than demonstrated. The work may be of interest to the structural biology and genome engineering communities, but the case is not established from the provided material.
+- **Who would be interested in the results, and why** Structural biologists studying CRISPR-Cas effectors, cryo-EM and X-ray crystallography practitioners interested in method-specific sampling biases, and genome-editing researchers who use structural information to guide engineering of Cas9 and Cas12 variants. The curated catalog and the identified coverage gaps could inform future structure-determination efforts and the interpretation of AI-predicted models.
+- **Major strengths** The abstract addresses a genuine gap in the literature, namely a systematic assessment of how structural sampling across the CRISPR-Cas cleavage pathway is distributed. The distinction between type II and type V coverage patterns is a useful observation. The explicit attention to annotation boundaries and domain placement as confounders in structural comparisons is a thoughtful methodological point. The discussion of how AI-based modeling may reproduce or compensate for experimental bias is forward-looking and relevant.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Methodology transparency
+  - **Claim pointer** The curation of 437 structures and the reported percentages (49% precatalytic R-loop complexes, 70% cryo-EM, 46% SpCas9 among type II)
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract provides no information on how structures were selected, filtered, or classified. No inclusion or exclusion criteria are stated, and no details are given on how the "pathway" stages were defined or assigned. The classification of a structure as "precatalytic with fully formed R-loop" requires a definition that is not provided.
+  - **Why it matters** The central quantitative claims of the paper depend entirely on the curation and classification protocol. Without this information, the percentages cannot be reproduced or independently verified, and the reported "bias" may reflect the authors' classification choices rather than the actual state of the PDB.
+  - **Resolution test** Provide a methods section describing the search strategy, inclusion and exclusion criteria, the definition of pathway states, and the classification protocol. Ideally, provide the curated list of PDB IDs as supplementary material.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Statistical support
+  - **Claim pointer** "X-ray entries report finer median nominal resolution across the full catalog (2.83 vs. 3.14 A)"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract reports a median resolution comparison between cryo-EM and X-ray entries but provides no statistical test, no measure of dispersion, and no information on how many entries in each group were compared. The difference of 0.31 Å may or may not be significant, and the comparison may be confounded by the different historical timelines and target sizes of the two methods.
+  - **Why it matters** This is a quantitative claim that invites a statistical interpretation. Without a test or confidence interval, the reader cannot assess whether the reported difference is meaningful or an artifact of sample composition.
+  - **Resolution test** Report the sample sizes, the distribution of resolutions for each method, and an appropriate statistical test (e.g., Mann–Whitney U) with effect size. Discuss potential confounders such as deposition year and complex size.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Claim–evidence alignment
+  - **Claim pointer** "We show how sampling, annotation boundaries, and domain placement constrain comparisons of structures and molecular interfaces and identify practical checks needed before transferring functional interpretations between effectors"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract asserts that the paper "shows" how these factors constrain comparisons and "identifies" practical checks, but no examples, figures, or specific findings are described. The reader cannot evaluate whether these are demonstrated with data or presented as general observations.
+  - **Why it matters** This appears to be a core conceptual contribution of the paper. If it is not supported by concrete examples from the curated dataset, the claim is overstated.
+  - **Resolution test** Provide specific examples from the dataset illustrating each constraint, and present the proposed checks as a clearly enumerated list with justification.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Scope of conclusions
+  - **Claim pointer** "We outline how structure-guided engineering and AI-based modeling can both compensate for and reproduce this bias"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract states that the paper "outlines" how engineering and AI modeling relate to the bias, but the nature of this outline is unclear. Is this a speculative discussion, a set of recommendations, or a demonstrated analysis? The phrase "both compensate for and reproduce" suggests a nuanced argument, but no specifics are given.
+  - **Why it matters** This claim extends the paper beyond descriptive meta-analysis into prescriptive territory. The reader needs to know whether this is grounded in analysis or presented as perspective.
+  - **Resolution test** Clarify the status of this section (analysis vs. perspective) and provide at least one concrete example of how AI-based modeling reproduces or compensates for the identified bias.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Reporting completeness
+  - **Affected element** Dataset availability
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract does not state whether the curated dataset will be made available as supplementary material or deposited in a public repository.
+  - **Required correction** State data availability explicitly, including the format of the curated catalog.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Terminology
+  - **Affected element** "precatalytic complexes with fully formed R-loops"
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The term "precatalytic" is used without definition. In the CRISPR-Cas field, this could refer to states before DNA cleavage but after R-loop formation, or more broadly to any state before catalytic turnover.
+  - **Required correction** Define the term as used in this study, or use more standard terminology such as "R-loop-bound pre-cleavage states."
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Temporal coverage
+  - **Affected element** "all entries deposited in 2025-2026"
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The claim that cryo-EM accounts for all 2025–2026 entries is striking and may reflect a real trend, but the abstract does not state the total number of entries in that period.
+  - **Required correction** Report the number of 2025–2026 entries to contextualize the claim.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (curation methodology), R1-M2 (statistical support for resolution comparison), R1-M3 (evidence for the claimed constraints and checks)
+- **Assessment against Nature-style criteria** Originality: the meta-analytic angle on CRISPR-Cas structural coverage is relatively novel, though the abstract does not demonstrate what new insight emerges beyond the descriptive statistics. Scientific importance: the topic is relevant, and a rigorous catalog could be useful, but the importance of the specific findings is not yet clear. Interdisciplinary readership: the work sits at the intersection of structural biology, CRISPR biology, and computational modeling, which is a broad audience, but the abstract does not articulate why non-specialists should care. Technical soundness: cannot be assessed from the abstract; the curation and classification protocol is not described, and the statistical claims are unsupported. Readability for nonspecialists: the abstract is generally clear, though terms like "precatalytic" and "annotation boundaries" would benefit from brief explanation.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract describes a potentially valuable resource and raises interesting questions, but the absence of methodology and supporting data prevents evaluation of the core claims. A full manuscript with methods, figures, and the curated dataset would be needed to assess whether the conclusions are supported.
+
+## Risk / unsupported claims
+- The percentages (49%, 70%, 46%) are unsupported without the curation protocol and dataset.
+- The median resolution comparison (2.83 vs. 3.14 Å) is unsupported without statistical testing and sample sizes.
+- The claim that the paper "shows" how sampling, annotation boundaries, and domain placement constrain comparisons is unverifiable from the abstract.
+- The claim that all 2025–2026 entries are cryo-EM is unverifiable without the dataset.
+- The relationship between the identified bias and AI-based modeling is asserted but not demonstrated.

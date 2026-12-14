@@ -1,0 +1,240 @@
+{
+  "identity": {
+    "pmid": "43171704",
+    "doi": "10.1016/j.biomaterials.2026.124814",
+    "title": "Structure-guided optimization of ionizable lipids for highly efficient liver- and spleen-biased mRNA delivery."
+  },
+  "content": {
+    "abstract": "Organ-biased mRNA delivery requires ionizable lipids that couple molecular structure to in vivo biological function, yet the structure-function relationships governing tissue-biased LNP delivery remain incompletely understood. Here, we constructed a modular virtual library of approximately 7800 ionizable lipids and synthesized 77 structurally diverse candidates for systematic in vivo evaluation. Expression-based screening revealed lipid motifs associated with liver- and spleen-biased mRNA delivery. Because most active formulations exhibited liver-dominant expression, we used hepatic transfection data to train machine-learning (ML) models for candidate prioritization within the virtual library. This ML-assisted workflow identified H2A8B6T3 as a high-performing liver-biased lipid, producing 2.3-fold higher hepatic mRNA expression than the benchmark ALC-0315. In parallel, experimental screening identified H7A2B6T3 as a spleen-biased lipid, which generated 1.8-fold higher splenic expression than ALC-0315 and achieved 85.5% spleen-biased expression specificity. Proteomic profiling further showed that H2A8B6T3 and H7A2B6T3 LNPs acquired distinct serum-derived protein-corona signatures, characterized by preferential ApoE enrichment and pronounced ApoH enrichment, respectively, consistent with their divergent liver- and spleen-biased delivery profiles. In Ai9 reporter mice, Cre mRNA-loaded H2A8B6T3 and H7A2B6T3 LNPs enabled efficient organ-biased Cre recombination in the liver and spleen without overt systemic toxicity. Furthermore, H2A8B6T3 LNPs delivering Cas9 mRNA and Pcsk9-targeting sgRNA achieved more efficient hepatic PCSK9 knockdown than ALC-0315 LNPs, confirming their potential for functional CRISPR gene editing in vivo. Together, these results establish a structure-guided optimization framework that integrates modular lipid design, in vivo functional screening, ML-assisted hepatic prioritization, and protein-corona profiling to accelerate the development of next-generation LNPs for liver- and spleen-biased mRNA delivery.",
+    "keywords": [
+      "Liver- and spleen-biased mRNA delivery",
+      "Modular ionizable lipid library",
+      "Protein-corona",
+      "Structure-function relationships"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhang, Yanhao",
+        "Zhang, Lin",
+        "Yang, Chunlai",
+        "Liang, Tianzhu",
+        "You, Chengying",
+        "Jiang, Kai",
+        "Shao, Bing",
+        "Liu, Yang",
+        "Tan, Jiajia",
+        "Zhao, Yongfei",
+        "Zhang, Guoying",
+        "Cen, Jie",
+        "Chen, Minglong",
+        "Liu, Shiyong"
+      ],
+      "short_names": [
+        "Zhang Y",
+        "Zhang L",
+        "Yang C",
+        "Liang T",
+        "You C",
+        "Jiang K",
+        "Shao B",
+        "Liu Y",
+        "Tan J",
+        "Zhao Y",
+        "Zhang G",
+        "Cen J",
+        "Chen M",
+        "Liu S"
+      ],
+      "auids": [],
+      "affiliations": [
+        "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China.",
+        "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China.",
+        "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China.",
+        "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China.",
+        "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China.",
+        "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China.",
+        "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China.",
+        "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China.",
+        "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China.",
+        "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China.",
+        "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China.",
+        "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China. Electronic address: cenj@ustc.edu.cn.",
+        "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China. Electronic address: minglchen@ustc.edu.cn.",
+        "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China. Electronic address: sliu@ustc.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhang, Yanhao",
+        "short_name": "Zhang Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Lin",
+        "short_name": "Zhang L",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Chunlai",
+        "short_name": "Yang C",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China."
+        ]
+      },
+      {
+        "full_name": "Liang, Tianzhu",
+        "short_name": "Liang T",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China."
+        ]
+      },
+      {
+        "full_name": "You, Chengying",
+        "short_name": "You C",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China."
+        ]
+      },
+      {
+        "full_name": "Jiang, Kai",
+        "short_name": "Jiang K",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China."
+        ]
+      },
+      {
+        "full_name": "Shao, Bing",
+        "short_name": "Shao B",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Yang",
+        "short_name": "Liu Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China."
+        ]
+      },
+      {
+        "full_name": "Tan, Jiajia",
+        "short_name": "Tan J",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China."
+        ]
+      },
+      {
+        "full_name": "Zhao, Yongfei",
+        "short_name": "Zhao Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Guoying",
+        "short_name": "Zhang G",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China."
+        ]
+      },
+      {
+        "full_name": "Cen, Jie",
+        "short_name": "Cen J",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China. Electronic address: cenj@ustc.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Chen, Minglong",
+        "short_name": "Chen M",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China. Electronic address: minglchen@ustc.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Liu, Shiyong",
+        "short_name": "Liu S",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Precision and Intelligent Chemistry, Department of Polymer Science and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui Province, China. Electronic address: sliu@ustc.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biomaterials"
+    ],
+    "journal_abbrev": [
+      "Biomaterials"
+    ],
+    "pub_date": "2026 Dec 4",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/11 23:31",
+    "fetched_at": "2026-12-14 15:50:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43171704"
+    ],
+    "review": [
+      "43171704"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0142-9612(26)00838-0",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-1087",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://www.clinicalkey.com/content/playBy/pii?v=S0142-9612(26)00838-0",
+        "provider": "ClinicalKey",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

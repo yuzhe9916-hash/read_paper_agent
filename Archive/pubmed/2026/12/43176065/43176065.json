@@ -1,0 +1,254 @@
+{
+  "identity": {
+    "pmid": "43176065",
+    "doi": "10.3390/ijms272310630",
+    "title": "CRISPR/Cas12a Editing of Coding and 5'-UTR Regions of FOXC1 Reveals Functional and Transcriptional Effects in Triple-Negative Breast Cancer."
+  },
+  "content": {
+    "abstract": "Triple-negative breast cancer (TNBC) is an aggressive subtype with limited targeted therapeutic options. Forkhead box C1 (FOXC1), a transcription factor enriched in basal-like TNBC, contributes to tumor progression and metastasis. Here, we used CRISPR/Cas12a ribonucleoproteins (RNPs) to edit coding and 5' untranslated regions (5'-UTRs) of FOXC1 in two TNBC cell lines and characterized the resulting molecular, functional, and transcriptional effects. Three CRISPR RNAs (crRNAs) with high predicted specificity were selected. Editing outcomes were characterized by amplicon sequencing, protein structure prediction, and transcriptomic profiling. The generated variants were predominantly deletions, including a 5'-UTR mutation predicted to alter mRNA secondary structure. FOXC1 downregulation significantly impaired cell viability, proliferation, migration, and invasion, with pooled crRNA producing the most robust effects. RNA sequencing identified directionally concordant transcriptional changes across cell lines, with upregulated genes showing a functional shift toward immune and stress-response activity, whereas downregulated genes were associated with extracellular organization, signaling, metabolism, development, and cell population control. Among the latter, GMDS, AKR1C1, AKR1C2, AKR1C3, and ANGPT1 emerged as notable candidates, most of which have not yet been associated with TNBC. These findings show that editing distinct FOXC1 regions produces functional and transcriptional consequences and further support the biological relevance of FOXC1 in TNBC.",
+    "keywords": [
+      "5'-UTR",
+      "CRISPR/Cas12a",
+      "RNA sequencing",
+      "breast cancer",
+      "gene editing"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Urdanibia, Izaskun",
+        "Gabas, Joel",
+        "Marques, Marta",
+        "Cano-Cruellas, Maria",
+        "Pont, Mariona",
+        "Sorolla, Maria Alba",
+        "Parisi, Eva",
+        "Montal, Robert",
+        "Alves, Rui",
+        "Vilardell, Felip",
+        "Morales, Serafin",
+        "Salud, Antonieta",
+        "Sorolla, Anabel"
+      ],
+      "short_names": [
+        "Urdanibia I",
+        "Gabas J",
+        "Marques M",
+        "Cano-Cruellas M",
+        "Pont M",
+        "Sorolla MA",
+        "Parisi E",
+        "Montal R",
+        "Alves R",
+        "Vilardell F",
+        "Morales S",
+        "Salud A",
+        "Sorolla A"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-1261-3181",
+        "ORCID: 0000-0003-4905-8345",
+        "ORCID: 0000-0003-1397-4982",
+        "ORCID: 0000-0002-2180-0408",
+        "ORCID: 0000-0002-8112-5184",
+        "ORCID: 0000-0001-7445-4193",
+        "ORCID: 0000-0002-7399-7484",
+        "ORCID: 0000-0001-8238-8763"
+      ],
+      "affiliations": [
+        "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarre Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain.",
+        "Systems Biology Group, Department Ciencies Mediques Basiques, Faculty of Medicine, Universitat de Lleida, 25198 Lleida, Catalonia, Spain.",
+        "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarre Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain.",
+        "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarre Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain.",
+        "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarre Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain.",
+        "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarre Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain.",
+        "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarre Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain.",
+        "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarre Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain.",
+        "Medical Oncology Department, Arnau de Vilanova University Hospital, 25198 Lleida, Catalonia, Spain.",
+        "Systems Biology Group, Department Ciencies Mediques Basiques, Faculty of Medicine, Universitat de Lleida, 25198 Lleida, Catalonia, Spain.",
+        "Surgical Pathology Department, Arnau de Vilanova University Hospital, 25198 Lleida, Catalonia, Spain.",
+        "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarre Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain.",
+        "Medical Oncology Department, Arnau de Vilanova University Hospital, 25198 Lleida, Catalonia, Spain.",
+        "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarre Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain.",
+        "Medical Oncology Department, Arnau de Vilanova University Hospital, 25198 Lleida, Catalonia, Spain.",
+        "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarre Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Urdanibia, Izaskun",
+        "short_name": "Urdanibia I",
+        "identifiers": [
+          "0000-0003-1261-3181"
+        ],
+        "affiliations": [
+          "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarré Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain."
+        ]
+      },
+      {
+        "full_name": "Gabàs, Joel",
+        "short_name": "Gabàs J",
+        "identifiers": [],
+        "affiliations": [
+          "Systems Biology Group, Department Ciències Mèdiques Bàsiques, Faculty of Medicine, Universitat de Lleida, 25198 Lleida, Catalonia, Spain."
+        ]
+      },
+      {
+        "full_name": "Marqués, Marta",
+        "short_name": "Marqués M",
+        "identifiers": [
+          "0000-0003-4905-8345"
+        ],
+        "affiliations": [
+          "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarré Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain."
+        ]
+      },
+      {
+        "full_name": "Cano-Cruellas, Maria",
+        "short_name": "Cano-Cruellas M",
+        "identifiers": [],
+        "affiliations": [
+          "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarré Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain."
+        ]
+      },
+      {
+        "full_name": "Pont, Mariona",
+        "short_name": "Pont M",
+        "identifiers": [
+          "0000-0003-1397-4982"
+        ],
+        "affiliations": [
+          "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarré Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain."
+        ]
+      },
+      {
+        "full_name": "Sorolla, Maria Alba",
+        "short_name": "Sorolla MA",
+        "identifiers": [
+          "0000-0002-2180-0408"
+        ],
+        "affiliations": [
+          "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarré Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain."
+        ]
+      },
+      {
+        "full_name": "Parisi, Eva",
+        "short_name": "Parisi E",
+        "identifiers": [],
+        "affiliations": [
+          "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarré Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain."
+        ]
+      },
+      {
+        "full_name": "Montal, Robert",
+        "short_name": "Montal R",
+        "identifiers": [],
+        "affiliations": [
+          "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarré Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain.",
+          "Medical Oncology Department, Arnau de Vilanova University Hospital, 25198 Lleida, Catalonia, Spain."
+        ]
+      },
+      {
+        "full_name": "Alves, Rui",
+        "short_name": "Alves R",
+        "identifiers": [
+          "0000-0002-8112-5184"
+        ],
+        "affiliations": [
+          "Systems Biology Group, Department Ciències Mèdiques Bàsiques, Faculty of Medicine, Universitat de Lleida, 25198 Lleida, Catalonia, Spain."
+        ]
+      },
+      {
+        "full_name": "Vilardell, Felip",
+        "short_name": "Vilardell F",
+        "identifiers": [],
+        "affiliations": [
+          "Surgical Pathology Department, Arnau de Vilanova University Hospital, 25198 Lleida, Catalonia, Spain."
+        ]
+      },
+      {
+        "full_name": "Morales, Serafín",
+        "short_name": "Morales S",
+        "identifiers": [
+          "0000-0001-7445-4193"
+        ],
+        "affiliations": [
+          "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarré Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain.",
+          "Medical Oncology Department, Arnau de Vilanova University Hospital, 25198 Lleida, Catalonia, Spain."
+        ]
+      },
+      {
+        "full_name": "Salud, Antonieta",
+        "short_name": "Salud A",
+        "identifiers": [
+          "0000-0002-7399-7484"
+        ],
+        "affiliations": [
+          "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarré Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain.",
+          "Medical Oncology Department, Arnau de Vilanova University Hospital, 25198 Lleida, Catalonia, Spain."
+        ]
+      },
+      {
+        "full_name": "Sorolla, Anabel",
+        "short_name": "Sorolla A",
+        "identifiers": [
+          "0000-0001-8238-8763"
+        ],
+        "affiliations": [
+          "Research Group of Cancer Biomarkers, Lleida Institute for Biomedical Research Dr. Pifarré Foundation (IRBLleida), 25198 Lleida, Catalonia, Spain."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of molecular sciences"
+    ],
+    "journal_abbrev": [
+      "Int J Mol Sci"
+    ],
+    "pub_date": "2026 Nov 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/12 05:33",
+    "fetched_at": "2026-12-14 15:50:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43176065"
+    ],
+    "review": [
+      "43176065"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=ijms272310630",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-AKR1C1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}
