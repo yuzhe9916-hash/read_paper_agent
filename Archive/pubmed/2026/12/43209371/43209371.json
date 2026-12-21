@@ -1,0 +1,243 @@
+{
+  "identity": {
+    "pmid": "43209371",
+    "doi": "10.1021/acs.analchem.6c06024",
+    "title": "Engineered Helper DNA Reprograms Cas12a for PAM-Independent DNA Recognition and Single-Nucleotide Variant Discrimination."
+  },
+  "content": {
+    "abstract": "CRISPR/Cas12a has revolutionized molecular diagnostics, yet its application to double-stranded DNA (dsDNA) analysis remains constrained by stringent protospacer adjacent motif (PAM) requirements and inadequate single-nucleotide variant (SNV) discrimination. Herein, we present a bubble-inserted helper DNA (bhDNA)- and heat-enhanced Cas12a platform (bhHCas12a) that enables PAM-independent dsDNA recognition with single-base resolution. Upon brief heat pretreatment, engineered bhDNA promotes transient duplex destabilization and facilitates crRNA invasion, thereby enabling Cas12a activation without PAM sequences. Critically, the inserted bubble structure partitions the continuous target-recognition interface into two shorter hybridization domains, creating a localized mismatch-sensitive region that markedly enhances SNV discrimination. This activation strategy is broadly compatible with multiple Cas12a orthologs and diverse dsDNA targets. Using bhHCas12a, HPV16 and HPV18 were detected with attomolar sensitivity, and HPV18-positive cervical cancer cells were readily distinguished from HPV18-negative cell lines. Furthermore, the platform identified EGFR T790M mutant alleles at frequencies as low as 0.07% and accurately differentiated T790M-positive lung cancer serum samples from mutation-negative controls, achieving performance comparable to Sanger sequencing while requiring a simpler and faster workflow. This work establishes a general strategy for reprogramming Cas12a target recognition, simultaneously expanding target accessibility and enhancing sequence selectivity for precision molecular diagnostics.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Tang, Zijie",
+        "Wang, Chen",
+        "Pei, Jikun",
+        "Song, Zhi-Ling",
+        "Luo, Xiliang"
+      ],
+      "short_names": [
+        "Tang Z",
+        "Wang C",
+        "Pei J",
+        "Song ZL",
+        "Luo X"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-2502-5509",
+        "ORCID: 0000-0001-6075-7089"
+      ],
+      "affiliations": [
+        "Key Laboratory of Optic-electric Sensing and Analytical Chemistry for Life Science, MOE, Shandong Key Laboratory of Biochemical Analysis, College of Chemistry and Molecular Engineering, Qingdao University of Science and Technology, Qingdao266042, China.",
+        "Key Laboratory of Optic-electric Sensing and Analytical Chemistry for Life Science, MOE, Shandong Key Laboratory of Biochemical Analysis, College of Chemistry and Molecular Engineering, Qingdao University of Science and Technology, Qingdao266042, China.",
+        "Key Laboratory of Optic-electric Sensing and Analytical Chemistry for Life Science, MOE, Shandong Key Laboratory of Biochemical Analysis, College of Chemistry and Molecular Engineering, Qingdao University of Science and Technology, Qingdao266042, China.",
+        "Key Laboratory of Optic-electric Sensing and Analytical Chemistry for Life Science, MOE, Shandong Key Laboratory of Biochemical Analysis, College of Chemistry and Molecular Engineering, Qingdao University of Science and Technology, Qingdao266042, China.",
+        "Key Laboratory of Optic-electric Sensing and Analytical Chemistry for Life Science, MOE, Shandong Key Laboratory of Biochemical Analysis, College of Chemistry and Molecular Engineering, Qingdao University of Science and Technology, Qingdao266042, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Tang, Zijie",
+        "short_name": "Tang Z",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Optic-electric Sensing and Analytical Chemistry for Life Science, MOE, Shandong Key Laboratory of Biochemical Analysis, College of Chemistry and Molecular Engineering, Qingdao University of Science and Technology, Qingdao266042, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Chen",
+        "short_name": "Wang C",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Optic-electric Sensing and Analytical Chemistry for Life Science, MOE, Shandong Key Laboratory of Biochemical Analysis, College of Chemistry and Molecular Engineering, Qingdao University of Science and Technology, Qingdao266042, China."
+        ]
+      },
+      {
+        "full_name": "Pei, Jikun",
+        "short_name": "Pei J",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Optic-electric Sensing and Analytical Chemistry for Life Science, MOE, Shandong Key Laboratory of Biochemical Analysis, College of Chemistry and Molecular Engineering, Qingdao University of Science and Technology, Qingdao266042, China."
+        ]
+      },
+      {
+        "full_name": "Song, Zhi-Ling",
+        "short_name": "Song ZL",
+        "identifiers": [
+          "0000-0002-2502-5509"
+        ],
+        "affiliations": [
+          "Key Laboratory of Optic-electric Sensing and Analytical Chemistry for Life Science, MOE, Shandong Key Laboratory of Biochemical Analysis, College of Chemistry and Molecular Engineering, Qingdao University of Science and Technology, Qingdao266042, China."
+        ]
+      },
+      {
+        "full_name": "Luo, Xiliang",
+        "short_name": "Luo X",
+        "identifiers": [
+          "0000-0001-6075-7089"
+        ],
+        "affiliations": [
+          "Key Laboratory of Optic-electric Sensing and Analytical Chemistry for Life Science, MOE, Shandong Key Laboratory of Biochemical Analysis, College of Chemistry and Molecular Engineering, Qingdao University of Science and Technology, Qingdao266042, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Analytical chemistry"
+    ],
+    "journal_abbrev": [
+      "Anal Chem"
+    ],
+    "pub_date": "2026 Dec 18",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/18 11:33",
+    "fetched_at": "2026-12-21 07:23:42"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43209371",
+      "40151256",
+      "42696818",
+      "42571623",
+      "36484104",
+      "38521316",
+      "41747377",
+      "40711424",
+      "40610153",
+      "40222509",
+      "38746294",
+      "41217936",
+      "42916138",
+      "42549572",
+      "43010390",
+      "40020637",
+      "42915930",
+      "39929897",
+      "42720009",
+      "39439116",
+      "41648912",
+      "42128117",
+      "43169092",
+      "36214815",
+      "40499384",
+      "41603277",
+      "41505087",
+      "34087725",
+      "39315702",
+      "42217400",
+      "37405277",
+      "43165932",
+      "36318259",
+      "42648842",
+      "35857897",
+      "38010352",
+      "28781234",
+      "36682874",
+      "38867016",
+      "42441514",
+      "43199034",
+      "42472526",
+      "42679775",
+      "37292754",
+      "40958477",
+      "43074644",
+      "34928030",
+      "40882515",
+      "40966510",
+      "39876777",
+      "36824842",
+      "36778248",
+      "37522352",
+      "35666156",
+      "41793179",
+      "41261856",
+      "40354613",
+      "34142793",
+      "30639240",
+      "42424186",
+      "26863189",
+      "42669262",
+      "37201341",
+      "37451121",
+      "28595896",
+      "41911023",
+      "35388146",
+      "40930528",
+      "38284432",
+      "36537251",
+      "40869337",
+      "35468792",
+      "39516870",
+      "43074628",
+      "43156293",
+      "41500123",
+      "42031623",
+      "42144912",
+      "32687187",
+      "36558152",
+      "41576437",
+      "40243059",
+      "37252785",
+      "43202703",
+      "40972923",
+      "37159673",
+      "36774734",
+      "42160542",
+      "41693124",
+      "38516796",
+      "42080370",
+      "42138212",
+      "42858625",
+      "41643424",
+      "41855944",
+      "39803448",
+      "42485704",
+      "40419416",
+      "42242804",
+      "36431062"
+    ],
+    "review": [
+      "43209371",
+      "41500123"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-EGFR-11",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-802",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/ancham/article-lookup/doi/10.1021/acs.analchem.6c06024",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

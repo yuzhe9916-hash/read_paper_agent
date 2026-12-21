@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43192132",
+  "title": "Research note: An engineered guide RNA scaffold can enhance CRISPR/Cas9 genome editing efficiency in chicken cells.",
+  "authors": "Jung, Kyung Min; Lee, Hyeyoung; Kim, Jin Lee; Wells, Kevin D; Prather, Randall S; Lee, Kiho",
+  "journal": "Poultry science",
+  "published_date": "2026-12-15",
+  "window": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "score": 5,
+  "one_liner_zh": "该研究通过工程化gRNA支架提高鸡细胞中CRISPR/Cas9编辑效率，涉及RNA结构稳定性与编辑效率关联，但缺乏对切割或碱基编辑分子机制的深入分析。",
+  "abstract": "Guide RNA (gRNA) scaffold engineering has emerged as an effective strategy for improving CRISPR/Cas9 genome editing efficiency. Although several engineered gRNA scaffolds have been reported, their application in avian genome editing has remained limited. In this study, we evaluated the effects of a structurally modified gRNA scaffold on genome editing in chicken DF-1 cells across four independent genomic target sites. RNA secondary structure prediction suggested that the modified scaffold was more structurally stable than the standard scaffold. The engineered scaffold outperformed the standard scaffold at three of the four target sites, improving genome editing efficiency by up to 2.95-fold. Thus structural optimization of the gRNA scaffold can substantially enhance CRISPR/Cas9-mediated genome editing efficiency in chicken cells and provide a rationale for the broader adoption of scaffold engineering strategies in avian genome editing.",
+  "abstract_zh": "引导RNA（gRNA）支架工程已成为提高CRISPR/Cas9基因组编辑效率的有效策略。尽管已有几种工程化gRNA支架被报道，但它们在禽类基因组编辑中的应用仍然有限。在本研究中，我们评估了一种结构修饰的gRNA支架对鸡DF-1细胞中四个独立基因组靶位点编辑效果的影响。RNA二级结构预测表明，修饰后的支架比标准支架在结构上更稳定。在四个靶位点中的三个，工程化支架优于标准支架，将基因组编辑效率提高了最多2.95倍。因此，gRNA支架的结构优化能显著增强鸡细胞中CRISPR/Cas9介导的基因组编辑效率，并为支架工程策略在禽类基因组编辑中的更广泛应用提供了理论依据。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43192132/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43192132/",
+  "paper_page_path": "papers/pubmed/43192132/index.html"
+}

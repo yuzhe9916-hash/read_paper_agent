@@ -1,0 +1,70 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as presented in the abstract; no access to full text, figures, tables, or reference list
+- **Shared manuscript claim summary** The review argues that lipid nanoparticles (LNPs) represent a promising non-viral platform for gene delivery in preimplantation embryos and assisted reproductive technology (ART), covering formulation, physicochemical characterization, intracellular delivery of siRNA, mRNA, CRISPR-Cas components, and antioxidants, while acknowledging unresolved safety, efficacy, and regulatory questions.
+- **Visible evidence base** Abstract text only; no experimental data, figures, tables, or cited literature are available for verification
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, reference list, any experimental or meta-analytic data supporting the claims, and details of the review methodology (e.g., search strategy, inclusion criteria)
+
+## Reviewer
+- **Overall assessment** This is a narrative review abstract with a plausible scope and a reasonable acknowledgment of translational barriers. The topic is timely and of potential interest to the nanomedicine and reproductive biology communities. However, the abstract is largely descriptive and programmatic, with no visible evidence base to substantiate the claims made. The scientific case for LNP utility in preimplantation embryos is asserted rather than demonstrated. The abstract also contains a number of imprecise or ambiguous statements that would need clarification in the full text. As presented, the manuscript's contribution cannot be fully assessed, and the strength of the claims exceeds what the visible material can support.
+- **Who would be interested in the results, and why** Researchers in nanomedicine, drug and gene delivery, reproductive biology, and assisted reproduction technology would find this review relevant. Clinicians and translational scientists working on non-viral gene therapy for infertility or embryo-related conditions may also be interested, particularly given the growing attention to mRNA and CRISPR-based interventions. The review could serve as an entry point for interdisciplinary readers seeking an overview of LNP applications in embryology.
+- **Major strengths** The topic is timely and interdisciplinary, bridging nanomedicine and reproductive medicine. The abstract identifies a clear clinical problem (preimplantation failure, suboptimal embryonic development) and positions LNPs as a potential solution. The scope is broad but coherent, covering formulation, delivery mechanisms, applications, and regulatory/ethical considerations. The authors appropriately acknowledge that further studies are needed before clinical translation, which signals a measured tone.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The abstract claims that LNPs "offer potential as non-viral platform for gene delivery and therapeutic molecules in reproductive medicine and embryology" and that they have "roles in the intracellular delivery of siRNA, mRNA, CRISPR-Cas components and antioxidant molecules."
+  - **Evidence pointer** Abstract only; no figures, tables, or data provided
+  - **Concern** The central claim of LNP utility in preimplantation embryos is presented without any visible supporting evidence. No experimental results, case studies, or comparative data are provided in the abstract to demonstrate that LNPs have been successfully used in preimplantation embryo models or ART settings. The claim appears to be extrapolated from other delivery contexts.
+  - **Why it matters** The review's core value proposition depends on evidence that LNPs can function in the specific context of preimplantation embryos, which have unique biological barriers (e.g., zona pellucida, limited cell numbers, sensitivity to stress). Without such evidence, the review risks being a general summary of LNP technology with a reproductive medicine framing rather than a substantive contribution to the field.
+  - **Resolution test** The full text must provide specific examples, data, or cited studies demonstrating LNP-mediated delivery in preimplantation embryos or closely related models. If such evidence is absent, the claims should be reframed as speculative or hypothetical.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Claim precision
+  - **Claim pointer** The abstract states that LNPs have potential applications in "reducing oxidative stress (ROS) helping in animal reproduction systems similar to human reproductive systems."
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The phrase "similar to human reproductive systems" is vague and scientifically imprecise. It is unclear whether the authors are claiming that animal models are predictive of human outcomes, that the mechanisms are conserved, or that the same LNP formulations can be used across species. The statement also conflates animal and human reproductive systems without specifying the nature or extent of the similarity.
+  - **Why it matters** The translational relevance of animal model data to human ART is a critical issue. Overstating or under-specifying cross-species applicability could mislead readers about the maturity of the evidence base.
+  - **Resolution test** The full text should clarify the specific animal models used, the mechanistic basis for cross-species relevance, and any limitations in extrapolating from animal to human reproductive systems.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Scope and methodology
+  - **Claim pointer** The abstract describes the review as covering "optimization, formulation, and potential applications of LNP" and discusses "ethical concern, safety, and regulatory framework according to human embryology studies."
+  - **Evidence pointer** Abstract only; no methodology described
+  - **Concern** The abstract does not describe the review methodology, such as the literature search strategy, inclusion and exclusion criteria, or the timeframe of the literature covered. Without this information, the comprehensiveness and reproducibility of the review cannot be assessed.
+  - **Why it matters** For a review article, methodological transparency is essential for readers to gauge whether the synthesis is systematic, selective, or anecdotal. The absence of this information limits the reader's ability to trust the coverage and conclusions.
+  - **Resolution test** The full text should include a clear description of the review methodology, including search databases, keywords, inclusion criteria, and the period covered.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Abstract sentence structure
+  - **Evidence pointer** Abstract, sentence beginning "It discusses cellular uptake, endosomal escape, regulation of gene and potential applications..."
+  - **Issue** The phrase "regulation of gene" is incomplete and grammatically awkward. It is unclear whether the authors mean gene regulation, gene expression regulation, or something more specific.
+  - **Required correction** Revise to "regulation of gene expression" or a more precise term, and ensure the sentence is grammatically complete.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Precision
+  - **Affected element** Abstract sentence on future directions
+  - **Evidence pointer** Abstract, sentence beginning "Further, future advancing embryological perspectives allow such as personalized assisted reproductive technology (ART), AI-designed ionizable lipid, and microfluidic techniques to next-generation embryos."
+  - **Issue** This sentence is difficult to parse. The phrase "allow such as" is not idiomatic, and "to next-generation embryos" is unclear. The intended meaning appears to be that future perspectives include personalized ART, AI-designed ionizable lipids, and microfluidic techniques for next-generation embryo technologies.
+  - **Required correction** Rewrite for clarity, for example: "Future perspectives include personalized ART, AI-designed ionizable lipids, and microfluidic techniques for next-generation embryo technologies."
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Terminology
+  - **Affected element** Use of "discover" in the abstract
+  - **Evidence pointer** Abstract, sentence beginning "It discusses their structure, composition, and physicochemical characterizations, involving surface charge, and discovers their roles..."
+  - **Issue** The verb "discovers" is inappropriate in the context of a review. A review does not discover; it synthesizes and reports. The intended meaning is likely "describes" or "examines."
+  - **Required correction** Replace "discovers" with "describes," "examines," or "reviews."
+- **Technical failings that need to be addressed before the case is established** R1-M1 and R1-M2 are the primary technical concerns. The absence of visible evidence for LNP efficacy in preimplantation embryos and the imprecise cross-species claim undermine the core case. R1-M3 is secondary but relevant to the review's credibility.
+- **Assessment against Nature-style criteria** Originality: the topic is not entirely novel, as LNP-mediated delivery is an active field, but its specific application to preimplantation embryos and ART is a relatively underexplored niche. Scientific importance: potentially high, given the clinical need in ART, but the abstract does not demonstrate that the review provides new insights beyond what is already known. Interdisciplinary readership: the topic bridges nanomedicine and reproductive biology, which could attract a broad audience. Technical soundness: cannot be fully assessed from the abstract; the lack of visible evidence and methodological description is a concern. Readability for nonspecialists: the abstract is generally accessible but contains several awkward or imprecise phrases that would benefit from revision.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract alone does not provide sufficient evidence to assess the strength of the review's claims. A decision would require access to the full text, particularly the evidence base for LNP use in preimplantation embryos and the methodological rigor of the review.
+
+## Risk / unsupported claims
+- The claim that LNPs have demonstrated or established roles in delivering siRNA, mRNA, CRISPR-Cas components, and antioxidants in preimplantation embryos is unsupported by the visible material.
+- The claim that animal reproductive systems are "similar to human reproductive systems" in the context of LNP-mediated oxidative stress reduction is vague and unsupported.
+- The assertion that future directions such as personalized ART, AI-designed ionizable lipids, and microfluidic techniques will lead to "next-generation embryos" is speculative and not substantiated.
+- The overall framing of LNPs as a promising platform for ART is plausible but not evidenced in the abstract.

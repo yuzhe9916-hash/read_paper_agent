@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43209371",
+  "title": "Engineered Helper DNA Reprograms Cas12a for PAM-Independent DNA Recognition and Single-Nucleotide Variant Discrimination.",
+  "authors": "Tang, Zijie; Wang, Chen; Pei, Jikun; Song, Zhi-Ling; Luo, Xiliang",
+  "journal": "Analytical chemistry",
+  "published_date": "2026-12-18",
+  "window": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "score": 7,
+  "one_liner_zh": "该研究通过工程化辅助DNA（bhDNA）和热处理实现Cas12a的PAM非依赖性dsDNA识别及单核苷酸变异区分，虽侧重诊断应用，但深入探究了crRNA入侵、双链去稳定化和错配敏感区的分子机制，对碱基编辑和Cas12a靶向识别机制有迁移启发。",
+  "abstract": "CRISPR/Cas12a has revolutionized molecular diagnostics, yet its application to double-stranded DNA (dsDNA) analysis remains constrained by stringent protospacer adjacent motif (PAM) requirements and inadequate single-nucleotide variant (SNV) discrimination. Herein, we present a bubble-inserted helper DNA (bhDNA)- and heat-enhanced Cas12a platform (bhHCas12a) that enables PAM-independent dsDNA recognition with single-base resolution. Upon brief heat pretreatment, engineered bhDNA promotes transient duplex destabilization and facilitates crRNA invasion, thereby enabling Cas12a activation without PAM sequences. Critically, the inserted bubble structure partitions the continuous target-recognition interface into two shorter hybridization domains, creating a localized mismatch-sensitive region that markedly enhances SNV discrimination. This activation strategy is broadly compatible with multiple Cas12a orthologs and diverse dsDNA targets. Using bhHCas12a, HPV16 and HPV18 were detected with attomolar sensitivity, and HPV18-positive cervical cancer cells were readily distinguished from HPV18-negative cell lines. Furthermore, the platform identified EGFR T790M mutant alleles at frequencies as low as 0.07% and accurately differentiated T790M-positive lung cancer serum samples from mutation-negative controls, achieving performance comparable to Sanger sequencing while requiring a simpler and faster workflow. This work establishes a general strategy for reprogramming Cas12a target recognition, simultaneously expanding target accessibility and enhancing sequence selectivity for precision molecular diagnostics.",
+  "abstract_zh": "CRISPR/Cas12a已彻底改变了分子诊断领域，但其在双链DNA（dsDNA）分析中的应用仍受限于严格的protospacer adjacent motif（PAM）要求以及单核苷酸变异（SNV）区分能力不足。在此，我们提出了一种基于气泡插入辅助DNA（bhDNA）和热增强的Cas12a平台（bhHCas12a），该平台能够实现不依赖PAM的dsDNA识别，并具有单碱基分辨率。经过短暂的热预处理，工程化的bhDNA促进瞬时双链去稳定化，并促进crRNA入侵，从而在无PAM序列的情况下激活Cas12a。关键的是，插入的气泡结构将连续的目标识别界面分割为两个较短的杂交结构域，形成一个局部错配敏感区域，显著增强了SNV区分能力。该激活策略广泛兼容多种Cas12a同源物及多种dsDNA靶标。利用bhHCas12a，我们以attomolar灵敏度检测了HPV16和HPV18，并轻松区分了HPV18阳性宫颈癌细胞与HPV18阴性细胞系。此外，该平台识别了频率低至0.07%的EGFR T790M突变等位基因，并准确区分了T790M阳性肺癌血清样本与突变阴性对照，其性能与Sanger测序相当，同时操作更简便、更快速。这项工作建立了一种重编程Cas12a靶标识别的通用策略，同时扩展了靶标可及性并增强了序列选择性，为精准分子诊断提供了新途径。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43209371/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43209371/",
+  "paper_page_path": "papers/pubmed/43209371/index.html"
+}

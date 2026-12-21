@@ -1,0 +1,202 @@
+{
+  "identity": {
+    "pmid": "43208266",
+    "doi": "",
+    "title": "Large Scale Empirical Bayesian Causal Discovery Using Total Effect Estimates From Intervention Data."
+  },
+  "content": {
+    "abstract": "Inferring the causal relationships among a set of variables in the form of a directed acyclic graph (DAG) is an important but notoriously challenging problem. Recently, advancements in high-throughput genomic perturbation screens have inspired the development of methods that leverage interventional data to improve model identification. However, existing methods still suffer from poor performance on large-scale tasks and fail to quantify uncertainty. Here, we propose Interventional Bayesian Causal Discovery (IBCD), an empirical Bayesian framework that infers the causal graph by using intervention data to estimate the effect of each variable on every other, then inferring the posterior graph given these estimates. For tractability, our approach models the likelihood of the matrix of estimated total causal effects, which can be approximated by a matrix normal distribution, rather than the full data matrix. We place a regularized horseshoe prior on the edges and separately learn data-driven weights for scale-free and Erdos-Renyi structures from observational data, treating each edge as a latent variable to enable uncertainty-aware inference. Through extensive simulation, we show that IBCD achieves superior structure recovery compared to existing baselines. We apply IBCD to CRISPR perturbation (Perturb-seq) data on 521 genes, demonstrating that edge posterior inclusion probabilities enable identification of robust graph structures. Our code is available at: https://github.com/bcbg-bio/IBCD.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Han, Seong Woo",
+        "Vo, Daniel Duy",
+        "Brown, Brielin C"
+      ],
+      "short_names": [
+        "Han SW",
+        "Vo DD",
+        "Brown BC"
+      ],
+      "auids": [],
+      "affiliations": [
+        "University of Pennsylvania.",
+        "University of Pennsylvania.",
+        "University of Pennsylvania."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Han, Seong Woo",
+        "short_name": "Han SW",
+        "identifiers": [],
+        "affiliations": [
+          "University of Pennsylvania."
+        ]
+      },
+      {
+        "full_name": "Vo, Daniel Duy",
+        "short_name": "Vo DD",
+        "identifiers": [],
+        "affiliations": [
+          "University of Pennsylvania."
+        ]
+      },
+      {
+        "full_name": "Brown, Brielin C",
+        "short_name": "Brown BC",
+        "identifiers": [],
+        "affiliations": [
+          "University of Pennsylvania."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Transactions on machine learning research"
+    ],
+    "journal_abbrev": [
+      "Transact Mach Learn Res"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/18 05:38",
+    "fetched_at": "2026-12-21 07:23:42"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43208266",
+      "43060182",
+      "42845125",
+      "32294233",
+      "38601958",
+      "30333854",
+      "36321557",
+      "42475469",
+      "42304400",
+      "42422230",
+      "41310253",
+      "30596892",
+      "41838802",
+      "42471578",
+      "41173850",
+      "32340938",
+      "32627167",
+      "36742460",
+      "31346355",
+      "39726833",
+      "32831439",
+      "40920894",
+      "34894340",
+      "32127796",
+      "40893137",
+      "36807295",
+      "27988137",
+      "38045347",
+      "38879931",
+      "29520396",
+      "40484997",
+      "39944273",
+      "42959562",
+      "40176989",
+      "39360993",
+      "40053614",
+      "37701522",
+      "39073773",
+      "42720593",
+      "42815425",
+      "34337389",
+      "33548542",
+      "42182276",
+      "33704425",
+      "40724448",
+      "42999362",
+      "37985457",
+      "41199760",
+      "30547796",
+      "41000316",
+      "41716630",
+      "42189912",
+      "35220960",
+      "43215593",
+      "41761686",
+      "34775280",
+      "42149753",
+      "36718599",
+      "28301504",
+      "41509211",
+      "38530737",
+      "41613167",
+      "41640337",
+      "40791739",
+      "24696528",
+      "38381161",
+      "40481414",
+      "33859772",
+      "42868904",
+      "39980628",
+      "37905013",
+      "33693548",
+      "41166379",
+      "37840552",
+      "37058511",
+      "41788422",
+      "42972232",
+      "39484069",
+      "33821788",
+      "40956690",
+      "37022240",
+      "41747527",
+      "24172639",
+      "33294093",
+      "36993396",
+      "41961572",
+      "37420371",
+      "35113632",
+      "37635676",
+      "27288495",
+      "39027359",
+      "42928020",
+      "15676079",
+      "28968390",
+      "39077372",
+      "35931981",
+      "31478874",
+      "28166542",
+      "26537179",
+      "38609693"
+    ],
+    "review": [
+      "43208266",
+      "36321557"
+    ],
+    "pmc": [
+      "13878612"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43208266/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "identity": {
+    "pmid": "43196341",
+    "doi": "10.1093/nar/gkag1322",
+    "title": "Split-and-invert: a novel strategy for leak-proof inducible gene expression."
+  },
+  "content": {
+    "abstract": "Inducible expression systems are essential tools in molecular biology; however, basal leakiness remains an inherent limitation. We demonstrated that any inducible system inevitably exhibits background expression if an intact coding sequence (CDS) is present. To eliminate this leak, we developed a novel system, Induction by Inversion (IBI), in which a single CDS is split into two exons arranged in opposite orientations. This design prevents full-length protein expression in the uninduced state, whereas Cre recombinase-mediated inversion restores the correct promoter-exon1-intron-exon2 structure to activate expression. Unexpectedly, CreERT2 displayed substantial basal recombination in stable cell lines, causing inversion even without 4-hydroxytamoxifen treatment. Here, we engineered ER50CreERT2, a variant that retains inducible activity but exhibits reduced basal activity. Polyclonal HEK293T, HeLa, and B16F10 cells transduced with IBI3-EGFP and ER50CreERT2 lentiviruses showed EGFP(+) populations of 0.5%-1.7% uninduced and 76-96% induced, and clonal lines with 0.03% leak and 100% induction were readily obtained. The IBI system maintained an extremely low leak over long periods and enabled successful applications in inducible suicidal gene expression and CRISPR/Cas9 genome editing. Compared with Tet3G, lox-stop-lox, and flip-excision systems, IBI-Luc achieved 5-800-fold higher induction ratios, establishing IBI as a superior platform for precise, leak-free gene control.",
+    "keywords": [],
+    "mesh_terms": [
+      "Humans",
+      "HEK293 Cells",
+      "Integrases/metabolism/genetics",
+      "HeLa Cells",
+      "Exons",
+      "Animals",
+      "Mice",
+      "Green Fluorescent Proteins/genetics",
+      "Promoter Regions, Genetic",
+      "Lentivirus/genetics",
+      "Recombination, Genetic",
+      "Genetic Vectors",
+      "*Gene Expression",
+      "Tamoxifen/analogs & derivatives/pharmacology"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Seong, Yun Jeong",
+        "Oh, DongJin",
+        "Woo, Ji Hye",
+        "Jung, Mongjun",
+        "Lee, Jinu"
+      ],
+      "short_names": [
+        "Seong YJ",
+        "Oh D",
+        "Woo JH",
+        "Jung M",
+        "Lee J"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-7010-3249",
+        "ORCID: 0000-0002-8997-448X"
+      ],
+      "affiliations": [
+        "Department of Pharmacy, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+        "Yonsei Institute of Pharmaceutical Sciences and Yonsei-SL Bigen Research Institute, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+        "Department of Pharmacy, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+        "Yonsei Institute of Pharmaceutical Sciences and Yonsei-SL Bigen Research Institute, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+        "Department of Pharmaceutical Industry, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+        "Yonsei Institute of Pharmaceutical Sciences and Yonsei-SL Bigen Research Institute, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+        "Department of Pharmaceutical Industry, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+        "Department of Integrative Biotechnology, Yonsei University, Incheon, 21983, Republic of Korea.",
+        "Department of Pharmacy, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+        "Yonsei Institute of Pharmaceutical Sciences and Yonsei-SL Bigen Research Institute, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+        "Department of Pharmacy, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+        "Yonsei Institute of Pharmaceutical Sciences and Yonsei-SL Bigen Research Institute, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+        "Department of Pharmaceutical Industry, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+        "Department of Integrative Biotechnology, Yonsei University, Incheon, 21983, Republic of Korea."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Seong, Yun Jeong",
+        "short_name": "Seong YJ",
+        "identifiers": [
+          "0000-0001-7010-3249"
+        ],
+        "affiliations": [
+          "Department of Pharmacy, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+          "Yonsei Institute of Pharmaceutical Sciences and Yonsei-SL Bigen Research Institute, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Oh, DongJin",
+        "short_name": "Oh D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmacy, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+          "Yonsei Institute of Pharmaceutical Sciences and Yonsei-SL Bigen Research Institute, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+          "Department of Pharmaceutical Industry, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Woo, Ji Hye",
+        "short_name": "Woo JH",
+        "identifiers": [],
+        "affiliations": [
+          "Yonsei Institute of Pharmaceutical Sciences and Yonsei-SL Bigen Research Institute, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+          "Department of Pharmaceutical Industry, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+          "Department of Integrative Biotechnology, Yonsei University, Incheon, 21983, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Jung, Mongjun",
+        "short_name": "Jung M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmacy, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+          "Yonsei Institute of Pharmaceutical Sciences and Yonsei-SL Bigen Research Institute, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Lee, Jinu",
+        "short_name": "Lee J",
+        "identifiers": [
+          "0000-0002-8997-448X"
+        ],
+        "affiliations": [
+          "Department of Pharmacy, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+          "Yonsei Institute of Pharmaceutical Sciences and Yonsei-SL Bigen Research Institute, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+          "Department of Pharmaceutical Industry, College of Pharmacy, Yonsei University, Incheon, 21983, Republic of Korea.",
+          "Department of Integrative Biotechnology, Yonsei University, Incheon, 21983, Republic of Korea."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nucleic acids research"
+    ],
+    "journal_abbrev": [
+      "Nucleic Acids Res"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/16 11:32",
+    "fetched_at": "2026-12-21 07:23:42"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43196341",
+      "20715174",
+      "26005375",
+      "30578845",
+      "16575885",
+      "22188729",
+      "11095695",
+      "20016782",
+      "21117149",
+      "15005815",
+      "26377795",
+      "11410679",
+      "16850455",
+      "11376165",
+      "16779652",
+      "32293787",
+      "28763160",
+      "22140568",
+      "29357435",
+      "22532014",
+      "31118412",
+      "35027456",
+      "24529624",
+      "25736052",
+      "28815495",
+      "16356773",
+      "35874787",
+      "15685371",
+      "38554988",
+      "15048812",
+      "24172193",
+      "27084897",
+      "20699139",
+      "12442001",
+      "40129982",
+      "14734052",
+      "28594311",
+      "34321217",
+      "16236631",
+      "40618517",
+      "9843687",
+      "41912819",
+      "22697046",
+      "27443928",
+      "16845997",
+      "28009940",
+      "37833800",
+      "17683525",
+      "19830817",
+      "25502183",
+      "16636658",
+      "24307564",
+      "31077553",
+      "16418317",
+      "9207031",
+      "16674971",
+      "16625241",
+      "38991008",
+      "11835669",
+      "10536138",
+      "16652363",
+      "21063464",
+      "16182609",
+      "18801387",
+      "30890156",
+      "17530179",
+      "41242303",
+      "40795961",
+      "41147598",
+      "18163444",
+      "12630675",
+      "18454144",
+      "22586451",
+      "34064885",
+      "24275638",
+      "41392268",
+      "11327805",
+      "19272176",
+      "17905229",
+      "17211877",
+      "31287871",
+      "24395757",
+      "21418658",
+      "26083735",
+      "26148498",
+      "11044103",
+      "43167545",
+      "42312631",
+      "11035928",
+      "15655804",
+      "15579432",
+      "40329691",
+      "35051448",
+      "31616418",
+      "23805038",
+      "12209023",
+      "12533419",
+      "34934130",
+      "26612671",
+      "30843624"
+    ],
+    "review": [
+      "43196341"
+    ],
+    "pmc": [
+      "13874847"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43196341/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gkag1322",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

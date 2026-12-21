@@ -1,0 +1,282 @@
+{
+  "identity": {
+    "pmid": "43192892",
+    "doi": "10.1016/j.jmb.2026.170143",
+    "title": "A straightforward and programmable in vitro reconstitution system for a type III-B CRISPR-Cas effector."
+  },
+  "content": {
+    "abstract": "Type III CRISPR-Cas systems are prokaryotic adaptive immune defenses in which CRISPR-Cas effectors recognize invader RNA in a sequence-specific manner, guided by a crRNA. Upon target RNA binding, the effector is activated, leading to ssDNA degradation and cyclic oligoadenylate (cOA) synthesis, using ATP as a substrate. Subsequently, cOA binds to CRISPR-Cas ancillary proteins, activating them to suppress viral propagation. The molecular properties of the type III effector may be useful for detecting target RNA. However, unlike CRISPR-Cas9, the preparation of type III effectors programmed for various target RNAs is challenging, because the effector comprises a multi-subunit protein complex and crRNA. Here, we report the in vitro reconstitution of a programmable Archaeoglobus fulgidus type III-B CRISPR-Cas (Cmr) effector and its ATP-bound cryo-EM structures, achieved by combining a pre-assembled crRNA-less Cmr complex with in vitro transcribed crRNA. Upon target RNA binding, the reconstituted effector exhibited both ssDNA degradation and cOA synthesis activities. It distinguished between self and non-self RNAs, by recognizing the 3'-flanking region of the target via the crRNA 5' tag. The structure revealed ATP binding poses in a catalytically incompetent state for cOA synthesis. Additionally, the structural analysis showed that the catalytic residues responsible for ssDNA cleavage were sequestered from the solvent, suggesting an inactive state for ssDNA degradation. These findings indicate that target RNA binding induces conformational changes of the effector, triggering antiviral responses. These findings establish a straightforward and versatile in vitro platform for programming type III CRISPR-Cas effectors to detect diverse target RNAs.",
+    "keywords": [
+      "Cryo-EM",
+      "crRNA",
+      "programmability",
+      "sequence-specific target RNA recognition",
+      "type III CRISPR-Cas"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ouchi, Ryo",
+        "Kikko, Osamu",
+        "Kagawa, Takeru",
+        "Matsumoto, Shunsuke",
+        "Gerle, Christoph",
+        "Gopalasingam, Chai C",
+        "Shigematsu, Hideki",
+        "Inanaga, Hideko",
+        "Numata, Tomoyuki"
+      ],
+      "short_names": [
+        "Ouchi R",
+        "Kikko O",
+        "Kagawa T",
+        "Matsumoto S",
+        "Gerle C",
+        "Gopalasingam CC",
+        "Shigematsu H",
+        "Inanaga H",
+        "Numata T"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Bioscience and Biotechnology, Graduate School of Bioresource and Bioenvironmental Sciences, Kyushu University, Fukuoka 819-0395, Japan.",
+        "Department of Bioscience and Biotechnology, Graduate School of Bioresource and Bioenvironmental Sciences, Kyushu University, Fukuoka 819-0395, Japan.",
+        "Department of Bioscience and Biotechnology, Graduate School of Bioresource and Bioenvironmental Sciences, Kyushu University, Fukuoka 819-0395, Japan.",
+        "Department of Bioscience and Biotechnology, Graduate School of Bioresource and Bioenvironmental Sciences, Kyushu University, Fukuoka 819-0395, Japan.",
+        "Life Science Research Infrastructure Group, RIKEN SPring-8 Center, Hyogo 679-5148, Japan.",
+        "Life Science Research Infrastructure Group, RIKEN SPring-8 Center, Hyogo 679-5148, Japan.",
+        "Diffraction and Scattering Division, Japan Synchrotron Radiation Research Institute, SPring-8, Hyogo 679-5198, Japan.",
+        "Department of Bioscience and Biotechnology, Graduate School of Bioresource and Bioenvironmental Sciences, Kyushu University, Fukuoka 819-0395, Japan.",
+        "Department of Bioscience and Biotechnology, Graduate School of Bioresource and Bioenvironmental Sciences, Kyushu University, Fukuoka 819-0395, Japan. Electronic address: tomoyuki.numata94@agr.kyushu-u.ac.jp."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ouchi, Ryo",
+        "short_name": "Ouchi R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioscience and Biotechnology, Graduate School of Bioresource and Bioenvironmental Sciences, Kyushu University, Fukuoka 819-0395, Japan."
+        ]
+      },
+      {
+        "full_name": "Kikko, Osamu",
+        "short_name": "Kikko O",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioscience and Biotechnology, Graduate School of Bioresource and Bioenvironmental Sciences, Kyushu University, Fukuoka 819-0395, Japan."
+        ]
+      },
+      {
+        "full_name": "Kagawa, Takeru",
+        "short_name": "Kagawa T",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioscience and Biotechnology, Graduate School of Bioresource and Bioenvironmental Sciences, Kyushu University, Fukuoka 819-0395, Japan."
+        ]
+      },
+      {
+        "full_name": "Matsumoto, Shunsuke",
+        "short_name": "Matsumoto S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioscience and Biotechnology, Graduate School of Bioresource and Bioenvironmental Sciences, Kyushu University, Fukuoka 819-0395, Japan."
+        ]
+      },
+      {
+        "full_name": "Gerle, Christoph",
+        "short_name": "Gerle C",
+        "identifiers": [],
+        "affiliations": [
+          "Life Science Research Infrastructure Group, RIKEN SPring-8 Center, Hyogo 679-5148, Japan."
+        ]
+      },
+      {
+        "full_name": "Gopalasingam, Chai C",
+        "short_name": "Gopalasingam CC",
+        "identifiers": [],
+        "affiliations": [
+          "Life Science Research Infrastructure Group, RIKEN SPring-8 Center, Hyogo 679-5148, Japan."
+        ]
+      },
+      {
+        "full_name": "Shigematsu, Hideki",
+        "short_name": "Shigematsu H",
+        "identifiers": [],
+        "affiliations": [
+          "Diffraction and Scattering Division, Japan Synchrotron Radiation Research Institute, SPring-8, Hyogo 679-5198, Japan."
+        ]
+      },
+      {
+        "full_name": "Inanaga, Hideko",
+        "short_name": "Inanaga H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioscience and Biotechnology, Graduate School of Bioresource and Bioenvironmental Sciences, Kyushu University, Fukuoka 819-0395, Japan."
+        ]
+      },
+      {
+        "full_name": "Numata, Tomoyuki",
+        "short_name": "Numata T",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioscience and Biotechnology, Graduate School of Bioresource and Bioenvironmental Sciences, Kyushu University, Fukuoka 819-0395, Japan. Electronic address: tomoyuki.numata94@agr.kyushu-u.ac.jp."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of molecular biology"
+    ],
+    "journal_abbrev": [
+      "J Mol Biol"
+    ],
+    "pub_date": "2026 Dec 15",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/15 23:29",
+    "fetched_at": "2026-12-21 07:23:42"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43192892",
+      "41242302",
+      "31096876",
+      "35714601",
+      "26848045",
+      "25367038",
+      "32730741",
+      "38266982",
+      "36702942",
+      "27096362",
+      "31298604",
+      "36282000",
+      "30639408",
+      "30503210",
+      "35643083",
+      "30284045",
+      "41135510",
+      "37352230",
+      "27582008",
+      "27986854",
+      "28364023",
+      "38641067",
+      "30503773",
+      "38395113",
+      "31076459",
+      "30814678",
+      "30759237",
+      "35366394",
+      "31110048",
+      "39817514",
+      "36843655",
+      "37949766",
+      "36190192",
+      "36424814",
+      "23563642",
+      "28757251",
+      "26057804",
+      "34694606",
+      "39676682",
+      "32960267",
+      "38637512",
+      "23535272",
+      "32198888",
+      "42868537",
+      "25921071",
+      "25457165",
+      "36302881",
+      "25904135",
+      "32597755",
+      "28977458",
+      "27912110",
+      "28441427",
+      "39965569",
+      "36306795",
+      "33472057",
+      "29940185",
+      "36423304",
+      "26848046",
+      "42772556",
+      "32411384",
+      "27773522",
+      "35955649",
+      "28086085",
+      "24256230",
+      "34903162",
+      "29979631",
+      "39375921",
+      "25482566",
+      "28114398",
+      "29348170",
+      "25837515",
+      "29995577",
+      "41272318",
+      "23583914",
+      "25959775",
+      "26519471",
+      "37163044",
+      "41704216",
+      "31836139",
+      "37853119",
+      "22986408",
+      "42980178",
+      "34850143",
+      "42385699",
+      "24753403",
+      "40410287",
+      "24459147",
+      "36477448",
+      "38471818",
+      "39143216",
+      "31392987",
+      "27105119",
+      "25451598",
+      "41617991",
+      "30691642",
+      "25994611",
+      "30239876",
+      "30397343",
+      "38033326",
+      "37460897"
+    ],
+    "review": [
+      "43192892",
+      "36282000",
+      "38641067",
+      "38395113",
+      "37949766",
+      "42868537",
+      "27912110",
+      "29940185",
+      "27773522",
+      "24256230",
+      "34903162",
+      "42980178"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0022-2836(26)00516-4",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "identity": {
+    "pmid": "43199034",
+    "doi": "10.1016/j.aca.2026.346604",
+    "title": "NIR-gated CRISPR/Cas12a platform based on titanium carbide MXene for amplified miRNA imaging in living cells and mice."
+  },
+  "content": {
+    "abstract": "CRISPR/Cas12a-based biosensing has emerged as a powerful strategy for amplified nucleic acid detection, but its application for intracellular and in vivo imaging remains limited by uncontrolled activation during delivery and the complexity of engineering light-responsive CRISPR components. Herein, we develop a near-infrared (NIR)-gated CRISPR/Cas12a platform based on Ti(3)C(2) MXene for amplified miRNA-21 imaging in living cells and mice. In this design, Ti(3)C(2) MXene simultaneously serves as a nucleic acid carrier and photothermal transducer, enabling the anchoring of an activation-DNA-containing hairpin strand and the crRNA/Cas12a complex with its surface. This configuration establishes a stringent dual-locking mechanism to prevent nonspecific activation: the hairpin structure sterically shields the activator sequence (Lock 1), while immobilization onto the MXene surface restricts premature target recognition (Lock 2). Consequently, Cas12a activity is triggered exclusively under the co-presence of NIR irradiation and miRNA-21. Upon NIR stimulation, the photothermal effect of Ti(3)C(2) induces the sensing components release, allowing target-mediated opening of the hairpin strand. The exposed activator sequence subsequently activates Cas12a, initiating trans-cleavage of fluorophore/quencher-labeled single-stranded DNA to generate amplified fluorescence signals. The THCR platform exhibits sensitive and selective detection of miRNA-21 and enables NIR-controlled intracellular imaging across multiple tumor cell lines. Moreover, by exploiting the tissue-penetrating capability of NIR light, THCR achieves externally regulated visualization of miRNA-21 in tumor-bearing mice with markedly enhanced fluorescence. By obviating the need for complex chemical modifications of Cas12a or crRNA, this work presents a versatile strategy for constructing externally controllable CRISPR/Cas12a biosensing systems and provides new opportunities for precision molecular imaging.",
+    "keywords": [
+      "CRISPR/Cas system",
+      "Disease diagnosis",
+      "NIR-Controlled sensing",
+      "Ti(3)C(2) MXene",
+      "miRNA imaging"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "*Titanium/chemistry/radiation effects",
+      "*MicroRNAs/analysis/genetics",
+      "Mice",
+      "Humans",
+      "*CRISPR-Cas Systems/genetics",
+      "Infrared Rays",
+      "Biosensing Techniques/methods",
+      "*CRISPR-Associated Proteins/genetics/metabolism",
+      "Optical Imaging",
+      "Nitrites",
+      "Transition Elements"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wang, Song",
+        "Yang, Xinyi",
+        "Wang, Zibo",
+        "Deng, Youmei",
+        "Xie, Dong",
+        "Fu, Xuerui",
+        "Cheng, Sheng",
+        "Shen, Yanting",
+        "Zhang, Lina"
+      ],
+      "short_names": [
+        "Wang S",
+        "Yang X",
+        "Wang Z",
+        "Deng Y",
+        "Xie D",
+        "Fu X",
+        "Cheng S",
+        "Shen Y",
+        "Zhang L"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Hubei Yangtze Laboratory, Wuhan, 430205, PR China.",
+        "School of Pharmacy, Hebei Province Key Laboratory of Innovative Drug Research and Evaluation, Hebei Medical University, Shijiazhuang, 050017, PR China.",
+        "School of Pharmacy, Hebei Province Key Laboratory of Innovative Drug Research and Evaluation, Hebei Medical University, Shijiazhuang, 050017, PR China.",
+        "Hubei Yangtze Laboratory, Wuhan, 430205, PR China.",
+        "Hubei Yangtze Laboratory, Wuhan, 430205, PR China.",
+        "Core Facilities and Centers, Hebei Medical University, Shijiazhuang, 050017, PR China.",
+        "Hubei Yangtze Laboratory, Wuhan, 430205, PR China.",
+        "School of Pharmacy, Hebei Province Key Laboratory of Innovative Drug Research and Evaluation, Hebei Medical University, Shijiazhuang, 050017, PR China. Electronic address: shenyanting@hebmu.edu.cn.",
+        "School of Pharmacy, Hebei Province Key Laboratory of Innovative Drug Research and Evaluation, Hebei Medical University, Shijiazhuang, 050017, PR China. Electronic address: zhangln@hebmu.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wang, Song",
+        "short_name": "Wang S",
+        "identifiers": [],
+        "affiliations": [
+          "Hubei Yangtze Laboratory, Wuhan, 430205, PR China."
+        ]
+      },
+      {
+        "full_name": "Yang, Xinyi",
+        "short_name": "Yang X",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmacy, Hebei Province Key Laboratory of Innovative Drug Research and Evaluation, Hebei Medical University, Shijiazhuang, 050017, PR China."
+        ]
+      },
+      {
+        "full_name": "Wang, Zibo",
+        "short_name": "Wang Z",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmacy, Hebei Province Key Laboratory of Innovative Drug Research and Evaluation, Hebei Medical University, Shijiazhuang, 050017, PR China."
+        ]
+      },
+      {
+        "full_name": "Deng, Youmei",
+        "short_name": "Deng Y",
+        "identifiers": [],
+        "affiliations": [
+          "Hubei Yangtze Laboratory, Wuhan, 430205, PR China."
+        ]
+      },
+      {
+        "full_name": "Xie, Dong",
+        "short_name": "Xie D",
+        "identifiers": [],
+        "affiliations": [
+          "Hubei Yangtze Laboratory, Wuhan, 430205, PR China."
+        ]
+      },
+      {
+        "full_name": "Fu, Xuerui",
+        "short_name": "Fu X",
+        "identifiers": [],
+        "affiliations": [
+          "Core Facilities and Centers, Hebei Medical University, Shijiazhuang, 050017, PR China."
+        ]
+      },
+      {
+        "full_name": "Cheng, Sheng",
+        "short_name": "Cheng S",
+        "identifiers": [],
+        "affiliations": [
+          "Hubei Yangtze Laboratory, Wuhan, 430205, PR China."
+        ]
+      },
+      {
+        "full_name": "Shen, Yanting",
+        "short_name": "Shen Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmacy, Hebei Province Key Laboratory of Innovative Drug Research and Evaluation, Hebei Medical University, Shijiazhuang, 050017, PR China. Electronic address: shenyanting@hebmu.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Zhang, Lina",
+        "short_name": "Zhang L",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmacy, Hebei Province Key Laboratory of Innovative Drug Research and Evaluation, Hebei Medical University, Shijiazhuang, 050017, PR China. Electronic address: zhangln@hebmu.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Analytica chimica acta"
+    ],
+    "journal_abbrev": [
+      "Anal Chim Acta"
+    ],
+    "pub_date": "2027 Jan 22",
+    "pub_year": "2027",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/16 23:31",
+    "fetched_at": "2026-12-21 07:23:42"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43199034",
+      "42753299",
+      "40886669",
+      "39516870",
+      "40749504",
+      "43072947",
+      "41638184",
+      "41747377",
+      "34011151",
+      "41330674",
+      "40354613",
+      "43046380",
+      "40610153",
+      "40441113",
+      "39718242",
+      "38604773",
+      "42790075",
+      "42600477",
+      "40300299",
+      "41628563",
+      "41576437",
+      "39342508",
+      "42659818",
+      "42391661",
+      "39982896",
+      "42986062",
+      "41603277",
+      "41261109",
+      "42763165",
+      "42669262",
+      "42160542",
+      "42424186",
+      "40745870",
+      "41615337",
+      "40639144",
+      "41913088",
+      "35987123",
+      "35605545",
+      "43009987",
+      "38521316",
+      "39739998",
+      "43124944",
+      "41793179",
+      "41960606",
+      "42674033",
+      "42915694",
+      "41719905",
+      "40187291",
+      "38621334",
+      "42546382",
+      "38871161",
+      "40261268",
+      "41073014",
+      "40135711",
+      "40811645",
+      "38849560",
+      "42138212",
+      "39183441",
+      "38245957",
+      "40331901",
+      "43074628",
+      "40254669",
+      "39740588",
+      "37116358",
+      "39283984",
+      "41261856",
+      "41557883",
+      "41834690",
+      "40160100",
+      "38503125",
+      "34928030",
+      "41085147",
+      "42068913",
+      "36240131",
+      "42925592",
+      "41505087",
+      "37531567",
+      "41873844",
+      "42980643",
+      "43015759",
+      "41222482",
+      "42858625",
+      "33517231",
+      "40277547",
+      "41689002",
+      "41935002",
+      "35998847",
+      "38489095",
+      "39831800",
+      "40199100",
+      "37683439",
+      "40469012",
+      "42720009",
+      "42950501",
+      "42808823",
+      "42648842",
+      "39704707",
+      "41671823",
+      "42833528",
+      "42489285"
+    ],
+    "review": [
+      "43199034",
+      "41834690",
+      "38489095"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0003-2670(26)01554-0",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1744",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

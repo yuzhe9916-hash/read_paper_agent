@@ -1,0 +1,295 @@
+{
+  "identity": {
+    "pmid": "43188001",
+    "doi": "10.1186/s12870-026-10017-7",
+    "title": "Candidate gene FLBOA9 identified by genome-wide association acts as a negative regulator for leaf angle of functional leaves in rice."
+  },
+  "content": {
+    "abstract": "BACKGROUND: With the continuous growth of the global population, steadily increasing rice yield is crucial for ensuring food security. The leaf angles of the top three functional leaves of rice directly determine the canopy structure and photosynthetic capacity of the population. Therefore, optimizing the angles of functional leaves is a key approach to developing an ideal plant type and boosting rice yield. Nevertheless, the complex genetic basis governing this trait remains to be further elucidated. RESULTS: In this study, 437 rice accessions were selected to detect the candidate genes controlling the base and opening angle of the top three functional leaves by genome-wide association study (GWAS) based on 3,172,711 high-quality single nucleotide polymorphisms (SNPs). A total of 44 significant loci were identified in both the general linear model (GLM) and the mixed linear model (MLM). Among them, 36 loci were newly discovered in this study. At the same time, two significant sites were co-located in the base and opening angle of the third leaf from the top, which were renamed as qFLBOA3 and qFLBOA9. Based on functional annotation and haplotype analysis of the genes in the physical location of QTLs, the gene Functional Leaf Base and Opening Angle 9 (FLBOA9) was verified by CRISPR/Cas9 technology as a negative regulatory factor of the leaf angle trait in functional leaves of rice. On this basis, multi-gene pyramiding breeding prediction was further performed using the elite alleles of FLBOA9, LG5, LC2, and FIB under three crossing strategies, which theoretically project further reductions in leaf angle. CONCLUSIONS: This study demonstrates that FLBOA9 is a key negative regulator of functional-leaf angle, and based on the results of superior alleles, three hybridization schemes were designed to conduct multi-gene pyramiding prediction, aiming at developing compact plant architecture for improving light‑use efficiency and further raising grain yield.",
+    "keywords": [
+      "FLBOA9",
+      "Favorable haplotype",
+      "Genome-wide association",
+      "Leaf angle",
+      "Plant type",
+      "Rice"
+    ],
+    "mesh_terms": [
+      "*Oryza/genetics/anatomy & histology/growth & development",
+      "*Plant Leaves/genetics/anatomy & histology",
+      "Genome-Wide Association Study",
+      "Polymorphism, Single Nucleotide",
+      "Quantitative Trait Loci/genetics",
+      "*Genes, Plant",
+      "*Plant Proteins/genetics/metabolism",
+      "Phenotype",
+      "Haplotypes"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ding, Yizhuo",
+        "Jiang, Hui",
+        "Geng, Yu",
+        "Zhang, Yanan",
+        "Li, Bingxian",
+        "Yao, Qiqi",
+        "Ang, Yang",
+        "Yang, Zhen",
+        "Liu, Erbao"
+      ],
+      "short_names": [
+        "Ding Y",
+        "Jiang H",
+        "Geng Y",
+        "Zhang Y",
+        "Li B",
+        "Yao Q",
+        "Ang Y",
+        "Yang Z",
+        "Liu E"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-4880-6313"
+      ],
+      "affiliations": [
+        "School of Agronomy, Anhui Agricultural University, Hefei, China.",
+        "School of Agronomy, Anhui Agricultural University, Hefei, China.",
+        "School of Agronomy, Anhui Agricultural University, Hefei, China.",
+        "School of Agronomy, Anhui Agricultural University, Hefei, China.",
+        "School of Agronomy, Anhui Agricultural University, Hefei, China.",
+        "School of Agronomy, Anhui Agricultural University, Hefei, China.",
+        "School of Agronomy, Anhui Agricultural University, Hefei, China.",
+        "School of Agronomy, Anhui Agricultural University, Hefei, China.",
+        "School of Agronomy, Anhui Agricultural University, Hefei, China. liuerbao@ahau.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ding, Yizhuo",
+        "short_name": "Ding Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Agronomy, Anhui Agricultural University, Hefei, China."
+        ]
+      },
+      {
+        "full_name": "Jiang, Hui",
+        "short_name": "Jiang H",
+        "identifiers": [],
+        "affiliations": [
+          "School of Agronomy, Anhui Agricultural University, Hefei, China."
+        ]
+      },
+      {
+        "full_name": "Geng, Yu",
+        "short_name": "Geng Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Agronomy, Anhui Agricultural University, Hefei, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Yanan",
+        "short_name": "Zhang Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Agronomy, Anhui Agricultural University, Hefei, China."
+        ]
+      },
+      {
+        "full_name": "Li, Bingxian",
+        "short_name": "Li B",
+        "identifiers": [],
+        "affiliations": [
+          "School of Agronomy, Anhui Agricultural University, Hefei, China."
+        ]
+      },
+      {
+        "full_name": "Yao, Qiqi",
+        "short_name": "Yao Q",
+        "identifiers": [],
+        "affiliations": [
+          "School of Agronomy, Anhui Agricultural University, Hefei, China."
+        ]
+      },
+      {
+        "full_name": "Ang, Yang",
+        "short_name": "Ang Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Agronomy, Anhui Agricultural University, Hefei, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Zhen",
+        "short_name": "Yang Z",
+        "identifiers": [],
+        "affiliations": [
+          "School of Agronomy, Anhui Agricultural University, Hefei, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Erbao",
+        "short_name": "Liu E",
+        "identifiers": [
+          "0000-0003-4880-6313"
+        ],
+        "affiliations": [
+          "School of Agronomy, Anhui Agricultural University, Hefei, China. liuerbao@ahau.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "BMC plant biology"
+    ],
+    "journal_abbrev": [
+      "BMC Plant Biol"
+    ],
+    "pub_date": "2026 Sep 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/15 07:16",
+    "fetched_at": "2026-12-21 07:23:42"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43188001",
+      "40119348",
+      "40204687",
+      "40692276",
+      "40744123",
+      "26673149",
+      "29617374",
+      "27814357",
+      "27441398",
+      "34677716",
+      "34064770",
+      "35776138",
+      "42237109",
+      "27198135",
+      "42831891",
+      "29193996",
+      "40045220",
+      "41094643",
+      "38701330",
+      "41071369",
+      "39674500",
+      "42968015",
+      "41782340",
+      "30669971",
+      "32668582",
+      "41455888",
+      "41871429",
+      "30781568",
+      "39713157",
+      "41272458",
+      "39519225",
+      "39342533",
+      "39798670",
+      "41163133",
+      "38373874",
+      "42807085",
+      "37924003",
+      "41606037",
+      "41655252",
+      "30519826",
+      "37239449",
+      "31035920",
+      "33255557",
+      "31150378",
+      "39695990",
+      "42046512",
+      "28385155",
+      "40155810",
+      "39625651",
+      "40464988",
+      "39854728",
+      "40565212",
+      "24361205",
+      "39414689",
+      "39532720",
+      "42168869",
+      "34376143",
+      "40281663",
+      "30532152",
+      "31283792",
+      "38822827",
+      "40784927",
+      "42450108",
+      "29218376",
+      "41894430",
+      "21829395",
+      "35404023",
+      "30796281",
+      "27912109",
+      "43137667",
+      "26612069",
+      "37046207",
+      "34388987",
+      "25785447",
+      "42587388",
+      "21830109",
+      "40890607",
+      "36835485",
+      "33288021",
+      "34087008",
+      "40455889",
+      "30626141",
+      "30739204",
+      "42802479",
+      "34082694",
+      "33009812",
+      "39627306",
+      "38731885",
+      "38860937",
+      "42074517",
+      "34018019",
+      "40595972",
+      "36662253",
+      "35606708",
+      "26022255",
+      "39907743",
+      "30352102",
+      "37446265",
+      "22876968",
+      "40690060"
+    ],
+    "review": [
+      "43188001"
+    ],
+    "pmc": [
+      "13866352"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://bmcplantbiol.biomedcentral.com/articles/10.1186/s12870-026-10017-7",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43188001/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

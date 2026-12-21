@@ -1,0 +1,79 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no methods, figures, or data tables were provided
+- **Shared manuscript claim summary** The authors report structure-guided engineering of Lb2Cas12a, identifying residue K257 as a determinant of target specificity. The K257A variant (Lb2Cas12a-mut1) is claimed to reduce genome-wide off-target editing while retaining on-target activity comparable to wild-type across multiple endogenous sites, to enable multiplex editing of Raf1 and Rxra in Hepa1-6 cells, and to permit transcriptomic profiling of the dual perturbation.
+- **Visible evidence base** Abstract text only; no experimental details, quantification, or statistical measures are available
+- **Missing materials affecting confidence** Full manuscript, methods, figures, tables, supplementary data, statistical analyses, and any direct comparison of specificity metrics (e.g., GUIDE-seq, targeted amplicon sequencing) are not available
+
+## Reviewer
+- **Overall assessment** The abstract describes a potentially useful engineering effort to improve the fidelity of Lb2Cas12a, a less-characterized Cas12a ortholog. The identification of a single residue (K257) as a specificity determinant is mechanistically plausible and the reported dual-perturbation application adds practical value. However, the abstract alone does not provide sufficient quantitative evidence to evaluate the strength of the specificity improvement, the rigor of the off-target assessment, or the reproducibility of the multiplex editing results. The claims are directionally interesting but currently not fully verifiable from the supplied material.
+- **Who would be interested in the results, and why** Researchers in genome editing, particularly those working with Cas12a orthologs, base editing, and therapeutic applications requiring high-fidelity nucleases. The work may also interest groups studying multiplexed genetic perturbations in hepatic cell models and those developing structure-guided approaches to nuclease engineering.
+- **Major strengths** 
+  - Structure-guided rationale for residue selection is clear and mechanistically grounded.
+  - The variant is tested in a functional context (endogenous loci, multiplex editing), not only in biochemical assays.
+  - The inclusion of transcriptomic analysis demonstrates a downstream application, increasing the potential utility of the tool.
+- **Major Concerns** 
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "This variant substantially reduced genome-wide off-target editing while retaining on-target editing activity comparable to wild-type Lb2Cas12a across multiple endogenous genomic sites."
+  - **Evidence pointer** Abstract only; no figures or tables provided
+  - **Concern** The central claim of improved specificity is presented without any quantitative data. No metrics such as off-target frequency, number of sites analyzed, fold reduction, or statistical significance are provided. The term "substantially reduced" is not defined.
+  - **Why it matters** The core value of the manuscript rests on the specificity improvement. Without quantitative evidence, the claim cannot be evaluated or compared to existing high-fidelity Cas12a variants.
+  - **Resolution test** Provide off-target detection data (e.g., GUIDE-seq or targeted amplicon sequencing) with quantitative comparison between wild-type and K257A, including number of off-target sites, read counts, and statistical analysis.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "Lb2Cas12a-mut1 enabled efficient multiplex genome editing through simultaneous disruption of Raf1 and Rxra genes in Hepa1-6 cells."
+  - **Evidence pointer** Abstract only; no methods or efficiency data provided
+  - **Concern** The efficiency of multiplex editing is not quantified. No editing rates, number of clones analyzed, or confirmation of biallelic disruption are reported. The term "efficient" is unsupported.
+  - **Why it matters** Multiplex editing is a key application claim. Without efficiency data, the practical utility of the variant for combinatorial perturbation is not established.
+  - **Resolution test** Provide editing efficiency per locus, confirmation of simultaneous disruption (e.g., Sanger sequencing or amplicon deep sequencing), and any relevant controls.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Interpretive depth
+  - **Claim pointer** "Transcriptomic analysis of this dual perturbation revealed widespread gene expression changes, demonstrating the utility of Lb2Cas12a-mut1 for combinatorial gene disruption and downstream molecular profiling."
+  - **Evidence pointer** Abstract only; no transcriptomic data or analysis details provided
+  - **Concern** The transcriptomic result is described only as "widespread gene expression changes." No number of differentially expressed genes, effect sizes, or biological interpretation is given. The link between the tool's utility and the transcriptomic outcome is asserted rather than demonstrated.
+  - **Why it matters** The claim of utility for downstream molecular profiling requires at least a minimal description of the transcriptomic response and its relevance to Raf1/Rxra perturbation.
+  - **Resolution test** Include a summary of differentially expressed gene counts, key pathways affected, and a brief biological interpretation.
+- **Minor Comments** 
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract, first sentence
+  - **Issue** The term "manipulate mammalian genomes" is vague and could be more specific (e.g., "edit" or "modify").
+  - **Required correction** Use more precise language, such as "edit mammalian genomes" or "introduce targeted modifications."
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Variant naming
+  - **Evidence pointer** Abstract, "Lb2Cas12a-mut1"
+  - **Issue** The variant is named "mut1" but only one mutation (K257A) is described. The naming convention is unclear and may confuse readers.
+  - **Required correction** Clarify whether "mut1" refers to the single K257A substitution or if additional mutations are present. If only one, consider naming it "K257A" directly.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Context
+  - **Affected element** Comparison to existing variants
+  - **Evidence pointer** Abstract, "improved genome-editing specificity"
+  - **Issue** No comparison is made to other high-fidelity Cas12a variants (e.g., enCas12a, HiFi Cas12a). The claim of "improved" specificity is relative to wild-type only.
+  - **Required correction** Add a sentence contextualizing the performance of Lb2Cas12a-mut1 relative to existing high-fidelity variants, or explicitly state that the comparison is only against wild-type.
+- **Technical failings that need to be addressed before the case is established** R1-M1 and R1-M2 are blocking. The specificity and multiplex editing claims require quantitative data. R1-M3 is non-blocking but should be strengthened with minimal transcriptomic summary.
+- **Assessment against Nature-style criteria** 
+  - Originality: Moderate. Structure-guided engineering of a less-studied Cas12a ortholog is a reasonable extension of prior work, but the approach is not conceptually novel.
+  - Scientific importance: Moderate. Improved specificity in Cas12a variants is of interest, but the impact depends on the magnitude of improvement and generalizability.
+  - Interdisciplinary readership: Limited. The work is primarily of interest to genome editing specialists; broader appeal is not evident from the abstract.
+  - Technical soundness: Not assessable from the abstract. No quantitative data or methodological detail is provided.
+  - Readability for nonspecialists: The abstract is clear and accessible, though some terms (e.g., "multiplex genome editing") could be briefly defined.
+- **Recommendation posture** Currently not established from the provided evidence. The claims are plausible and the work is potentially valuable, but the abstract alone does not provide sufficient quantitative support. A revised manuscript with full data would be needed to assess the case.
+
+## Risk / unsupported claims
+- "Substantially reduced genome-wide off-target editing" is unsupported without quantitative off-target data.
+- "Retaining on-target editing activity comparable to wild-type" is unsupported without activity measurements and statistical comparison.
+- "Efficient multiplex genome editing" is unsupported without editing efficiency data.
+- "Widespread gene expression changes" is unquantified and not interpretable without transcriptomic summary statistics.
+- The mechanistic role of K257 in specificity is asserted but not experimentally validated (e.g., no structural or biochemical confirmation of altered DNA interaction).

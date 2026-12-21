@@ -1,0 +1,267 @@
+{
+  "identity": {
+    "pmid": "43192132",
+    "doi": "10.1016/j.psj.2026.108247",
+    "title": "Research note: An engineered guide RNA scaffold can enhance CRISPR/Cas9 genome editing efficiency in chicken cells."
+  },
+  "content": {
+    "abstract": "Guide RNA (gRNA) scaffold engineering has emerged as an effective strategy for improving CRISPR/Cas9 genome editing efficiency. Although several engineered gRNA scaffolds have been reported, their application in avian genome editing has remained limited. In this study, we evaluated the effects of a structurally modified gRNA scaffold on genome editing in chicken DF-1 cells across four independent genomic target sites. RNA secondary structure prediction suggested that the modified scaffold was more structurally stable than the standard scaffold. The engineered scaffold outperformed the standard scaffold at three of the four target sites, improving genome editing efficiency by up to 2.95-fold. Thus structural optimization of the gRNA scaffold can substantially enhance CRISPR/Cas9-mediated genome editing efficiency in chicken cells and provide a rationale for the broader adoption of scaffold engineering strategies in avian genome editing.",
+    "keywords": [
+      "CRISPR/Cas9",
+      "Chicken",
+      "DF-1 cell",
+      "Genome editing",
+      "Guide RNA scaffold"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Jung, Kyung Min",
+        "Lee, Hyeyoung",
+        "Kim, Jin Lee",
+        "Wells, Kevin D",
+        "Prather, Randall S",
+        "Lee, Kiho"
+      ],
+      "short_names": [
+        "Jung KM",
+        "Lee H",
+        "Kim JL",
+        "Wells KD",
+        "Prather RS",
+        "Lee K"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Division of Animal Sciences, University of Missouri, Columbia, Missouri, USA.",
+        "Division of Animal Sciences, University of Missouri, Columbia, Missouri, USA.",
+        "Division of Animal Sciences, University of Missouri, Columbia, Missouri, USA.",
+        "Division of Animal Sciences, University of Missouri, Columbia, Missouri, USA.",
+        "Division of Animal Sciences, University of Missouri, Columbia, Missouri, USA.",
+        "Division of Animal Sciences, University of Missouri, Columbia, Missouri, USA. Electronic address: kiholee@missouri.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Jung, Kyung Min",
+        "short_name": "Jung KM",
+        "identifiers": [],
+        "affiliations": [
+          "Division of Animal Sciences, University of Missouri, Columbia, Missouri, USA."
+        ]
+      },
+      {
+        "full_name": "Lee, Hyeyoung",
+        "short_name": "Lee H",
+        "identifiers": [],
+        "affiliations": [
+          "Division of Animal Sciences, University of Missouri, Columbia, Missouri, USA."
+        ]
+      },
+      {
+        "full_name": "Kim, Jin Lee",
+        "short_name": "Kim JL",
+        "identifiers": [],
+        "affiliations": [
+          "Division of Animal Sciences, University of Missouri, Columbia, Missouri, USA."
+        ]
+      },
+      {
+        "full_name": "Wells, Kevin D",
+        "short_name": "Wells KD",
+        "identifiers": [],
+        "affiliations": [
+          "Division of Animal Sciences, University of Missouri, Columbia, Missouri, USA."
+        ]
+      },
+      {
+        "full_name": "Prather, Randall S",
+        "short_name": "Prather RS",
+        "identifiers": [],
+        "affiliations": [
+          "Division of Animal Sciences, University of Missouri, Columbia, Missouri, USA."
+        ]
+      },
+      {
+        "full_name": "Lee, Kiho",
+        "short_name": "Lee K",
+        "identifiers": [],
+        "affiliations": [
+          "Division of Animal Sciences, University of Missouri, Columbia, Missouri, USA. Electronic address: kiholee@missouri.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Poultry science"
+    ],
+    "journal_abbrev": [
+      "Poult Sci"
+    ],
+    "pub_date": "2026 Dec 11",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/15 23:29",
+    "fetched_at": "2026-12-21 07:23:42"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43192132",
+      "42106044",
+      "30978509",
+      "39939860",
+      "35078986",
+      "29212218",
+      "29150011",
+      "36659580",
+      "35543560",
+      "34713240",
+      "29019352",
+      "40666620",
+      "33685601",
+      "35700449",
+      "27252719",
+      "27172204",
+      "42192532",
+      "41265135",
+      "36640150",
+      "29176845",
+      "27340770",
+      "32298586",
+      "31161741",
+      "42470562",
+      "29637228",
+      "32765553",
+      "31875277",
+      "28068387",
+      "36358971",
+      "32241913",
+      "39023463",
+      "42071241",
+      "29898980",
+      "31728703",
+      "33147453",
+      "29221488",
+      "35758815",
+      "36301478",
+      "29192199",
+      "30923622",
+      "30001549",
+      "36903878",
+      "25733849",
+      "24984853",
+      "41585947",
+      "23956122",
+      "35446403",
+      "28234938",
+      "29476306",
+      "34523974",
+      "34517842",
+      "26869617",
+      "28580607",
+      "42758354",
+      "28258147",
+      "39937081",
+      "32122593",
+      "37050104",
+      "32887261",
+      "30652290",
+      "30043367",
+      "42052944",
+      "41846089",
+      "31694550",
+      "39479294",
+      "32508867",
+      "29771955",
+      "42064040",
+      "35749339",
+      "38358884",
+      "40363763",
+      "34376154",
+      "42766154",
+      "42634480",
+      "41113410",
+      "33261648",
+      "37816147",
+      "31344908",
+      "36995629",
+      "28057617",
+      "33830675",
+      "32190101",
+      "39201470",
+      "37626063",
+      "42310064",
+      "41808028",
+      "42800597",
+      "33509781",
+      "29462720",
+      "26747759",
+      "28124028",
+      "27713537",
+      "36993865",
+      "28250269",
+      "35236841",
+      "39647515",
+      "31156675",
+      "31934513",
+      "29946437",
+      "43048855"
+    ],
+    "review": [
+      "43192132",
+      "36659580",
+      "34713240",
+      "33685601",
+      "27252719",
+      "27340770",
+      "24984853",
+      "41585947",
+      "42758354",
+      "37050104",
+      "42064040",
+      "40363763",
+      "42766154",
+      "42634480",
+      "33830675",
+      "33509781"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0032-5791(26)01884-5",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3697",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/ps/article-lookup/doi/10.1016/j.psj.2026.108247",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

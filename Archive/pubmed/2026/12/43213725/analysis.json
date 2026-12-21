@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43213725",
+  "title": "Identification and genomic editing of S-genes determining plant susceptibility to pathogens.",
+  "authors": "Shcherban, A B; Salina, E A",
+  "journal": "Vavilovskii zhurnal genetiki i selektsii",
+  "published_date": "2026-12-20",
+  "window": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "score": 5,
+  "one_liner_zh": "综述植物易感基因（S-genes）的鉴定及其CRISPR/Cas基因组编辑应用，虽涉及CRISPR工具但聚焦植物抗病育种，缺乏对切割/碱基编辑分子机制的研究。",
+  "abstract": "Plants are exposed to numerous pathogens and pests throughout their development cycle, leading, if not to death, then to growth inhibition, organ degeneration, reduced productivity, and deterioration in product quality. Plant responses depend on the pathogen type by nutritional status (biotroph, necrotroph, or hemibiotroph), growing conditions, and the genotype that controls plant immunity. The latter is divided into basal immunity, induced by conserved chemical structures of the pathogen, and race-specific immunity, dependent on pathogen effectors, polymorphic proteins that interact with the products of plant resistance genes (R-genes). Pathogen evolution is aimed at overcoming both levels of immunity by remodelling the plant's genetic defense system to favor the pathogen. This process is based on the activation of plant susceptibility genes, or S-genes, by pathogen effectors. These genes perform various roles during the infection process: they facilitate pathogen adhesion and penetration into tissues, provide it with nutrients, negatively regulate various components of immune system, and create a plant cell and tissue structure optimal for pathogen development and reproduction. Accordingly, alongside the introduction of dominant R-genes, an alternative method for creating plants tolerant to biotic factors arises, namely, inactivation of S-genes or reduction of their expression. This approach is relevant because it provides durable resistance to a broad range of pathogens. It is most successfully implemented using the CRISPR/Cas genome editing methodology, which allows for the knockout of S-genes or the reduction of their expression. This review is devoted to the analysis of works aimed at identifying and studying S-genes, which are important in the susceptibility of crop plants to various groups of pathogens, including bacteria, fungi, and viruses. A separate chapter is devoted to the negative pleiotropic effects of these genes. The possibilities and challenges of their genome editing for the creation of resistant plants without negative effects on important agronomic traits are discussed.",
+  "abstract_zh": "植物在整个发育周期中会接触到众多病原体和害虫，这不仅可能导致其死亡，还会引起生长抑制、器官退化、生产力下降及产品质量恶化。植物的反应取决于病原体的营养类型（活体营养型、死体营养型或半活体营养型）、生长条件以及控制植物免疫的基因型。后者分为基础免疫（由病原体保守化学结构诱导）和种族特异性免疫（依赖于病原体效应因子，这些多态性蛋白质与植物抗性基因（R基因）的产物相互作用）。病原体的进化旨在通过重塑植物的遗传防御系统以利于病原体，从而克服这两层免疫。这一过程基于病原体效应因子激活植物的感病基因（S基因）。这些基因在感染过程中扮演多种角色：它们促进病原体粘附并侵入组织，为其提供营养，负调控免疫系统的各个组成部分，并创建有利于病原体发育和繁殖的植物细胞及组织结构。因此，除了引入显性R基因外，另一种创造对生物因素耐受植物的方法应运而生，即失活S基因或降低其表达。这种方法具有重要意义，因为它能提供对广泛病原体的持久抗性。利用CRISPR/Cas基因组编辑技术，这一方法得到了最成功的实施，该技术允许敲除S基因或减少其表达。本综述旨在分析那些识别和研究S基因的工作，这些基因在作物对包括细菌、真菌和病毒在内的各类病原体的易感性中至关重要。专门有一章讨论这些基因的负面多效性效应。文中还探讨了通过基因组编辑创造抗性植物而不对重要农艺性状产生负面影响的可能性和挑战。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43213725/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43213725/",
+  "paper_page_path": "papers/pubmed/43213725/index.html"
+}

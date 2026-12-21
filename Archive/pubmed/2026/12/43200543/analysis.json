@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43200543",
+  "title": "Unlocking glaucophytes' functional genomics: a gene editing protocol for Cyanophora paradoxa.",
+  "authors": "Genot, Baptiste; Onodera-Tanifuji, Naoko; Burns, John A; Maruyama, Shinichiro",
+  "journal": "The Plant journal : for cell and molecular biology",
+  "published_date": "2026-12-17",
+  "window": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "score": 5,
+  "one_liner_zh": "该文在灰胞藻Cyanophora paradoxa中建立CRISPR-Cas9基因编辑平台，虽涉及Cas9切割和编辑产物，但侧重工具开发与表型筛选，缺乏对切割/编辑分子机制的深入分析。",
+  "abstract": "Resolving the origin and early evolution of plastids requires experimental systems spanning the phylogenetic diversity of Archaeplastida. Glaucophytes, arguably described as a sister group of green plants, which includes green algae and land plants, retain a plastid that preserves bacterial traits and ancestral features informative for studying the evolutionary trajectories of plastids. The absence of efficient DNA transfection and genome engineering approaches has restricted functional analyses in non-model photosynthetic eukaryotes. To address this limitation, we developed and implemented a CRISPR-Cas9-based genome editing platform in the glaucophyte Cyanophora paradoxa. Here, we report a knockout-based strategy that confers chemical resistance. Using ribonucleoprotein delivery via electroporation, we achieved targeted disruption of the ADENINE PHOSPHORIBOSYL TRANSFERASE locus and implemented an efficient selection strategy using the 2-fluoroadenine molecule. We demonstrated that stable mutants can be generated and maintained long-term in AF6 medium. Two independent lines were described: one carrying a frameshift insertion and another harboring a 10-amino-acid insertion predicted to destabilize protein structure. Both lines were insensitive to 2-fluoroadenine and displayed normal growth relative to the wild-type strain. This work provides a long-missing toolkit for functional studies in glaucophytes and opens experimental access to key questions in plastid origin and early eukaryotic evolution.",
+  "abstract_zh": "解析质体的起源和早期演化需要跨越Archaeplastida系统发育多样性的实验系统。Glaucophytes，可被描述为绿色植物（包括绿藻和陆地植物）的姊妹群，保留了一种质体，该质体保存了细菌特征和祖先性状，为研究质体的演化轨迹提供了信息。缺乏高效的DNA转染和基因组工程方法限制了非模式光合真核生物的功能分析。为解决这一限制，我们开发并实施了一种基于CRISPR-Cas9的基因组编辑平台，应用于glaucophyte Cyanophora paradoxa。在此，我们报告了一种赋予化学抗性的敲除策略。通过电穿孔递送核糖核蛋白，我们实现了对腺嘌呤磷酸核糖转移酶（ADENINE PHOSPHORIBOSYL TRANSFERASE）位点的靶向破坏，并利用2-氟腺嘌呤分子实施了一种高效选择策略。我们证明了稳定突变体可以在AF6培养基中生成并长期维持。描述了两个独立品系：一个携带移码插入，另一个携带预测会破坏蛋白质结构的10个氨基酸插入。两个品系均对2-氟腺嘌呤不敏感，且相对于野生型菌株表现出正常生长。这项工作为glaucophytes的功能研究提供了一种长期缺失的工具包，并为质体起源和早期真核演化的关键问题打开了实验通道。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43200543/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43200543/",
+  "paper_page_path": "papers/pubmed/43200543/index.html"
+}

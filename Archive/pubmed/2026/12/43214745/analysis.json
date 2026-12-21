@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43214745",
+  "title": "How to manage lipoprotein(a): evolution, benefits/harms and potential treatments.",
+  "authors": "Kolovou, Genovefa; Kolovou, Vana; Makrygiannis, Stamatis; Katsiki, Niki",
+  "journal": "Drugs in context",
+  "published_date": "2026-12-20",
+  "window": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "score": 0,
+  "one_liner_zh": "该文综述脂蛋白(a)的进化、生理与病理作用及降脂治疗，与CRISPR/碱基编辑/交错切割机制完全无关。",
+  "abstract": "The exclusive distribution of lipoprotein(a) (Lp(a)) in humans, Old World primates and hedgehogs has attracted research regarding its possible physiological role. The selective appearance of Lp(a) amongst species leads to several theories concerning its evolution. The LPA gene is responsible for plasma apolipoprotein(a) (Apo(a)) concentration and is variable amongst different ethnicities. Most white people present with plasma Lp(a) concentrations within the range of <30 mg/dL or <75 nmol/L but there is a range distribution according to race and sex. Furthermore, diabetes leads to lower plasma Lp(a) levels. The positive effects of Lp(a) (i.e. its 'bright side') involve tissue healing, where Lp(a) particles bind to macrophages and platelet membrane receptors following injury. Notably, fibrin binds with Lp(a) and activates plasminogen (PL). Consequently, Lp(a) prevents the binding of Glu-PL and Lys-PL to the already occupied site, thus weakening fibrin degradation. Furthermore, Apo(a) may have favourable effects on the outcome of several infections. Conversely, plasma Lp(a) also has a 'dark side' involving its contribution to atherosclerotic plaque formation and aortic valve calcification/stenosis. Indeed, most guidelines recognize increased plasma Lp(a) concentrations as a risk-enhancing factor. Apart from competing with PL through Apo(a) binding, Lp(a) also increases the expression of PL activator inhibitor and lowers the activity of TGFbeta. Both actions diminish fibrinolysis and enhance migration and proliferation of smooth muscle cells, representing substantial steps in atherosclerosis onset. Moreover, Lp(a) is oxidized through ApoB by binding to elastin. Oxidized Lp(a) is then recruited by macrophages, forming foam cells, which are engaged in early atherosclerosis. This narrative review discusses both sides of Lp(a), focusing on the influence of Lp(a) in cardiovascular outcomes, as well as the potential of Lp(a)-lowering therapies.",
+  "abstract_zh": "脂蛋白(a)（Lp(a)）在人类、旧世界灵长类动物和刺猬中的独特分布，引发了关于其可能生理作用的研究。Lp(a)在不同物种间的选择性出现，催生了关于其进化的多种理论。LPA基因负责血浆载脂蛋白(a)（Apo(a)）浓度，并在不同种族间存在差异。大多数白人血浆Lp(a)浓度在<30 mg/dL或<75 nmol/L范围内，但根据种族和性别存在分布差异。此外，糖尿病导致血浆Lp(a)水平降低。Lp(a)的积极作用（即其“光明面”）涉及组织愈合，其中Lp(a)颗粒在损伤后与巨噬细胞和血小板膜受体结合。值得注意的是，纤维蛋白与Lp(a)结合并激活纤溶酶原（PL）。因此，Lp(a)阻止Glu-PL和Lys-PL与已占据位点结合，从而削弱纤维蛋白降解。此外，Apo(a)可能对多种感染的结局产生有利影响。相反，血浆Lp(a)也有其“黑暗面”，涉及促进动脉粥样硬化斑块形成和主动脉瓣钙化/狭窄。事实上，大多数指南将血浆Lp(a)浓度升高视为风险增强因素。除了通过Apo(a)结合与PL竞争外，Lp(a)还增加纤溶酶原激活物抑制剂表达，并降低TGFbeta活性。这两种作用均减弱纤溶，并增强平滑肌细胞迁移和增殖，构成动脉粥样硬化发生的重要步骤。此外，Lp(a)通过ApoB与弹性蛋白结合而被氧化。氧化型Lp(a)随后被巨噬细胞招募，形成泡沫细胞，参与早期动脉粥样硬化。本叙述性综述讨论Lp(a)的双面性，重点关注Lp(a)对心血管结局的影响，以及降低Lp(a)疗法的潜力。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43214745/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43214745/",
+  "paper_page_path": "papers/pubmed/43214745/index.html"
+}

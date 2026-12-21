@@ -1,0 +1,284 @@
+{
+  "identity": {
+    "pmid": "43216391",
+    "doi": "10.1016/j.bbrc.2026.155083",
+    "title": "Structure-guided engineering identifies an Lb2Cas12a variant with improved genome-editing specificity."
+  },
+  "content": {
+    "abstract": "CRISPR-Cas12a nucleases have been harnessed to manipulate mammalian genomes. However, unwanted cleavage at mismatched genomic sites remains a major challenge for precise genome editing applications. Therefore, there exists an acute need to develop Cas12a nucleases with improved target specificity. Here, we engineered Lb2Cas12a to improve its fidelity through structure-guided mutagenesis. By analyzing the Lb2Cas12a-crRNA-DNA complex structure, we identified K257 as a critical residue interacting with target DNA and generated the Lb2Cas12a-K257A variant, termed Lb2Cas12a-mut1. This variant substantially reduced genome-wide off-target editing while retaining on-target editing activity comparable to wild-type Lb2Cas12a across multiple endogenous genomic sites. Furthermore, Lb2Cas12a-mut1 enabled efficient multiplex genome editing through simultaneous disruption of Raf1 and Rxra genes in Hepa1-6 cells. Transcriptomic analysis of this dual perturbation revealed widespread gene expression changes, demonstrating the utility of Lb2Cas12a-mut1 for combinatorial gene disruption and downstream molecular profiling. Together, our findings identify K257 as a key determinant of target specificity in Lb2Cas12a and establish Lb2Cas12a-mut1 as a high-fidelity genome-editing tool for precise and multiplex genome engineering.",
+    "keywords": [
+      "High-fidelity",
+      "Lb2Cas12a",
+      "Multiplex genome editing",
+      "Structure-guided engineering"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wang, Hongjian",
+        "Liu, Huan",
+        "Lei, Jun",
+        "Chen, Peng",
+        "Zhou, Jin",
+        "Yin, Lei",
+        "Dan, Zhaokui",
+        "Sun, Zaiqiao"
+      ],
+      "short_names": [
+        "Wang H",
+        "Liu H",
+        "Lei J",
+        "Chen P",
+        "Zhou J",
+        "Yin L",
+        "Dan Z",
+        "Sun Z"
+      ],
+      "auids": [],
+      "affiliations": [
+        "State Key Laboratory of Virology, Hubei Key Laboratory of Cell Homeostasis, College of Life Sciences, Wuhan University, Wuhan, China. Electronic address: wanghongjian203@whu.edu.cn.",
+        "State Key Laboratory of Virology, Hubei Key Laboratory of Cell Homeostasis, College of Life Sciences, Wuhan University, Wuhan, China.",
+        "State Key Laboratory of Virology, Hubei Key Laboratory of Cell Homeostasis, College of Life Sciences, Wuhan University, Wuhan, China; Department of Laboratory Medicine, Hangzhou Xixi Hospital, Zhejiang Chinese Medical University, Hangzhou, China.",
+        "State Key Laboratory of Virology, Hubei Key Laboratory of Cell Homeostasis, College of Life Sciences, Wuhan University, Wuhan, China.",
+        "State Key Laboratory of Virology, Hubei Key Laboratory of Cell Homeostasis, College of Life Sciences, Wuhan University, Wuhan, China.",
+        "State Key Laboratory of Virology, Hubei Key Laboratory of Cell Homeostasis, College of Life Sciences, Wuhan University, Wuhan, China.",
+        "The Second Clinical Medical College, Hubei University of Science and Technology, Xianning, China. Electronic address: danzk@163.com.",
+        "State Key Laboratory of Virology, Hubei Key Laboratory of Cell Homeostasis, College of Life Sciences, Wuhan University, Wuhan, China. Electronic address: sunzaiqiao@whu.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wang, Hongjian",
+        "short_name": "Wang H",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Virology, Hubei Key Laboratory of Cell Homeostasis, College of Life Sciences, Wuhan University, Wuhan, China. Electronic address: wanghongjian203@whu.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Liu, Huan",
+        "short_name": "Liu H",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Virology, Hubei Key Laboratory of Cell Homeostasis, College of Life Sciences, Wuhan University, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Lei, Jun",
+        "short_name": "Lei J",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Virology, Hubei Key Laboratory of Cell Homeostasis, College of Life Sciences, Wuhan University, Wuhan, China; Department of Laboratory Medicine, Hangzhou Xixi Hospital, Zhejiang Chinese Medical University, Hangzhou, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Peng",
+        "short_name": "Chen P",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Virology, Hubei Key Laboratory of Cell Homeostasis, College of Life Sciences, Wuhan University, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Zhou, Jin",
+        "short_name": "Zhou J",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Virology, Hubei Key Laboratory of Cell Homeostasis, College of Life Sciences, Wuhan University, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Yin, Lei",
+        "short_name": "Yin L",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Virology, Hubei Key Laboratory of Cell Homeostasis, College of Life Sciences, Wuhan University, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Dan, Zhaokui",
+        "short_name": "Dan Z",
+        "identifiers": [],
+        "affiliations": [
+          "The Second Clinical Medical College, Hubei University of Science and Technology, Xianning, China. Electronic address: danzk@163.com."
+        ]
+      },
+      {
+        "full_name": "Sun, Zaiqiao",
+        "short_name": "Sun Z",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Virology, Hubei Key Laboratory of Cell Homeostasis, College of Life Sciences, Wuhan University, Wuhan, China. Electronic address: sunzaiqiao@whu.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biochemical and biophysical research communications"
+    ],
+    "journal_abbrev": [
+      "Biochem Biophys Res Commun"
+    ],
+    "pub_date": "2026 Dec 18",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/20 01:16",
+    "fetched_at": "2026-12-21 07:23:42"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43216391",
+      "33715215",
+      "41154642",
+      "35468792",
+      "42192532",
+      "38483978",
+      "41814651",
+      "34948095",
+      "33738137",
+      "31570596",
+      "30510770",
+      "34687846",
+      "43214494",
+      "42353780",
+      "35505967",
+      "27208701",
+      "36537251",
+      "36917574",
+      "41532605",
+      "38379787",
+      "30883196",
+      "35693153",
+      "38865309",
+      "28153087",
+      "29377001",
+      "32843348",
+      "36374037",
+      "26628643",
+      "38714643",
+      "33782402",
+      "41288355",
+      "35788357",
+      "31581942",
+      "34514290",
+      "26930114",
+      "41807709",
+      "35414015",
+      "35842430",
+      "35774104",
+      "25595557",
+      "39158766",
+      "42178964",
+      "43044679",
+      "23956122",
+      "39799585",
+      "34648747",
+      "35438515",
+      "26735016",
+      "41678668",
+      "32161115",
+      "23287718",
+      "31430902",
+      "43054559",
+      "29972722",
+      "39387219",
+      "40492429",
+      "26506267",
+      "42959896",
+      "30478227",
+      "31407391",
+      "23934893",
+      "30950179",
+      "29431739",
+      "36750230",
+      "39937081",
+      "29980561",
+      "26098369",
+      "42666455",
+      "33759354",
+      "37853418",
+      "35051997",
+      "36733251",
+      "38910106",
+      "30742127",
+      "41424917",
+      "34644057",
+      "28712498",
+      "31350780",
+      "30937179",
+      "42675860",
+      "31572493",
+      "30717767",
+      "37116617",
+      "42716490",
+      "42749264",
+      "32508055",
+      "31570623",
+      "34127203",
+      "38532479",
+      "27373734",
+      "39023463",
+      "40449999",
+      "31867213",
+      "29910177",
+      "37000655",
+      "42486984",
+      "28968798",
+      "36305010",
+      "38814985",
+      "29650467"
+    ],
+    "review": [
+      "43216391",
+      "27208701",
+      "30883196",
+      "25595557",
+      "43044679",
+      "31430902",
+      "43054559",
+      "26506267",
+      "41424917",
+      "28712498",
+      "32508055",
+      "27373734"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0006-291X(26)01849-8",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-RAF1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1335",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

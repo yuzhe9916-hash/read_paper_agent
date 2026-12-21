@@ -1,0 +1,232 @@
+{
+  "identity": {
+    "pmid": "43195793",
+    "doi": "10.7717/peerj.22053",
+    "title": "CRISPR variants with altered affinities to DNA targets containing epigenetically modified and unmodified PAMs."
+  },
+  "content": {
+    "abstract": "The recognition of the protospacer adjacent motif (PAM) is a vital initial step in the binding of Cas9 to specific DNA sequences. Early and continuing efforts in the field have sought to expand the PAM promiscuity of CRISPR systems towards the goal of being able to universally target any site in any genome. Conversely, there are also applications in which enhancing or tuning the discrimination of CRISPR systems towards specific PAMs could be useful, including in molecular diagnostics and synthetic biology circuits. Here we investigate how new structure guided Cas9 mutations alter their relative and absolute binding affinities to DNA targets containing different PAMs. Given the importance of epigenetic modifications in homeostatic mechanisms as well as their altered states in pathological conditions, we expand our analysis to assess binding affinities to DNA targets containing epigenetically modified PAMs. Supporting this work, we report a fluorescence polarization (FP)-based assay optimized to reduce background non-specific binding. Using this assay, we first quantify the binding affinities of SpCas9 and four high fidelity variants to canonical and non-canonical PAMs in the context of these DNA targets, finding that increasing fidelity reduces overall binding affinities to all PAMs. We then engineer thirteen new Cas9 variants and measure their affinities to DNA targets containing PAMs including methylated and hydroxymethylated PAMs. Our results reveal that residues 1,320 and 1,322 are critical for PAM recognition and DNA target binding, with residue 1,323 further modulating these effects. Substituting alanine with arginine at these positions significantly enhances binding affinities, whereas substituting with glutamic acid drastically reduces affinities. The functional effects of these mutations were further evaluated using a yeast GFP reporter assay. However, none of the engineered variants significantly improved discrimination between modified and unmodified cytosines compared with wild-type SpCas9. Additionally, using both FP and DETECTR assays, we find that LbCas12a has enhanced binding and trans-cleavage activity toward DNA targets containing methylated and hydroxymethylated PAMs (TTTmC and TTThmC) compared to an unmodified PAM (TTTC). This work contributes new quantitative insights into our fundamental knowledge of CRISPR-Cas systems as well as expands our understanding into their interactions with epigenetically modified DNA.",
+    "keywords": [
+      "Binding affinity",
+      "CRISPR",
+      "DETECTR",
+      "DNA-protein interaction",
+      "Diagnostics",
+      "Epigenetic modification",
+      "Epigenome engineering",
+      "Fluorescent polarization",
+      "Genome editing",
+      "PAM"
+    ],
+    "mesh_terms": [
+      "*DNA/genetics/metabolism/chemistry",
+      "*Epigenesis, Genetic",
+      "*CRISPR-Cas Systems/genetics",
+      "Fluorescence Polarization",
+      "Mutation",
+      "*Clustered Regularly Interspaced Short Palindromic Repeats/genetics"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Han, Linna",
+        "Keung, Albert J"
+      ],
+      "short_names": [
+        "Han L",
+        "Keung AJ"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Chemical and Biomolecular Engineering, North Carolina State University, Raleigh, NC, United States of America.",
+        "Department of Chemical and Biomolecular Engineering, North Carolina State University, Raleigh, NC, United States of America."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Han, Linna",
+        "short_name": "Han L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemical and Biomolecular Engineering, North Carolina State University, Raleigh, NC, United States of America."
+        ]
+      },
+      {
+        "full_name": "Keung, Albert J",
+        "short_name": "Keung AJ",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemical and Biomolecular Engineering, North Carolina State University, Raleigh, NC, United States of America."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "PeerJ"
+    ],
+    "journal_abbrev": [
+      "PeerJ"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/16 15:29",
+    "fetched_at": "2026-12-21 07:23:42"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43195793",
+      "32241913",
+      "31198958",
+      "31603896",
+      "33346713",
+      "26098369",
+      "30664728",
+      "24956376",
+      "30928637",
+      "26990991",
+      "28781234",
+      "29486239",
+      "30928636",
+      "35411720",
+      "26990992",
+      "28595896",
+      "35557039",
+      "25274302",
+      "41324601",
+      "24476820",
+      "37097160",
+      "42106677",
+      "32042170",
+      "40763823",
+      "37078688",
+      "29512652",
+      "40146191",
+      "42048304",
+      "39929897",
+      "28484024",
+      "27916599",
+      "33441553",
+      "41288355",
+      "28375731",
+      "35666156",
+      "34440868",
+      "38600752",
+      "39928547",
+      "32393822",
+      "40004545",
+      "38733582",
+      "33973451",
+      "31709036",
+      "28602637",
+      "39111827",
+      "26735016",
+      "30928635",
+      "30559100",
+      "32027059",
+      "29735714",
+      "34999179",
+      "34011687",
+      "33208517",
+      "40959957",
+      "26680661",
+      "27210042",
+      "28634160",
+      "36305010",
+      "41217062",
+      "39171866",
+      "27340770",
+      "42610742",
+      "40273916",
+      "42915614",
+      "30581144",
+      "32456805",
+      "32217751",
+      "34425703",
+      "33397431",
+      "30239882",
+      "31763447",
+      "28764328",
+      "36321657",
+      "28344037",
+      "28140746",
+      "30606466",
+      "40613714",
+      "31262257",
+      "36727449",
+      "39803448",
+      "39522681",
+      "27936513",
+      "31748409",
+      "38573428",
+      "39499471",
+      "42475469",
+      "30990769",
+      "25707807",
+      "35637227",
+      "31937939",
+      "34757726",
+      "34850124",
+      "40163416",
+      "37293964",
+      "37697004",
+      "32687187",
+      "31648792",
+      "41759295",
+      "39829748",
+      "33842017"
+    ],
+    "review": [
+      "43195793",
+      "40763823",
+      "27916599",
+      "28375731",
+      "27210042",
+      "36305010",
+      "27340770",
+      "42915614",
+      "28344037",
+      "28140746",
+      "41759295"
+    ],
+    "pmc": [
+      "13872363"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43195793/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3445",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.7717/peerj.22053",
+        "provider": "PeerJ, Inc.",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

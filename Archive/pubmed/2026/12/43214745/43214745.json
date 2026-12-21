@@ -1,0 +1,305 @@
+{
+  "identity": {
+    "pmid": "43214745",
+    "doi": "10.7573/dic.2026-8-4",
+    "title": "How to manage lipoprotein(a): evolution, benefits/harms and potential treatments."
+  },
+  "content": {
+    "abstract": "The exclusive distribution of lipoprotein(a) (Lp(a)) in humans, Old World primates and hedgehogs has attracted research regarding its possible physiological role. The selective appearance of Lp(a) amongst species leads to several theories concerning its evolution. The LPA gene is responsible for plasma apolipoprotein(a) (Apo(a)) concentration and is variable amongst different ethnicities. Most white people present with plasma Lp(a) concentrations within the range of <30 mg/dL or <75 nmol/L but there is a range distribution according to race and sex. Furthermore, diabetes leads to lower plasma Lp(a) levels. The positive effects of Lp(a) (i.e. its 'bright side') involve tissue healing, where Lp(a) particles bind to macrophages and platelet membrane receptors following injury. Notably, fibrin binds with Lp(a) and activates plasminogen (PL). Consequently, Lp(a) prevents the binding of Glu-PL and Lys-PL to the already occupied site, thus weakening fibrin degradation. Furthermore, Apo(a) may have favourable effects on the outcome of several infections. Conversely, plasma Lp(a) also has a 'dark side' involving its contribution to atherosclerotic plaque formation and aortic valve calcification/stenosis. Indeed, most guidelines recognize increased plasma Lp(a) concentrations as a risk-enhancing factor. Apart from competing with PL through Apo(a) binding, Lp(a) also increases the expression of PL activator inhibitor and lowers the activity of TGFbeta. Both actions diminish fibrinolysis and enhance migration and proliferation of smooth muscle cells, representing substantial steps in atherosclerosis onset. Moreover, Lp(a) is oxidized through ApoB by binding to elastin. Oxidized Lp(a) is then recruited by macrophages, forming foam cells, which are engaged in early atherosclerosis. This narrative review discusses both sides of Lp(a), focusing on the influence of Lp(a) in cardiovascular outcomes, as well as the potential of Lp(a)-lowering therapies.",
+    "keywords": [
+      "aortic valve stenosis",
+      "atherosclerotic cardiovascular disease",
+      "lipoprotein(a)",
+      "wound healing"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Kolovou, Genovefa",
+        "Kolovou, Vana",
+        "Makrygiannis, Stamatis",
+        "Katsiki, Niki"
+      ],
+      "short_names": [
+        "Kolovou G",
+        "Kolovou V",
+        "Makrygiannis S",
+        "Katsiki N"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Metropolitan Hospital, Cardiometabolic Center, Lipoprotein Apheresis and Lipid Disorders Clinic, Athens, Greece.",
+        "Metropolitan Hospital, Cardiometabolic Center, Lipoprotein Apheresis and Lipid Disorders Clinic, Athens, Greece.",
+        "First Department of Cardiology, \"Hygeia\" Diagnostic and Therapeutic Centre of Athens, Athens, Greece.",
+        "Department of Nutritional Sciences and Dietetics, International Hellenic University, Thessaloniki, Greece.",
+        "School of Medicine, European University Cyprus, Nicosia, Cyprus."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Kolovou, Genovefa",
+        "short_name": "Kolovou G",
+        "identifiers": [],
+        "affiliations": [
+          "Metropolitan Hospital, Cardiometabolic Center, Lipoprotein Apheresis and Lipid Disorders Clinic, Athens, Greece."
+        ]
+      },
+      {
+        "full_name": "Kolovou, Vana",
+        "short_name": "Kolovou V",
+        "identifiers": [],
+        "affiliations": [
+          "Metropolitan Hospital, Cardiometabolic Center, Lipoprotein Apheresis and Lipid Disorders Clinic, Athens, Greece."
+        ]
+      },
+      {
+        "full_name": "Makrygiannis, Stamatis",
+        "short_name": "Makrygiannis S",
+        "identifiers": [],
+        "affiliations": [
+          "First Department of Cardiology, \"Hygeia\" Diagnostic and Therapeutic Centre of Athens, Athens, Greece."
+        ]
+      },
+      {
+        "full_name": "Katsiki, Niki",
+        "short_name": "Katsiki N",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Nutritional Sciences and Dietetics, International Hellenic University, Thessaloniki, Greece.",
+          "School of Medicine, European University Cyprus, Nicosia, Cyprus."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Drugs in context"
+    ],
+    "journal_abbrev": [
+      "Drugs Context"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/20 01:16",
+    "fetched_at": "2026-12-21 07:23:42"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43214745",
+      "23074505",
+      "37754581",
+      "42475469",
+      "36321557",
+      "42675370",
+      "37464942",
+      "40430570",
+      "40713253",
+      "42593611",
+      "42234287",
+      "42814674",
+      "31754844",
+      "41371918",
+      "42853682",
+      "42873455",
+      "34196811",
+      "43108272",
+      "35583875",
+      "12679978",
+      "41879443",
+      "37668953",
+      "43144860",
+      "41488100",
+      "43214757",
+      "41381044",
+      "31655942",
+      "31858669",
+      "27099901",
+      "26780907",
+      "42573900",
+      "36036785",
+      "42985599",
+      "36122123",
+      "39150724",
+      "34235598",
+      "24404629",
+      "42620888",
+      "42099476",
+      "39044888",
+      "41955285",
+      "41264184",
+      "21688606",
+      "40781022",
+      "41317148",
+      "28117004",
+      "36066785",
+      "38778431",
+      "27559550",
+      "41588884",
+      "37686428",
+      "37290980",
+      "41817389",
+      "41328425",
+      "42671367",
+      "33085409",
+      "40772726",
+      "11460483",
+      "41177455",
+      "42692452",
+      "32240727",
+      "28402616",
+      "40492182",
+      "8989507",
+      "35508320",
+      "42430287",
+      "37524569",
+      "28930591",
+      "40422940",
+      "35174437",
+      "39576403",
+      "35606081",
+      "42880684",
+      "42741468",
+      "38309959",
+      "28437620",
+      "39435209",
+      "27559556",
+      "41937094",
+      "32277995",
+      "41351386",
+      "21792295",
+      "42732952",
+      "33651559",
+      "38962113",
+      "30847681",
+      "40821459",
+      "39956697",
+      "10067265",
+      "41684258",
+      "42240227",
+      "37183706",
+      "38381282",
+      "33036834",
+      "38759658",
+      "34314498",
+      "39390866",
+      "27514608",
+      "30838552",
+      "42838767"
+    ],
+    "review": [
+      "43214745",
+      "37754581",
+      "36321557",
+      "42675370",
+      "37464942",
+      "40430570",
+      "40713253",
+      "42593611",
+      "42234287",
+      "31754844",
+      "41371918",
+      "42853682",
+      "42873455",
+      "43108272",
+      "35583875",
+      "12679978",
+      "41879443",
+      "37668953",
+      "43144860",
+      "41488100",
+      "43214757",
+      "41381044",
+      "31655942",
+      "31858669",
+      "27099901",
+      "26780907",
+      "42573900",
+      "36036785",
+      "42985599",
+      "36122123",
+      "39150724",
+      "34235598",
+      "24404629",
+      "42620888",
+      "39044888",
+      "41955285",
+      "41264184",
+      "21688606",
+      "40781022",
+      "41317148",
+      "28117004",
+      "36066785",
+      "38778431",
+      "27559550",
+      "41588884",
+      "37686428",
+      "41328425",
+      "11460483",
+      "42692452",
+      "28402616",
+      "40492182",
+      "8989507",
+      "35508320",
+      "42430287",
+      "37524569",
+      "28930591",
+      "40422940",
+      "35174437",
+      "39576403",
+      "35606081",
+      "42880684",
+      "42741468",
+      "39435209",
+      "27559556",
+      "41937094",
+      "32277995",
+      "41351386",
+      "21792295",
+      "42732952",
+      "33651559",
+      "30847681",
+      "39956697",
+      "10067265",
+      "41684258",
+      "37183706",
+      "38381282",
+      "27514608",
+      "42838767"
+    ],
+    "pmc": [
+      "13885016"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-2621",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.7573/dic.2026-8-4",
+        "provider": "Just Medical Media Limited",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

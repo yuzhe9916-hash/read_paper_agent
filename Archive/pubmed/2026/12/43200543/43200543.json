@@ -1,0 +1,252 @@
+{
+  "identity": {
+    "pmid": "43200543",
+    "doi": "10.1111/tpj.71289",
+    "title": "Unlocking glaucophytes' functional genomics: a gene editing protocol for Cyanophora paradoxa."
+  },
+  "content": {
+    "abstract": "Resolving the origin and early evolution of plastids requires experimental systems spanning the phylogenetic diversity of Archaeplastida. Glaucophytes, arguably described as a sister group of green plants, which includes green algae and land plants, retain a plastid that preserves bacterial traits and ancestral features informative for studying the evolutionary trajectories of plastids. The absence of efficient DNA transfection and genome engineering approaches has restricted functional analyses in non-model photosynthetic eukaryotes. To address this limitation, we developed and implemented a CRISPR-Cas9-based genome editing platform in the glaucophyte Cyanophora paradoxa. Here, we report a knockout-based strategy that confers chemical resistance. Using ribonucleoprotein delivery via electroporation, we achieved targeted disruption of the ADENINE PHOSPHORIBOSYL TRANSFERASE locus and implemented an efficient selection strategy using the 2-fluoroadenine molecule. We demonstrated that stable mutants can be generated and maintained long-term in AF6 medium. Two independent lines were described: one carrying a frameshift insertion and another harboring a 10-amino-acid insertion predicted to destabilize protein structure. Both lines were insensitive to 2-fluoroadenine and displayed normal growth relative to the wild-type strain. This work provides a long-missing toolkit for functional studies in glaucophytes and opens experimental access to key questions in plastid origin and early eukaryotic evolution.",
+    "keywords": [
+      "CRISPR-Cas9",
+      "Cyanophora paradoxa",
+      "RNP transfection",
+      "genome editing",
+      "glaucophytes"
+    ],
+    "mesh_terms": [
+      "*Cyanophora/genetics",
+      "*Gene Editing/methods",
+      "CRISPR-Cas Systems/genetics",
+      "*Genomics/methods",
+      "Plastids/genetics",
+      "Genome, Plant/genetics"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Genot, Baptiste",
+        "Onodera-Tanifuji, Naoko",
+        "Burns, John A",
+        "Maruyama, Shinichiro"
+      ],
+      "short_names": [
+        "Genot B",
+        "Onodera-Tanifuji N",
+        "Burns JA",
+        "Maruyama S"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-9070-1772",
+        "ORCID: 0000-0002-2348-8438",
+        "ORCID: 0000-0002-1128-5916"
+      ],
+      "affiliations": [
+        "Department of Integrated Biosciences, Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, Chiba, 277-8562, Japan.",
+        "Department of Integrated Biosciences, Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, Chiba, 277-8562, Japan.",
+        "Bigelow Laboratory for Ocean Sciences, East Boothbay, ME, USA.",
+        "Department of Integrated Biosciences, Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, Chiba, 277-8562, Japan."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Genot, Baptiste",
+        "short_name": "Genot B",
+        "identifiers": [
+          "0000-0001-9070-1772"
+        ],
+        "affiliations": [
+          "Department of Integrated Biosciences, Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, Chiba, 277-8562, Japan."
+        ]
+      },
+      {
+        "full_name": "Onodera-Tanifuji, Naoko",
+        "short_name": "Onodera-Tanifuji N",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Integrated Biosciences, Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, Chiba, 277-8562, Japan."
+        ]
+      },
+      {
+        "full_name": "Burns, John A",
+        "short_name": "Burns JA",
+        "identifiers": [
+          "0000-0002-2348-8438"
+        ],
+        "affiliations": [
+          "Bigelow Laboratory for Ocean Sciences, East Boothbay, ME, USA."
+        ]
+      },
+      {
+        "full_name": "Maruyama, Shinichiro",
+        "short_name": "Maruyama S",
+        "identifiers": [
+          "0000-0002-1128-5916"
+        ],
+        "affiliations": [
+          "Department of Integrated Biosciences, Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, Chiba, 277-8562, Japan."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The Plant journal : for cell and molecular biology"
+    ],
+    "journal_abbrev": [
+      "Plant J"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/17 05:43",
+    "fetched_at": "2026-12-21 07:23:42"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43200543",
+      "31098614",
+      "25281844",
+      "24680917",
+      "39377269",
+      "17827169",
+      "25017510",
+      "23212214",
+      "38952030",
+      "23844054",
+      "22344442",
+      "17174910",
+      "33142007",
+      "16051178",
+      "31728703",
+      "17443012",
+      "17141613",
+      "41475352",
+      "30610648",
+      "40923633",
+      "34550353",
+      "30871076",
+      "14708571",
+      "42214710",
+      "41627753",
+      "30043367",
+      "43044679",
+      "33074412",
+      "12664168",
+      "39647515",
+      "18612431",
+      "30610646",
+      "32002841",
+      "16527864",
+      "16032387",
+      "29332168",
+      "29019352",
+      "32694114",
+      "33842017",
+      "19883445",
+      "42052944",
+      "33418923",
+      "38502511",
+      "35950852",
+      "42926121",
+      "32887261",
+      "28387347",
+      "15695446",
+      "28289885",
+      "41159723",
+      "36812799",
+      "36995617",
+      "42470562",
+      "35766512",
+      "40088038",
+      "42310064",
+      "37773156",
+      "31446470",
+      "39579214",
+      "28129503",
+      "27165865",
+      "37131068",
+      "38468277",
+      "36995636",
+      "32601419",
+      "31903793",
+      "42635641",
+      "28499063",
+      "42285728",
+      "38220520",
+      "29898980",
+      "41586841",
+      "41485979",
+      "28382528",
+      "31129735",
+      "27151215",
+      "28430356",
+      "40389165",
+      "33445042",
+      "34376154",
+      "38773978",
+      "23551942",
+      "36613947",
+      "40014012",
+      "33004008",
+      "31602652",
+      "42955435",
+      "31282887",
+      "28712494",
+      "38557598",
+      "32833346",
+      "40380064",
+      "30610647",
+      "33398158",
+      "35258825",
+      "29572864",
+      "41524418",
+      "34236684",
+      "38407798",
+      "30511631"
+    ],
+    "review": [
+      "43200543",
+      "40923633",
+      "43044679",
+      "16032387",
+      "32694114",
+      "33842017",
+      "27165865",
+      "31903793",
+      "38220520",
+      "28430356",
+      "28712494"
+    ],
+    "pmc": [
+      "13878165"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43200543/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.1111/tpj.71289",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

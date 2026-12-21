@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43192892",
+  "title": "A straightforward and programmable in vitro reconstitution system for a type III-B CRISPR-Cas effector.",
+  "authors": "Ouchi, Ryo; Kikko, Osamu; Kagawa, Takeru; Matsumoto, Shunsuke; Gerle, Christoph; Gopalasingam, Chai C; Shigematsu, Hideki; Inanaga, Hideko; Numata, Tomoyuki",
+  "journal": "Journal of molecular biology",
+  "published_date": "2026-12-15",
+  "window": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "score": 7,
+  "one_liner_zh": "该研究通过体外重建可编程的III-B型CRISPR-Cas效应器并解析其ATP结合冷冻电镜结构，揭示了靶RNA结合触发构象变化以激活ssDNA切割和cOA合成的机制，虽非碱基编辑或交错切割，但为CRISPR效应器激活机制和工具设计提供了可迁移的结构与生化平台。",
+  "abstract": "Type III CRISPR-Cas systems are prokaryotic adaptive immune defenses in which CRISPR-Cas effectors recognize invader RNA in a sequence-specific manner, guided by a crRNA. Upon target RNA binding, the effector is activated, leading to ssDNA degradation and cyclic oligoadenylate (cOA) synthesis, using ATP as a substrate. Subsequently, cOA binds to CRISPR-Cas ancillary proteins, activating them to suppress viral propagation. The molecular properties of the type III effector may be useful for detecting target RNA. However, unlike CRISPR-Cas9, the preparation of type III effectors programmed for various target RNAs is challenging, because the effector comprises a multi-subunit protein complex and crRNA. Here, we report the in vitro reconstitution of a programmable Archaeoglobus fulgidus type III-B CRISPR-Cas (Cmr) effector and its ATP-bound cryo-EM structures, achieved by combining a pre-assembled crRNA-less Cmr complex with in vitro transcribed crRNA. Upon target RNA binding, the reconstituted effector exhibited both ssDNA degradation and cOA synthesis activities. It distinguished between self and non-self RNAs, by recognizing the 3'-flanking region of the target via the crRNA 5' tag. The structure revealed ATP binding poses in a catalytically incompetent state for cOA synthesis. Additionally, the structural analysis showed that the catalytic residues responsible for ssDNA cleavage were sequestered from the solvent, suggesting an inactive state for ssDNA degradation. These findings indicate that target RNA binding induces conformational changes of the effector, triggering antiviral responses. These findings establish a straightforward and versatile in vitro platform for programming type III CRISPR-Cas effectors to detect diverse target RNAs.",
+  "abstract_zh": "III型CRISPR-Cas系统是原核生物的适应性免疫防御机制，其中CRISPR-Cas效应器通过crRNA以序列特异性方式识别入侵者RNA。当靶RNA结合后，效应器被激活，导致单链DNA（ssDNA）降解和以ATP为底物的环状寡腺苷酸（cOA）合成。随后，cOA结合至CRISPR-Cas辅助蛋白，激活它们以抑制病毒传播。III型效应器的分子特性可能有助于靶RNA的检测。然而，与CRISPR-Cas9不同，针对各种靶RNA编程的III型效应器的制备具有挑战性，因为该效应器包含多亚基蛋白复合物和crRNA。在此，我们报告了可编程的Archaeoglobus fulgidus III-B型CRISPR-Cas（Cmr）效应器的体外重构及其ATP结合状态的冷冻电镜结构，通过将预组装的缺乏crRNA的Cmr复合物与体外转录的crRNA结合实现。在靶RNA结合后，重构的效应器表现出ssDNA降解和cOA合成两种活性。它通过crRNA 5'标签识别靶标的3'侧翼区域，从而区分自身与非自身RNA。结构揭示了ATP在催化失活状态下的结合姿态，不利于cOA合成。此外，结构分析显示负责ssDNA切割的催化残基被隔离于溶剂之外，表明ssDNA降解处于非活性状态。这些发现表明，靶RNA结合诱导效应器的构象变化，触发抗病毒反应。这些发现建立了一个简单且通用的体外平台，用于编程III型CRISPR-Cas效应器以检测多种靶RNA。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43192892/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43192892/",
+  "paper_page_path": "papers/pubmed/43192892/index.html"
+}

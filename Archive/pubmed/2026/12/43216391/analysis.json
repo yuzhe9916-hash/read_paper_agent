@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43216391",
+  "title": "Structure-guided engineering identifies an Lb2Cas12a variant with improved genome-editing specificity.",
+  "authors": "Wang, Hongjian; Liu, Huan; Lei, Jun; Chen, Peng; Zhou, Jin; Yin, Lei; Dan, Zhaokui; Sun, Zaiqiao",
+  "journal": "Biochemical and biophysical research communications",
+  "published_date": "2026-12-20",
+  "window": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "score": 8,
+  "one_liner_zh": "通过结构引导突变工程化Lb2Cas12a（K257A）提高其基因组编辑特异性，揭示K257残基与靶DNA互作决定切割保真度的分子机制，并验证其在多重编辑中的应用。",
+  "abstract": "CRISPR-Cas12a nucleases have been harnessed to manipulate mammalian genomes. However, unwanted cleavage at mismatched genomic sites remains a major challenge for precise genome editing applications. Therefore, there exists an acute need to develop Cas12a nucleases with improved target specificity. Here, we engineered Lb2Cas12a to improve its fidelity through structure-guided mutagenesis. By analyzing the Lb2Cas12a-crRNA-DNA complex structure, we identified K257 as a critical residue interacting with target DNA and generated the Lb2Cas12a-K257A variant, termed Lb2Cas12a-mut1. This variant substantially reduced genome-wide off-target editing while retaining on-target editing activity comparable to wild-type Lb2Cas12a across multiple endogenous genomic sites. Furthermore, Lb2Cas12a-mut1 enabled efficient multiplex genome editing through simultaneous disruption of Raf1 and Rxra genes in Hepa1-6 cells. Transcriptomic analysis of this dual perturbation revealed widespread gene expression changes, demonstrating the utility of Lb2Cas12a-mut1 for combinatorial gene disruption and downstream molecular profiling. Together, our findings identify K257 as a key determinant of target specificity in Lb2Cas12a and establish Lb2Cas12a-mut1 as a high-fidelity genome-editing tool for precise and multiplex genome engineering.",
+  "abstract_zh": "CRISPR-Cas12a核酸酶已被用于操纵哺乳动物基因组。然而，在错配基因组位点上的非预期切割仍然是精确基因组编辑应用中的主要挑战。因此，迫切需要开发具有更高靶标特异性的Cas12a核酸酶。在此，我们通过结构引导的诱变对Lb2Cas12a进行了工程改造，以提高其保真度。通过分析Lb2Cas12a-crRNA-DNA复合物结构，我们鉴定出K257是与靶标DNA相互作用的关键残基，并生成了Lb2Cas12a-K257A变体，命名为Lb2Cas12a-mut1。该变体在全基因组范围内显著减少了脱靶编辑，同时在多个内源基因组位点上保持了与野生型Lb2Cas12a相当的靶向编辑活性。此外，Lb2Cas12a-mut1通过在Hepa1-6细胞中同时破坏Raf1和Rxra基因，实现了高效的多重基因组编辑。对这种双重扰动进行的转录组分析揭示了广泛的基因表达变化，证明了Lb2Cas12a-mut1在组合基因破坏及下游分子分析中的实用性。综合来看，我们的发现将K257确定为Lb2Cas12a靶标特异性的关键决定因素，并确立了Lb2Cas12a-mut1作为高保真基因组编辑工具，用于精确和多重基因组工程。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43216391/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43216391/",
+  "paper_page_path": "papers/pubmed/43216391/index.html"
+}

@@ -1,0 +1,70 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no access to full methods, figures, or supplementary data
+- **Shared manuscript claim summary** The authors report that a structurally modified gRNA scaffold, predicted by RNA secondary structure analysis to be more stable than the standard scaffold, improves CRISPR/Cas9 genome editing efficiency in chicken DF-1 cells at three of four genomic target sites, with up to 2.95-fold improvement, and conclude that scaffold engineering is a viable strategy for avian genome editing.
+- **Visible evidence base** Abstract text only; no experimental details, statistical analyses, or raw data are provided
+- **Missing materials affecting confidence** Full methods, target site sequences, editing efficiency quantification approach (e.g., T7E1, Sanger sequencing, NGS), replicate numbers, statistical tests, and any control experiments
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially useful empirical observation with direct relevance to avian genome editing, a niche where scaffold engineering has not been systematically evaluated. However, the current evidence base is insufficient to assess the robustness of the claimed effect. The central limitation is that the abstract reports only a summary of outcomes without any indication of variability, statistical significance, or methodological rigor. The claim of "structural stability" is based solely on computational prediction, which is not validated experimentally. The conclusion that scaffold engineering "can substantially enhance" editing efficiency is plausible but not established from the provided material.
+- **Who would be interested in the results, and why** Researchers working on genome editing in poultry and other avian species, particularly those developing transgenic or gene-edited chickens for agricultural or biomedical applications. The work may also interest the broader CRISPR tool-development community, though the avian-specific focus narrows the immediate audience.
+- **Major strengths** The study addresses a relevant gap by testing a known optimization strategy in a species where it has not been previously applied. The use of four independent genomic target sites is a reasonable design choice to assess generalizability. The reported effect size (up to 2.95-fold) is substantial and, if reproducible, would be practically meaningful.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Statistical robustness
+  - **Claim pointer** "The engineered scaffold outperformed the standard scaffold at three of the four target sites, improving genome editing efficiency by up to 2.95-fold."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract provides no information on the number of biological or technical replicates, the variance across replicates, or whether the observed differences were statistically tested. Without this information, the reported improvements at three of four sites cannot be distinguished from stochastic variation, particularly given that the fourth site showed no improvement.
+  - **Why it matters** The core conclusion rests on the reliability of the efficiency differences. If the effect is not statistically robust, the recommendation to adopt scaffold engineering in avian systems is not supported.
+  - **Resolution test** Provide replicate numbers, variance measures, and statistical comparisons (e.g., t-test or ANOVA with appropriate corrections) for each target site. The claim is established only if the improvements are significant at the reported sites.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Mechanistic support
+  - **Claim pointer** "RNA secondary structure prediction suggested that the modified scaffold was more structurally stable than the standard scaffold."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The only mechanistic evidence offered is a computational prediction of structural stability. No experimental validation (e.g., RNA structure probing, functional assays linking stability to activity) is described. The link between predicted stability and observed editing efficiency is therefore correlational at best.
+  - **Why it matters** The abstract frames structural stability as the explanatory mechanism for improved editing. Without experimental support, the mechanism remains speculative, and alternative explanations (e.g., altered interactions with Cas9 or cellular factors) are not excluded.
+  - **Resolution test** Include experimental validation of the structural difference, or temper the mechanistic claim to state that the modified scaffold is associated with improved efficiency without attributing causality to predicted stability.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Generalizability
+  - **Claim pointer** "structural optimization of the gRNA scaffold can substantially enhance CRISPR/Cas9-mediated genome editing efficiency in chicken cells and provide a rationale for the broader adoption of scaffold engineering strategies in avian genome editing."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The study is limited to a single cell line (DF-1) and a single delivery method (not specified in the abstract). The conclusion advocating "broader adoption" in avian genome editing extends beyond the evidence base, which does not include primary cells, embryos, or in vivo contexts.
+  - **Why it matters** DF-1 is an immortalized cell line and may not reflect editing efficiencies in biologically relevant avian systems such as primordial germ cells or embryos. Overgeneralization could mislead researchers considering scaffold engineering for applied avian editing.
+  - **Resolution test** Either restrict the conclusion to DF-1 cells or provide additional data in more relevant avian cell types or developmental stages.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Reporting transparency
+  - **Affected element** Target site selection
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract does not state how the four target sites were chosen or whether they differ in chromatin context, sequence composition, or baseline editing efficiency.
+  - **Required correction** Briefly describe target site selection criteria and any relevant features in the abstract or methods.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Quantification methodology
+  - **Affected element** Editing efficiency measurement
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The method used to quantify editing efficiency is not stated. Different quantification approaches (e.g., T7E1 vs. NGS) can yield substantially different estimates.
+  - **Required correction** Specify the quantification method in the abstract or ensure it is clearly stated in the methods.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Effect size interpretation
+  - **Affected element** "up to 2.95-fold" claim
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The "up to" phrasing highlights the best-performing site, which may not represent typical performance. The range of improvements across the three positive sites is not reported.
+  - **Required correction** Report the fold-improvement range or individual values for all sites to give a more balanced picture.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (statistical robustness) and R1-M2 (mechanistic support) must be addressed. R1-M3 is important for scoping the conclusions but is not strictly blocking.
+- **Assessment against Nature-style criteria** Originality: moderate. The application of scaffold engineering to avian cells is novel, but the underlying concept is established in other systems. Scientific importance: limited at present. The finding is incremental and would be of interest mainly to the avian editing community. Interdisciplinary readership: low. The work is unlikely to attract readers beyond genome editing and poultry science. Technical soundness: not assessable from the abstract. The absence of statistical and methodological detail prevents evaluation. Readability for nonspecialists: adequate. The abstract is clear and concise, though some technical terms (e.g., "scaffold") are not defined for a general audience.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract reports a potentially interesting observation, but the lack of statistical detail and mechanistic validation means the core claims cannot be evaluated. A revised version with full experimental details and appropriately scoped conclusions could change this assessment.
+
+## Risk / unsupported claims
+- The claim that the modified scaffold is "more structurally stable" is unsupported beyond computational prediction.
+- The claim that scaffold engineering "can substantially enhance" editing efficiency is not supported without statistical evidence.
+- The recommendation for "broader adoption" of scaffold engineering in avian genome editing is not supported by the single cell line tested.
+- The generalizability of the findings to other chicken cell types or in vivo contexts is not assessable from the abstract.

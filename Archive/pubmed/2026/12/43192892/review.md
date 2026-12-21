@@ -1,0 +1,76 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as stated in the abstract; no evaluation of methods, data quality, or statistical rigor possible from the supplied material
+- **Shared manuscript claim summary** The authors report an in vitro reconstitution system for the *Archaeoglobus fulgidus* type III-B CRISPR-Cas (Cmr) effector, achieved by combining a pre-assembled crRNA-less Cmr complex with in vitro transcribed crRNA. The reconstituted effector exhibits both ssDNA degradation and cOA synthesis activities upon target RNA binding, distinguishes self from non-self RNAs via the crRNA 5' tag, and its cryo-EM structures reveal ATP binding poses in a catalytically incompetent state for cOA synthesis, with catalytic residues for ssDNA cleavage sequestered from solvent. The authors conclude that target RNA binding induces conformational changes triggering antiviral responses, and that the system establishes a straightforward and versatile in vitro platform for programming type III effectors for RNA detection.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary materials provided
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, experimental methods, cryo-EM data processing details, activity assay protocols, statistical analyses, and structural validation metrics
+
+## Reviewer
+- **Overall assessment** The abstract describes a potentially valuable technical advance in the type III CRISPR-Cas field, addressing a real bottleneck in effector programming. The conceptual approach of combining a crRNA-less complex with in vitro transcribed crRNA is logical and, if robust, would be of interest to the CRISPR diagnostics and RNA detection communities. However, the abstract alone provides insufficient evidence to evaluate the strength of the structural claims, the rigor of the activity assays, or the generalizability of the reconstitution approach. The claim that the system is "straightforward and versatile" is not yet established from the provided material.
+- **Who would be interested in the results, and why** Researchers working on CRISPR-Cas biology, particularly type III systems; developers of nucleic acid detection platforms; structural biologists studying multi-subunit CRISPR effector complexes; and synthetic biologists interested in programmable RNA-guided protein complexes. The potential for a simplified reconstitution route to type III effectors would be of practical value to these communities.
+- **Major strengths** The abstract addresses a genuine technical gap in the field, namely the difficulty of preparing type III effectors programmed for arbitrary target RNAs. The combination of functional assays with cryo-EM structural analysis is a strong experimental design. The observation of distinct catalytic states for the two activities (cOA synthesis and ssDNA cleavage) is mechanistically informative.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The claim that the reconstituted effector exhibits both ssDNA degradation and cOA synthesis activities upon target RNA binding.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract states that the reconstituted effector exhibited both activities, but provides no quantitative data, no comparison to a positive control (e.g., endogenously assembled effector), and no information on the magnitude or specificity of the observed activities. Without knowing the specific activity, turnover rates, or signal-to-background ratios, it is impossible to assess whether the reconstitution yields a fully functional effector or a partially active species.
+  - **Why it matters** The central claim of the paper is that the reconstitution system produces a functional, programmable effector. If the activities are substantially lower than those of the native complex, the utility of the platform for downstream applications would be compromised.
+  - **Resolution test** Provide quantitative activity data (e.g., cleavage kinetics, cOA production rates) for the reconstituted effector compared to a native or previously characterized control, with appropriate replicates and statistical analysis.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Structural claim support
+  - **Claim pointer** The claim that the cryo-EM structures reveal ATP binding poses in a catalytically incompetent state for cOA synthesis, and that catalytic residues for ssDNA cleavage are sequestered from solvent.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract reports cryo-EM structures but provides no resolution information, no description of the conformational states captured, and no validation metrics. The interpretation that the observed states are "catalytically incompetent" and "inactive" requires structural evidence that the conformations are physiologically relevant and not artifacts of the reconstitution or grid preparation. Without knowing the number of particles, resolution, or whether multiple conformations were observed, the structural conclusions cannot be evaluated.
+  - **Why it matters** The mechanistic conclusion that target RNA binding induces conformational changes triggering antiviral responses rests on the structural data. If the structures are at insufficient resolution or represent non-physiological states, the mechanistic narrative is unsupported.
+  - **Resolution test** Provide cryo-EM data quality metrics (resolution, particle numbers, map-to-model validation), a description of the conformational states observed, and a clear structural comparison between the apo, RNA-bound, and ATP-bound states to support the conformational change claim.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Generalizability claim
+  - **Claim pointer** The claim that the system establishes a "straightforward and versatile in vitro platform for programming type III CRISPR-Cas effectors to detect diverse target RNAs."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract describes reconstitution of a single effector from a single organism (A. fulgidus Cmr). The claim of versatility and generalizability to "diverse target RNAs" and, by implication, to other type III systems, is not supported by evidence from the abstract. No data are presented on multiple targets, multiple crRNAs, or other type III subtypes.
+  - **Why it matters** The broader impact of the work depends on whether the reconstitution approach is transferable. If the method only works for this specific complex under these specific conditions, the platform claim is overstated.
+  - **Resolution test** Demonstrate reconstitution with multiple crRNA sequences targeting different RNAs, and ideally with at least one additional type III effector complex, to support the generalizability claim.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Self/non-self discrimination mechanism
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract states that the effector "distinguished between self and non-self RNAs, by recognizing the 3'-flanking region of the target via the crRNA 5' tag." This is stated as a single mechanism, but the relationship between the 3'-flanking region recognition and the 5' tag is not fully explained. It is unclear whether the 5' tag base-pairs with the 3'-flanking region or whether the recognition is indirect.
+  - **Required correction** Clarify the molecular basis of self/non-self discrimination, specifying whether the crRNA 5' tag directly base-pairs with the target 3'-flanking region or whether the discrimination arises from a structural rearrangement.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Terminology
+  - **Affected element** "Catalytically incompetent state"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The phrase "catalytically incompetent state" is used to describe the ATP binding pose. This is a structural interpretation that may be better described as a "pre-catalytic" or "non-productive" binding mode, depending on the actual structural data. The term "incompetent" implies a definitive functional assessment that may not be directly testable from a single structure.
+  - **Required correction** Consider using more neutral structural terminology (e.g., "non-productive binding mode") unless functional data directly demonstrate that the observed state cannot proceed to catalysis.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Comparison to existing systems
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not mention how this reconstitution approach compares to previously reported methods for assembling type III effectors or other multi-subunit CRISPR complexes. A brief statement of novelty relative to prior work would help position the contribution.
+  - **Required correction** Add a sentence in the abstract or introduction noting prior assembly strategies and the specific advantage of the present approach.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (activity quantification), R1-M2 (structural validation), R1-M3 (generalizability evidence)
+- **Assessment against Nature-style criteria** 
+  - Originality: The approach of combining a pre-assembled crRNA-less complex with in vitro transcribed crRNA is a reasonable technical innovation, though the abstract does not fully establish how this differs from prior assembly strategies. Moderate originality.
+  - Scientific importance: Type III effector programming is a recognized bottleneck; a robust solution would be valuable. However, the importance of the specific mechanistic findings (ATP binding pose, sequestered catalytic residues) is not yet clear from the abstract alone.
+  - Interdisciplinary readership: The work would appeal to CRISPR biologists, structural biologists, and diagnostics developers. The abstract is written accessibly, but the significance for non-specialists is not strongly articulated.
+  - Technical soundness: Cannot be assessed from the abstract. The absence of any quantitative data or structural metrics is a significant limitation.
+  - Readability for nonspecialists: The abstract is clear and logically structured, with appropriate context for the type III system. Technical terms are used appropriately.
+- **Recommendation posture** Currently not established from the provided evidence. The conceptual approach is promising and the work may be of interest, but the abstract alone does not provide sufficient evidence to support the central claims of functionality, structural interpretation, or generalizability. A full manuscript with quantitative data and structural validation would be required to assess whether the case is made.
+
+## Risk / unsupported claims
+- The claim that the reconstituted effector exhibits both ssDNA degradation and cOA synthesis activities is unsupported without quantitative data.
+- The structural interpretation that ATP is bound in a "catalytically incompetent state" and that ssDNA cleavage catalytic residues are "sequestered from the solvent" is unsupported without resolution and validation metrics.
+- The claim that target RNA binding induces conformational changes triggering antiviral responses is a mechanistic inference not directly demonstrated in the abstract.
+- The claim that the system is a "straightforward and versatile in vitro platform" for diverse target RNAs is unsupported; only a single effector and no target diversity data are presented.
+- The generalizability of the reconstitution approach to other type III systems is not addressed.

@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43195793",
+  "title": "CRISPR variants with altered affinities to DNA targets containing epigenetically modified and unmodified PAMs.",
+  "authors": "Han, Linna; Keung, Albert J",
+  "journal": "PeerJ",
+  "published_date": "2026-12-16",
+  "window": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "score": 8,
+  "one_liner_zh": "该研究通过结构引导突变和荧光偏振定量分析，系统探究了SpCas9及Cas12a对含表观遗传修饰PAM的DNA靶标的结合亲和力与切割活性，揭示了关键残基在PAM识别中的机制作用，直接关联CRISPR-Cas的分子识别机制与碱基编辑工具设计。",
+  "abstract": "The recognition of the protospacer adjacent motif (PAM) is a vital initial step in the binding of Cas9 to specific DNA sequences. Early and continuing efforts in the field have sought to expand the PAM promiscuity of CRISPR systems towards the goal of being able to universally target any site in any genome. Conversely, there are also applications in which enhancing or tuning the discrimination of CRISPR systems towards specific PAMs could be useful, including in molecular diagnostics and synthetic biology circuits. Here we investigate how new structure guided Cas9 mutations alter their relative and absolute binding affinities to DNA targets containing different PAMs. Given the importance of epigenetic modifications in homeostatic mechanisms as well as their altered states in pathological conditions, we expand our analysis to assess binding affinities to DNA targets containing epigenetically modified PAMs. Supporting this work, we report a fluorescence polarization (FP)-based assay optimized to reduce background non-specific binding. Using this assay, we first quantify the binding affinities of SpCas9 and four high fidelity variants to canonical and non-canonical PAMs in the context of these DNA targets, finding that increasing fidelity reduces overall binding affinities to all PAMs. We then engineer thirteen new Cas9 variants and measure their affinities to DNA targets containing PAMs including methylated and hydroxymethylated PAMs. Our results reveal that residues 1,320 and 1,322 are critical for PAM recognition and DNA target binding, with residue 1,323 further modulating these effects. Substituting alanine with arginine at these positions significantly enhances binding affinities, whereas substituting with glutamic acid drastically reduces affinities. The functional effects of these mutations were further evaluated using a yeast GFP reporter assay. However, none of the engineered variants significantly improved discrimination between modified and unmodified cytosines compared with wild-type SpCas9. Additionally, using both FP and DETECTR assays, we find that LbCas12a has enhanced binding and trans-cleavage activity toward DNA targets containing methylated and hydroxymethylated PAMs (TTTmC and TTThmC) compared to an unmodified PAM (TTTC). This work contributes new quantitative insights into our fundamental knowledge of CRISPR-Cas systems as well as expands our understanding into their interactions with epigenetically modified DNA.",
+  "abstract_zh": "前间隔区邻近基序（PAM）的识别是Cas9结合特定DNA序列的关键初始步骤。该领域早期及持续的研究努力旨在扩展CRISPR系统的PAM混杂性，以实现普遍靶向任何基因组中任意位点的目标。相反，在某些应用中，增强或调节CRISPR系统对特定PAM的区分能力也可能具有用途，包括分子诊断和合成生物学回路。在此，我们研究了新结构引导的Cas9突变如何改变其对含有不同PAM的DNA靶标的相对和绝对结合亲和力。鉴于表观遗传修饰在稳态机制中的重要性及其在病理条件下的改变状态，我们扩展分析以评估对含有表观遗传修饰PAM的DNA靶标的结合亲和力。为支持这项工作，我们报告了一种优化的荧光偏振（FP）检测方法，以减少背景非特异性结合。利用该检测方法，我们首先量化了SpCas9及四种高保真变体在含有典型和非典型PAM的DNA靶标背景下对这些PAM的结合亲和力，发现增加保真度会降低对所有PAM的整体结合亲和力。随后，我们设计了十三个新的Cas9变体，并测量它们对含有包括甲基化和羟甲基化PAM在内的DNA靶标的亲和力。我们的结果表明，第1,320和1,322位残基对PAM识别和DNA靶标结合至关重要，而第1,323位残基进一步调节这些效应。在这些位置将丙氨酸替换为精氨酸可显著增强结合亲和力，而替换为谷氨酸则大幅降低亲和力。这些突变的功能效应进一步通过酵母GFP报告基因检测进行了评估。然而，与野生型SpCas9相比，所设计的变体均未显著改善对修饰和未修饰胞嘧啶的区分能力。此外，利用FP和DETECTR检测，我们发现LbCas12a对含有甲基化和羟甲基化PAM（TTTmC和TTThmC）的DNA靶标具有增强的结合和反式切割活性，相较于未修饰的PAM（TTTC）。这项工作为我们对CRISPR-Cas系统的基础知识提供了新的定量见解，并扩展了对其与表观遗传修饰DNA相互作用的理解。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43195793/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43195793/",
+  "paper_page_path": "papers/pubmed/43195793/index.html"
+}

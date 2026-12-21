@@ -1,0 +1,296 @@
+{
+  "identity": {
+    "pmid": "43185883",
+    "doi": "10.1093/plphys/kiag918",
+    "title": "Endoplasmic Reticulum Stress-Responsive Regulator OsbZIP39 Maintains Phosphate Homeostasis by Regulating OsSPX2 in Rice."
+  },
+  "content": {
+    "abstract": "Phosphorus (P), is an essential macronutrient for rice growth and yield, but low P bioavailability in agricultural soils severely limits global cereal production and threatens sustainable agriculture. While P deprivation is known to induce endoplasmic reticulum (ER) stress in plants, the molecular mechanism linking ER stress to P homeostasis regulation in rice remains largely unclear. Here, we report that OsbZIP39, an ER membrane-resident transcription factor responsive to ER stress, exhibits basal nuclear activity even under P-sufficient conditions-and its nuclear translocation is further enhanced by P deficiency-and directly activates OsSPX2 transcription by binding to a conserved ER stress-responsive cis-element in its promoter. Knockout of OsbZIP39 significantly enhances root-to-shoot P translocation, confirming OsbZIP39 as a negative regulator of systemic P homeostasis. The phenotypic divergence between wild-type and osbzip39 shows that basal OsbZIP39 activity constitutively represses excessive P uptake under P-sufficient conditions; the narrower mutant-WT gap under P deficiency indicates that this repression is not stress-amplified. Haplotype analysis of the 3K Rice Genome Database identified three major haplotypes, with the japonica-dominant Hap3 (identical to the Nipponbare reference sequence) carrying a lysine-to-glutamate substitution. Although population structure complicates direct comparisons among natural accessions, CRISPR/Cas9-mediated replacement of the indica Hap2 with japonica Hap3 in the elite cultivar Wuxiangsimiao (WXSMJap) confirmed improved P translocation efficiency and a significant reduction in plant height, but no significant yield penalty, providing functional evidence for the allelic effect. Collectively, our findings provide evidence for an OsbZIP39-OsSPX2 module that link ER stress-related signaling to P homeostasis, and highlight OsbZIP39Hap3 as a valuable haplotype for breeding P-efficient rice varieties. This work also provides a theoretical framework for understanding crosstalk between nutrient stress and ER stress pathways.",
+    "keywords": [
+      "OsSPX2",
+      "OsbZIP39",
+      "ER stress",
+      "P translocation",
+      "rice"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Fang, Zhiqiang",
+        "Yang, Wu",
+        "Wang, Shiguang",
+        "He, Xiuying",
+        "Zeng, Xuan",
+        "Xia, Kuaifei",
+        "Li, Jian",
+        "Zhang, Mingyong"
+      ],
+      "short_names": [
+        "Fang Z",
+        "Yang W",
+        "Wang S",
+        "He X",
+        "Zeng X",
+        "Xia K",
+        "Li J",
+        "Zhang M"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-5464-9276",
+        "ORCID: 0000-0002-0900-453X",
+        "ORCID: 0000-0001-5152-5067",
+        "ORCID: 0000-0002-7431-1931",
+        "ORCID: 0000-0001-5613-6458"
+      ],
+      "affiliations": [
+        "Guangdong Provincial Key Laboratory of Applied Botany, State Key Laboratory of Plant Diversity and Specialty Crops, South China Botanical Garden, Chinese Academy of Sciences, Guangzhou 510650, China.",
+        "South China National Botanical Garden, Guangzhou 510650, China.",
+        "University of Chinese Academy of Sciences, Beijing 101408, China.",
+        "Rice Research Institute, Guangdong Academy of Agricultural Sciences, Guangzhou 510640, China.",
+        "Rice Research Institute, Guangdong Academy of Agricultural Sciences, Guangzhou 510640, China.",
+        "Rice Research Institute, Guangdong Academy of Agricultural Sciences, Guangzhou 510640, China.",
+        "Guangdong Provincial Key Laboratory of Applied Botany, State Key Laboratory of Plant Diversity and Specialty Crops, South China Botanical Garden, Chinese Academy of Sciences, Guangzhou 510650, China.",
+        "South China National Botanical Garden, Guangzhou 510650, China.",
+        "Guangdong Provincial Key Laboratory of Applied Botany, State Key Laboratory of Plant Diversity and Specialty Crops, South China Botanical Garden, Chinese Academy of Sciences, Guangzhou 510650, China.",
+        "South China National Botanical Garden, Guangzhou 510650, China.",
+        "Guangdong Provincial Key Laboratory of Applied Botany, State Key Laboratory of Plant Diversity and Specialty Crops, South China Botanical Garden, Chinese Academy of Sciences, Guangzhou 510650, China.",
+        "South China National Botanical Garden, Guangzhou 510650, China.",
+        "Guangdong Provincial Key Laboratory of Applied Botany, State Key Laboratory of Plant Diversity and Specialty Crops, South China Botanical Garden, Chinese Academy of Sciences, Guangzhou 510650, China.",
+        "South China National Botanical Garden, Guangzhou 510650, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Fang, Zhiqiang",
+        "short_name": "Fang Z",
+        "identifiers": [
+          "0000-0001-5464-9276"
+        ],
+        "affiliations": [
+          "Guangdong Provincial Key Laboratory of Applied Botany, State Key Laboratory of Plant Diversity and Specialty Crops, South China Botanical Garden, Chinese Academy of Sciences, Guangzhou 510650, China.",
+          "South China National Botanical Garden, Guangzhou 510650, China.",
+          "University of Chinese Academy of Sciences, Beijing 101408, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Wu",
+        "short_name": "Yang W",
+        "identifiers": [
+          "0000-0002-0900-453X"
+        ],
+        "affiliations": [
+          "Rice Research Institute, Guangdong Academy of Agricultural Sciences, Guangzhou 510640, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Shiguang",
+        "short_name": "Wang S",
+        "identifiers": [],
+        "affiliations": [
+          "Rice Research Institute, Guangdong Academy of Agricultural Sciences, Guangzhou 510640, China."
+        ]
+      },
+      {
+        "full_name": "He, Xiuying",
+        "short_name": "He X",
+        "identifiers": [],
+        "affiliations": [
+          "Rice Research Institute, Guangdong Academy of Agricultural Sciences, Guangzhou 510640, China."
+        ]
+      },
+      {
+        "full_name": "Zeng, Xuan",
+        "short_name": "Zeng X",
+        "identifiers": [],
+        "affiliations": [
+          "Guangdong Provincial Key Laboratory of Applied Botany, State Key Laboratory of Plant Diversity and Specialty Crops, South China Botanical Garden, Chinese Academy of Sciences, Guangzhou 510650, China.",
+          "South China National Botanical Garden, Guangzhou 510650, China."
+        ]
+      },
+      {
+        "full_name": "Xia, Kuaifei",
+        "short_name": "Xia K",
+        "identifiers": [
+          "0000-0001-5152-5067"
+        ],
+        "affiliations": [
+          "Guangdong Provincial Key Laboratory of Applied Botany, State Key Laboratory of Plant Diversity and Specialty Crops, South China Botanical Garden, Chinese Academy of Sciences, Guangzhou 510650, China.",
+          "South China National Botanical Garden, Guangzhou 510650, China."
+        ]
+      },
+      {
+        "full_name": "Li, Jian",
+        "short_name": "Li J",
+        "identifiers": [
+          "0000-0002-7431-1931"
+        ],
+        "affiliations": [
+          "Guangdong Provincial Key Laboratory of Applied Botany, State Key Laboratory of Plant Diversity and Specialty Crops, South China Botanical Garden, Chinese Academy of Sciences, Guangzhou 510650, China.",
+          "South China National Botanical Garden, Guangzhou 510650, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Mingyong",
+        "short_name": "Zhang M",
+        "identifiers": [
+          "0000-0001-5613-6458"
+        ],
+        "affiliations": [
+          "Guangdong Provincial Key Laboratory of Applied Botany, State Key Laboratory of Plant Diversity and Specialty Crops, South China Botanical Garden, Chinese Academy of Sciences, Guangzhou 510650, China.",
+          "South China National Botanical Garden, Guangzhou 510650, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Plant physiology"
+    ],
+    "journal_abbrev": [
+      "Plant Physiol"
+    ],
+    "pub_date": "2026 Dec 14",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/14 17:33",
+    "fetched_at": "2026-12-21 07:23:42"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43185883",
+      "22084314",
+      "38944994",
+      "36738935",
+      "43168338",
+      "27499678",
+      "39693105",
+      "36719671",
+      "42475469",
+      "34154533",
+      "42066816",
+      "24153418",
+      "31896032",
+      "42019009",
+      "23331932",
+      "29562647",
+      "43120230",
+      "24742282",
+      "42320830",
+      "35275352",
+      "25035425",
+      "40438160",
+      "42750206",
+      "41724244",
+      "39198267",
+      "41549841",
+      "41784822",
+      "38498220",
+      "41476369",
+      "41782340",
+      "23518586",
+      "24829353",
+      "42002136",
+      "37940897",
+      "40457783",
+      "42176204",
+      "42033472",
+      "41216664",
+      "38396854",
+      "42353597",
+      "42593050",
+      "39519225",
+      "42531614",
+      "42388141",
+      "42374238",
+      "41326857",
+      "26082401",
+      "40470919",
+      "35705042",
+      "42510830",
+      "42062868",
+      "34645406",
+      "35742880",
+      "37794682",
+      "42894437",
+      "42585345",
+      "41428253",
+      "42653470",
+      "42296958",
+      "42105408",
+      "15899857",
+      "36812961",
+      "40045220",
+      "24284796",
+      "20035315",
+      "22050533",
+      "18308732",
+      "42159719",
+      "32851973",
+      "42776219",
+      "28713404",
+      "41718351",
+      "42998150",
+      "41962861",
+      "34523389",
+      "28550061",
+      "40949556",
+      "43168091",
+      "42739319",
+      "42938364",
+      "42165241",
+      "42525257",
+      "41273775",
+      "42159687",
+      "41006468",
+      "39369362",
+      "39126552",
+      "33130892",
+      "38829837",
+      "42587388",
+      "41679599",
+      "41763554",
+      "40780576",
+      "38019652",
+      "39907292",
+      "26687010",
+      "30510038",
+      "40721639",
+      "42939549",
+      "40466962"
+    ],
+    "review": [
+      "43185883",
+      "38396854"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1548",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/plphys/article-lookup/doi/10.1093/plphys/kiag918",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

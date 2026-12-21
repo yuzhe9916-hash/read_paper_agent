@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43188001",
+  "title": "Candidate gene FLBOA9 identified by genome-wide association acts as a negative regulator for leaf angle of functional leaves in rice.",
+  "authors": "Ding, Yizhuo; Jiang, Hui; Geng, Yu; Zhang, Yanan; Li, Bingxian; Yao, Qiqi; Ang, Yang; Yang, Zhen; Liu, Erbao",
+  "journal": "BMC plant biology",
+  "published_date": "2026-12-15",
+  "window": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "score": 3,
+  "one_liner_zh": "该研究通过GWAS鉴定水稻叶角负调控基因FLBOA9，并用CRISPR/Cas9验证其功能，但仅将CRISPR作为基因敲除工具，未涉及切割机制、碱基编辑或交错断裂等分子机制研究，与本课题核心方向关联较弱。",
+  "abstract": "BACKGROUND: With the continuous growth of the global population, steadily increasing rice yield is crucial for ensuring food security. The leaf angles of the top three functional leaves of rice directly determine the canopy structure and photosynthetic capacity of the population. Therefore, optimizing the angles of functional leaves is a key approach to developing an ideal plant type and boosting rice yield. Nevertheless, the complex genetic basis governing this trait remains to be further elucidated. RESULTS: In this study, 437 rice accessions were selected to detect the candidate genes controlling the base and opening angle of the top three functional leaves by genome-wide association study (GWAS) based on 3,172,711 high-quality single nucleotide polymorphisms (SNPs). A total of 44 significant loci were identified in both the general linear model (GLM) and the mixed linear model (MLM). Among them, 36 loci were newly discovered in this study. At the same time, two significant sites were co-located in the base and opening angle of the third leaf from the top, which were renamed as qFLBOA3 and qFLBOA9. Based on functional annotation and haplotype analysis of the genes in the physical location of QTLs, the gene Functional Leaf Base and Opening Angle 9 (FLBOA9) was verified by CRISPR/Cas9 technology as a negative regulatory factor of the leaf angle trait in functional leaves of rice. On this basis, multi-gene pyramiding breeding prediction was further performed using the elite alleles of FLBOA9, LG5, LC2, and FIB under three crossing strategies, which theoretically project further reductions in leaf angle. CONCLUSIONS: This study demonstrates that FLBOA9 is a key negative regulator of functional-leaf angle, and based on the results of superior alleles, three hybridization schemes were designed to conduct multi-gene pyramiding prediction, aiming at developing compact plant architecture for improving light‑use efficiency and further raising grain yield.",
+  "abstract_zh": "背景：随着全球人口的持续增长，稳步提高水稻产量对于确保粮食安全至关重要。水稻顶部三片功能叶的叶角直接决定群体的冠层结构和光合能力。因此，优化功能叶角度是培育理想株型和提高水稻产量的关键途径。然而，控制该性状的复杂遗传基础仍有待进一步阐明。结果：本研究选取437份水稻种质，基于3,172,711个高质量单核苷酸多态性（SNPs）进行全基因组关联分析（GWAS），以检测控制顶部三片功能叶基部角和开张角的候选基因。在一般线性模型（GLM）和混合线性模型（MLM）中，共鉴定出44个显著位点。其中，36个位点为本研究新发现。同时，两个显著位点被共定位在顶部第三叶的基部角和开张角中，分别命名为qFLBOA3和qFLBOA9。基于QTL物理位置内基因的功能注释和单倍型分析，基因功能叶基部角和开张角9（FLBOA9）通过CRISPR/Cas9技术被验证为水稻功能叶叶角性状的负调控因子。在此基础上，利用FLBOA9、LG5、LC2和FIB的优良等位基因，在三种杂交策略下进一步进行多基因聚合育种预测，理论上可进一步减少叶角。结论：本研究证明FLBOA9是功能叶叶角的关键负调控因子，并基于优良等位基因的结果，设计了三种杂交方案进行多基因聚合预测，旨在开发紧凑株型以提高光能利用效率并进一步提高籽粒产量。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43188001/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43188001/",
+  "paper_page_path": "papers/pubmed/43188001/index.html"
+}

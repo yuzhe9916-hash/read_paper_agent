@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unlocking glaucophytes&#39; functional genomics: a gene editing protocol for Cyanophora paradoxa. · CRISPR and repair</title>
+  <link rel="stylesheet" href="/read_paper_agent/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/read_paper_agent/">CRISPR and repair</a>
+    <nav>
+      <a href="/read_paper_agent/">本周</a>
+      <a href="/read_paper_agent/archive.html">归档</a>
+      <a href="/read_paper_agent/search.html">搜索</a>
+    </nav>
+  </header>
+  <main>
+<article class="paper">
+  <div class="paper-head">
+    <span class="score score-mid">5</span>
+    <div>
+      <h1>Unlocking glaucophytes&#39; functional genomics: a gene editing protocol for Cyanophora paradoxa.</h1>
+      <div class="meta">Genot, Baptiste; Onodera-Tanifuji, Naoko; Burns, John A; Maruyama, Shinichiro</div>
+      <div class="meta muted">
+        
+        <span class="journal">The Plant journal : for cell and molecular biology</span>
+        · 2026-12-17
+         · 全文(pmc)
+         · <a href="https://pubmed.ncbi.nlm.nih.gov/43200543/">原文</a>
+      </div>
+      <p class="one-liner">该文在灰胞藻Cyanophora paradoxa中建立CRISPR-Cas9基因编辑平台，虽涉及Cas9切割和编辑产物，但侧重工具开发与表型筛选，缺乏对切割/编辑分子机制的深入分析。</p>
+    </div>
+  </div>
+  
+  <section>
+    <h2>摘要</h2>
+    <div class="md">Resolving the origin and early evolution of plastids requires experimental systems spanning the phylogenetic diversity of Archaeplastida. Glaucophytes, arguably described as a sister group of green plants, which includes green algae and land plants, retain a plastid that preserves bacterial traits and ancestral features informative for studying the evolutionary trajectories of plastids. The absence of efficient DNA transfection and genome engineering approaches has restricted functional analyses in non-model photosynthetic eukaryotes. To address this limitation, we developed and implemented a CRISPR-Cas9-based genome editing platform in the glaucophyte Cyanophora paradoxa. Here, we report a knockout-based strategy that confers chemical resistance. Using ribonucleoprotein delivery via electroporation, we achieved targeted disruption of the ADENINE PHOSPHORIBOSYL TRANSFERASE locus and implemented an efficient selection strategy using the 2-fluoroadenine molecule. We demonstrated that stable mutants can be generated and maintained long-term in AF6 medium. Two independent lines were described: one carrying a frameshift insertion and another harboring a 10-amino-acid insertion predicted to destabilize protein structure. Both lines were insensitive to 2-fluoroadenine and displayed normal growth relative to the wild-type strain. This work provides a long-missing toolkit for functional studies in glaucophytes and opens experimental access to key questions in plastid origin and early eukaryotic evolution.</div>
+  </section>
+  
+  
+  <section>
+    <h2>摘要翻译</h2>
+    <div class="md">解析质体的起源和早期演化需要跨越Archaeplastida系统发育多样性的实验系统。Glaucophytes，可被描述为绿色植物（包括绿藻和陆地植物）的姊妹群，保留了一种质体，该质体保存了细菌特征和祖先性状，为研究质体的演化轨迹提供了信息。缺乏高效的DNA转染和基因组工程方法限制了非模式光合真核生物的功能分析。为解决这一限制，我们开发并实施了一种基于CRISPR-Cas9的基因组编辑平台，应用于glaucophyte Cyanophora paradoxa。在此，我们报告了一种赋予化学抗性的敲除策略。通过电穿孔递送核糖核蛋白，我们实现了对腺嘌呤磷酸核糖转移酶（ADENINE PHOSPHORIBOSYL TRANSFERASE）位点的靶向破坏，并利用2-氟腺嘌呤分子实施了一种高效选择策略。我们证明了稳定突变体可以在AF6培养基中生成并长期维持。描述了两个独立品系：一个携带移码插入，另一个携带预测会破坏蛋白质结构的10个氨基酸插入。两个品系均对2-氟腺嘌呤不敏感，且相对于野生型菌株表现出正常生长。这项工作为glaucophytes的功能研究提供了一种长期缺失的工具包，并为质体起源和早期真核演化的关键问题打开了实验通道。</div>
+  </section>
+  
+  
+  <section>
+    <h2>Paper Card</h2>
+    <div class="md"><h2>01 基本信息</h2>
+<ul>
+<li><strong>标题</strong>：Unlocking glaucophytes' functional genomics: a gene editing protocol for Cyanophora paradoxa</li>
+<li><strong>作者</strong>：Genot, Baptiste; Onodera-Tanifuji, Naoko; Burns, John A; Maruyama, Shinichiro</li>
+<li><strong>单位</strong>：未提供（根据内容推测为日本及美国合作团队，具体单位未在摘要中列出）</li>
+<li><strong>期刊/平台</strong>：The Plant Journal (for cell and molecular biology)</li>
+<li><strong>年份</strong>：2026（在线发表日期 2026-12-17）</li>
+<li><strong>论文类型</strong>：方法学/技术报告（protocol development + proof-of-principle）</li>
+<li><strong>领域</strong>：非模式光合真核生物功能基因组学；CRISPR-Cas9 基因编辑；灰胞藻（glaucophytes）；质体起源与早期真核演化</li>
+<li><strong>关键词</strong>：CRISPR-Cas9、Cyanophora paradoxa、glaucophytes、APT、2-fluoroadenine、RNP、electroporation、基因敲除</li>
+<li><strong>DOI</strong>：10.1111/tpj.71289</li>
+<li><strong>代码</strong>：未提供（补充材料含 File S2，含 R 代码）</li>
+<li><strong>数据</strong>：补充材料（File S1–S3，含测序数据、AlphaFold 结构预测、R 代码与输出）</li>
+<li><strong>阅读日期</strong>：2026-12-17（以在线日期计）</li>
+<li><strong>在本课题方向中的位置</strong>：本文是 CRISPR 系统在灰胞藻（Archaeplastida 基部谱系）中的首次应用，建立了 DNA-free RNP 电穿孔递送 + APT/2-FA 化学筛选的敲除平台。与课题方向的关系：(1) CRISPR 系统——使用 Cas9 RNP 复合物，非质粒递送；(2) stagger-cleavage 机制——本文未涉及，Cas9 为 blunt 切割，但可作为对照理解不同 Cas 效应器的切割模式；(3) 碱基编辑——本文为 NHEJ 敲除，未涉及碱基编辑，但其 RNP 递送平台可直接迁移至碱基编辑器（如 ABE/CBE）的递送。</li>
+</ul>
+<hr />
+<h2>02 一句话总结</h2>
+<p>本文通过电穿孔递送 CRISPR-Cas9 核糖核蛋白复合物（RNP），靶向灰胞藻 Cyanophora paradoxa 的单拷贝 ADENINE PHOSPHORIBOSYL TRANSFERASE（APT）基因座，利用 2-fluoroadenine（2-FA）化学筛选获得两株稳定敲除突变体（apt1、apt2），证明该 DNA-free 敲除策略可在非模式光合真核生物中实现可遗传的靶向基因破坏。</p>
+<hr />
+<h2>03 研究问题</h2>
+<ul>
+<li><strong>具体问题</strong>：灰胞藻（glaucophytes）作为 Archaeplastida 中演化位置关键的谱系，缺乏任何基因编辑工具，导致其功能基因组学研究完全空白。本文要解决的核心问题是：能否在 Cyanophora paradoxa 中建立首个可用的 CRISPR-Cas9 基因敲除方案？</li>
+<li><strong>为什么重要</strong>：灰胞藻保留的质体具有原始蓝藻特征（藻胆体、肽聚糖层），是研究质体起源和 Archaeplastida 早期演化的关键模式。没有基因编辑工具，这些演化问题只能停留在描述性层面，无法进行因果验证。</li>
+<li><strong>现有方法为何不足</strong>：此前灰胞藻没有任何转化或编辑报道。其他非模式藻类的方法（如 PEG、基因枪、农杆菌）因细胞壁/膜组成差异无法直接移植；且 C. paradoxa 基因组 GC 含量高达 67.6%、内含子密集，标准分子克隆和引物设计困难。</li>
+<li><strong>精确研究问题</strong>：Can a DNA-free CRISPR-Cas9 RNP electroporation protocol achieve stable, heritable gene knockout in the glaucophyte Cyanophora paradoxa, using the APT/2-FA counterselection system?</li>
+</ul>
+<hr />
+<h2>04 背景与发展脉络</h2>
+<blockquote>
+<p>注：以下脉络为「经外部核验」——基于文中引用及该领域公开文献。</p>
+</blockquote>
+<ol>
+<li>
+<p><strong>阶段一：模式绿藻/红藻的转化建立（2000s–2010s）</strong>
+   - 代表：<em>Chlamydomonas reinhardtii</em>（绿藻）、<em>Cyanidioschyzon merolae</em>（红藻）的转化和基因编辑。
+   - 优点：建立了核转化和同源重组/随机整合的基础。
+   - 局限：方法高度物种特异，无法直接迁移至灰胞藻。</p>
+</li>
+<li>
+<p><strong>阶段二：APT/2-FA 筛选系统在多谱系中的推广（2017–2026）</strong>
+   - 代表：<em>Physcomitrella patens</em>（苔藓，Collonnier et al. 2017）、<em>Chlamydomonas</em>（Guzmán-Zapata et al. 2019）、褐藻（<em>Ectocarpus</em> 等，Badis et al. 2021; Martinho et al. 2025）、<em>Ulva prolifera</em>（Ichihara et al. 2022）、硅藻 <em>Phaeodactylum tricornutum</em>（Trevisan et al. 2026）。
+   - 优点：APT 单拷贝、2-FA 毒性筛选简单、无需荧光标记或抗生素抗性。
+   - 局限：每个物种仍需优化递送方式（电穿孔 vs. PEG vs. 基因枪）和培养/筛选条件。</p>
+</li>
+<li>
+<p><strong>阶段三：DNA-free RNP 递送成为非模式生物首选（2020s）</strong>
+   - 代表：Faktorová et al. 2020 的大规模跨物种尝试（13 成功/17 失败）。
+   - 优点：避免外源 DNA 整合、无需启动子验证、降低脱靶风险。
+   - 局限：RNP 稳定性、电穿孔参数需逐物种优化。</p>
+</li>
+<li>
+<p><strong>本文位置</strong>：首次将 APT/2-FA 系统 + RNP 电穿孔组合应用于灰胞藻，填补 Archaeplastida 基部谱系的编辑空白。方法上无新机制，但系统集成和物种适配是核心贡献。</p>
+</li>
+</ol>
+<hr />
+<h2>05 核心痛点</h2>
+<table>
+<thead>
+<tr>
+<th>痛点</th>
+<th>表现</th>
+<th>成因或作者解释</th>
+<th>文中证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>灰胞藻无任何基因编辑工具</td>
+<td>功能研究完全依赖药理学抑制剂或反向遗传学（不可行）</td>
+<td>无转化/编辑先例，细胞壁和膜组成未知</td>
+<td>Introduction 首段</td>
+</tr>
+<tr>
+<td>递送方法无法跨物种迁移</td>
+<td>其他藻类的方法在灰胞藻上无效或未测试</td>
+<td>细胞壁/膜组成、培养条件差异；Faktorová et al. 2020 显示多数非模式物种转化失败</td>
+<td>Discussion 首段</td>
+</tr>
+<tr>
+<td>高 GC 含量和内含子密集阻碍分子操作</td>
+<td>引物设计、PCR 扩增、克隆困难</td>
+<td>C. paradoxa 核基因组 GC 67.6%，内含子多</td>
+<td>Discussion 第二段</td>
+</tr>
+<tr>
+<td>无内源启动子/筛选标记验证</td>
+<td>质粒表达策略需要启动子验证，周期长</td>
+<td>灰胞藻无已验证的启动子或 3'UTR 元件</td>
+<td>Discussion 第二段</td>
+</tr>
+<tr>
+<td>2-FA 浓度需重新确定</td>
+<td>不同物种对 2-FA 敏感性不同</td>
+<td>作者测试了 50/100/200 μM，均有效抑制野生型</td>
+<td>Methods 节</td>
+</tr>
+<tr>
+<td>单拷贝基因确认</td>
+<td>多拷贝会导致筛选失败或表型不彻底</td>
+<td>需先确认 APT 为单拷贝</td>
+<td>Results 首节、Table 1</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>06 核心思想</h2>
+<h3>1) 表面方法</h3>
+<ul>
+<li>用 EukProt 数据库 HMM 搜索确认 C. paradoxa APT 为单拷贝基因；</li>
+<li>设计靶向 APT 第 3 外显子的 sgRNA（CRISPOR 评分：MIT 93/100，CFD 96/100）；</li>
+<li>体外组装 Cas9-sgRNA RNP 复合物，体外切割验证活性；</li>
+<li>通过 NEPA21 电穿孔仪将 RNP 递送至 C. paradoxa 细胞；</li>
+<li>3 天后加入 100 μM 2-FA 筛选，存活克隆经单细胞分离后测序验证；</li>
+<li>获得两株独立突变体 apt1（30 bp 插入，框内 +10 aa）和 apt2（14 bp 缺失，移码）；</li>
+<li>21 天生长曲线验证突变体在 2-FA 下正常生长、野生型死亡。</li>
+</ul>
+<h3>2) 核心洞察</h3>
+<ul>
+<li><strong>DNA-free RNP 递送绕过了启动子验证和质粒构建的瓶颈</strong>——对于 GC 含量高、内含子密集、无已知启动子的非模式基因组，这是最简路径。</li>
+<li><strong>APT/2-FA 是"通用"筛选系统</strong>：APT 单拷贝 + 2-FA 前体毒性，不依赖抗生素或荧光标记，适合无遗传工具的物种。</li>
+<li><strong>框内插入（apt1）也能破坏功能</strong>：10 个氨基酸插入到 β-折叠中即可破坏蛋白稳定性/功能，无需依赖移码突变。</li>
+</ul>
+<h3>3) 可能的普适教训 [Analysis]</h3>
+<ul>
+<li>对非模式光合真核生物，<strong>"先确认单拷贝靶基因 → 体外验证 RNP → 电穿孔 → 化学筛选"</strong> 的流程比"质粒表达 Cas9 + 抗生素筛选"更稳健。</li>
+<li>2-FA/APT 系统可作为"第一把钥匙"：先建立编辑平台，后续再叠加 HDR 或碱基编辑。</li>
+<li>框内插入突变（in-frame insertion）也可作为功能破坏策略，扩大了突变类型的可接受范围。</li>
+</ul>
+<hr />
+<h2>07 方法总览</h2>
+<ul>
+<li><strong>输入</strong>：C. paradoxa NIES547 株系培养物（AF6 培养基，20°C，16h 光照）；APT 基因序列（来自 Price et al. 2019 基因组）；sgRNA 序列（CRISPOR 设计）。</li>
+<li><strong>输出</strong>：两株稳定的 apt 敲除突变体（apt1、apt2），具有 2-FA 抗性、靶位点可遗传突变、正常生长表型。</li>
+<li><strong>模块</strong>：
+  1. 靶基因确认（EukProt HMM + BLAST）
+  2. sgRNA 设计与体外 RNP 活性验证
+  3. 电穿孔递送（NEPA21）
+  4. 2-FA 筛选与单细胞分离
+  5. 基因型验证（Sanger 测序）
+  6. 表型验证（生长曲线）</li>
+<li><strong>训练</strong>：不适用（无机器学习/模型训练）。</li>
+<li><strong>工具</strong>：EukProt v3.4、HMMER hmmsearch v3.4、CRISPOR、NEPA21 电穿孔仪、AlphaFold（结构预测）、UCSF ChimeraX（结构可视化）、R 4.6.1（数据分析）。</li>
+<li><strong>反馈回路</strong>：体外切割验证 → 电穿孔效率评估 → 2-FA 存活率 → 测序确认 → 生长曲线验证。若某步失败（如无存活克隆），需调整电穿孔参数或 sgRNA。</li>
+<li><strong>文字流程</strong>：确认单拷贝 APT → 设计并合成 sgRNA → 组装 RNP → 体外切割验证 → 电穿孔递送 → 2-FA 筛选 → 单细胞分离 → Sanger 测序确认突变 → 生长曲线验证稳定性 → 获得两株独立突变体。</li>
+</ul>
+<hr />
+<h2>08 核心模块拆解</h2>
+<table>
+<thead>
+<tr>
+<th>模块</th>
+<th>功能</th>
+<th>为何需要</th>
+<th>输入输出</th>
+<th>支撑证据</th>
+<th>移除后的已知或预期影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EukProt HMM 搜索</td>
+<td>确认 APT 在 C. paradoxa 中为单拷贝</td>
+<td>多拷贝会导致筛选不彻底或脱靶</td>
+<td>输入：EukProt 蛋白库；输出：294 物种 APT 拷贝数列表</td>
+<td>Results 首节、Table 1、Figure S1</td>
+<td>若跳过，可能误选多拷贝基因，导致突变体表型不彻底 [预期]</td>
+</tr>
+<tr>
+<td>CRISPOR sgRNA 设计</td>
+<td>选择高特异性、高效率靶位点</td>
+<td>低特异性导致脱靶；低效率导致无突变</td>
+<td>输入：APT 基因序列；输出：sgRNA 候选及评分</td>
+<td>Methods 节、File S1</td>
+<td>若跳过，可能无突变体或脱靶突变 [预期]</td>
+</tr>
+<tr>
+<td>体外 RNP 切割验证</td>
+<td>确认 sgRNA-Cas9 复合物在体外能切割靶 DNA</td>
+<td>避免无效 RNP 浪费电穿孔实验</td>
+<td>输入：RNP + PCR 产物；输出：切割条带</td>
+<td>Results 图 1</td>
+<td>若跳过，可能电穿孔后无突变 [预期]</td>
+</tr>
+<tr>
+<td>NEPA21 电穿孔递送</td>
+<td>将 RNP 导入 C. paradoxa 细胞</td>
+<td>递送是最大瓶颈，需物种特异优化</td>
+<td>输入：RNP + 细胞；输出：处理后的细胞</td>
+<td>Methods 节、Results 图 2</td>
+<td>若移除，无递送则无编辑 [实测——两株突变体均来自此流程]</td>
+</tr>
+<tr>
+<td>2-FA 筛选</td>
+<td>选择 APT 功能丧失的突变体</td>
+<td>APT 将 2-FA 转化为毒性产物，突变体存活</td>
+<td>输入：电穿孔后细胞 + 100 μM 2-FA；输出：存活克隆</td>
+<td>Results 图 3、图 4</td>
+<td>若移除，无法区分突变体与野生型 [预期]</td>
+</tr>
+<tr>
+<td>Sanger 测序验证</td>
+<td>确认靶位点突变类型</td>
+<td>排除表型来自非靶向效应</td>
+<td>输入：存活克隆基因组 DNA；输出：突变序列</td>
+<td>Results 图 2a</td>
+<td>若移除，无法确认突变真实性 [实测——apt1/apt2 均经测序确认]</td>
+</tr>
+<tr>
+<td>AlphaFold 结构预测</td>
+<td>预测突变对蛋白结构的影响</td>
+<td>解释 apt1 框内插入为何破坏功能</td>
+<td>输入：野生型/突变蛋白序列；输出：3D 结构</td>
+<td>Results 图 2b,c</td>
+<td>若移除，apt1 的功能破坏机制不明确 [预期]</td>
+</tr>
+<tr>
+<td>生长曲线</td>
+<td>验证突变体在 2-FA 下正常生长</td>
+<td>确认突变体稳定性和适应性</td>
+<td>输入：野生型/突变体培养物 ± 2-FA；输出：21 天生长曲线</td>
+<td>Results 图 3a,b</td>
+<td>若移除，无法确认突变体长期稳定性 [实测——21 天监测]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>09 关键公式符号</h2>
+<p>不适用。本文为实验方法学论文，无数学模型或理论公式。涉及的基本概念包括：</p>
+<ul>
+<li><strong>CRISPR-Cas9 切割</strong>：Cas9-sgRNA 复合物识别 5′-NGG-3′ PAM 序列，在 PAM 上游 3 bp 处产生双链断裂（DSB）。</li>
+<li><strong>2-FA 毒性机制</strong>：2-fluoroadenine 被 APT 转化为 2-fluoro-AMP → 2-fluoro-ATP，掺入核酸后导致细胞死亡。</li>
+<li><strong>突变类型</strong>：apt1 = 30 bp 插入（框内，+10 aa）；apt2 = 14 bp 缺失（移码）。</li>
+</ul>
+<hr />
+<h2>10 实验设计与证据链</h2>
+<h3>数据集/群体/规模</h3>
+<ul>
+<li>物种：Cyanophora paradoxa NIES547 株系</li>
+<li>电穿孔实验：每株突变体 10 次独立电穿孔试验（10 trials per line）</li>
+<li>突变体数量：2 株独立突变体（apt1、apt2）</li>
+<li>生长曲线：21 天监测，3 个生物学重复</li>
+<li>数据库：EukProt v3.4（375 物种全基因组）</li>
+</ul>
+<h3>指标</h3>
+<ul>
+<li>突变确认：Sanger 测序</li>
+<li>突变体稳定性：21 天培养后仍保持 2-FA 抗性</li>
+<li>生长表型：荧光法（Varioscan LUX 320 酶标仪）监测细胞密度</li>
+</ul>
+<h3>基线/对照</h3>
+<ul>
+<li>野生型 C. paradoxa 在 2-FA 下死亡（阳性对照：证明 2-FA 毒性有效）</li>
+<li>野生型在 DMSO（溶剂对照）下正常生长</li>
+<li>突变体在无 2-FA 条件下与野生型生长一致</li>
+</ul>
+<h3>预算/仪器</h3>
+<ul>
+<li>电穿孔仪：Nepagene NEPA21</li>
+<li>DNA 提取：Maxwell RSC Instrument (AS4500)</li>
+<li>结构预测：AlphaFold 服务器</li>
+<li>结构可视化：UCSF ChimeraX</li>
+</ul>
+<h3>评测协议</h3>
+<ul>
+<li>体外切割：RNP + PCR 扩增的 APT 位点，琼脂糖凝胶电泳检测切割产物</li>
+<li>突变筛选：2-FA 存活 → 单细胞分离 → Sanger 测序</li>
+<li>长期稳定性：21 天连续培养 + 2-FA 维持</li>
+</ul>
+<h3>实验表格</h3>
+<table>
+<thead>
+<tr>
+<th>实验</th>
+<th>检验的 claim</th>
+<th>对比与条件</th>
+<th>结果</th>
+<th>支持的结论</th>
+<th>不支持更强的结论</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EukProt HMM 搜索</td>
+<td>C. paradoxa APT 为单拷贝</td>
+<td>294 物种 APT 拷贝数比较</td>
+<td>C. paradoxa 仅 1 拷贝</td>
+<td>单拷贝靶基因适合敲除筛选</td>
+<td>不能证明其他灰胞藻也单拷贝</td>
+<td>Results 首节、Table 1</td>
+</tr>
+<tr>
+<td>体外 RNP 切割</td>
+<td>sgRNA 能引导 Cas9 切割 APT 位点</td>
+<td>有/无 RNP 的 PCR 产物</td>
+<td>有 RNP 时出现两条切割条带</td>
+<td>RNP 体外活性正常</td>
+<td>不能证明体内切割效率</td>
+<td>Results 图 1</td>
+</tr>
+<tr>
+<td>电穿孔 + 2-FA 筛选</td>
+<td>RNP 能递送并产生突变</td>
+<td>10 次独立试验/株系</td>
+<td>2 次试验获得存活克隆</td>
+<td>电穿孔递送有效</td>
+<td>不能排除低效率（2/10）</td>
+<td>Results 图 2</td>
+</tr>
+<tr>
+<td>Sanger 测序</td>
+<td>突变位于靶位点</td>
+<td>野生型 vs 突变体序列</td>
+<td>apt1: 30 bp 插入；apt2: 14 bp 缺失</td>
+<td>靶向突变确认</td>
+<td>未做全基因组脱靶分析</td>
+<td>Results 图 2a</td>
+</tr>
+<tr>
+<td>AlphaFold 结构预测</td>
+<td>突变破坏蛋白结构</td>
+<td>野生型 vs 突变蛋白 3D 结构</td>
+<td>apt1 插入破坏 β-折叠；apt2 截短</td>
+<td>突变导致功能丧失的结构基础</td>
+<td>预测未经实验验证</td>
+<td>Results 图 2b,c</td>
+</tr>
+<tr>
+<td>21 天生长曲线</td>
+<td>突变体稳定且适应 2-FA</td>
+<td>野生型/突变体 ± 2-FA</td>
+<td>突变体在 2-FA 下正常生长；野生型死亡</td>
+<td>突变体稳定且具有 2-FA 抗性</td>
+<td>未检测回复突变频率</td>
+<td>Results 图 3、图 4</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>11 结论正确解读</h2>
+<ul>
+<li><strong>任务范围</strong>：本文仅建立了敲除（NHEJ）方案，未涉及敲入、碱基编辑或条件性编辑。结论仅适用于 C. paradoxa NIES547 株系。</li>
+<li><strong>oracle/真值输入</strong>：突变确认依赖 Sanger 测序（金标准），无高通量全基因组脱靶检测。</li>
+<li><strong>端到端状态</strong>：从电穿孔到获得稳定突变体的完整流程已验证，但效率较低（10 次试验仅 2 次成功），且未优化。</li>
+<li><strong>算力成本</strong>：AlphaFold 结构预测为计算辅助，非实验验证。</li>
+<li><strong>历史数据依赖</strong>：依赖 Price et al. 2019 的基因组组装质量；若组装有误，sgRNA 设计可能偏移。</li>
+<li><strong>模型依赖</strong>：CRISPOR 评分基于人/常用模式物种训练数据，对高 GC 基因组可能不准确。</li>
+<li><strong>最难情形</strong>：C. paradoxa 基因组 GC 67.6%，sgRNA 设计空间受限；电穿孔效率低。</li>
+<li><strong>群体/领域边界</strong>：结果仅适用于灰胞藻；其他 Archaeplastida 谱系（红藻、绿藻）已有各自方法，但灰胞藻此前完全空白。</li>
+<li><strong>不确定性</strong>：未报告突变效率的定量数据（如每 10⁷ 细胞的突变频率）；未检测脱靶；未验证突变体的遗传传递超过 21 天。</li>
+</ul>
+<p><strong>有边界的复述</strong>：本文证明，在 C. paradoxa 中，通过电穿孔递送 Cas9 RNP 靶向单拷贝 APT 基因座，配合 2-FA 筛选，可以获得两株稳定的、具有 2-FA 抗性的敲除突变体。该方案不依赖质粒构建或启动子验证，可作为灰胞藻功能基因组学的起点，但效率低、未优化、未做脱靶分析。</p>
+<hr />
+<h2>12 作者自认局限</h2>
+<table>
+<thead>
+<tr>
+<th>局限</th>
+<th>具体表现</th>
+<th>作者提出的未来方向</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>递送效率低</td>
+<td>10 次电穿孔试验仅 2 次获得稳定突变体</td>
+<td>优化电穿孔参数、探索其他递送方法</td>
+<td>Results 图 2 描述、Discussion</td>
+</tr>
+<tr>
+<td>未验证 HDR/敲入</td>
+<td>仅实现 NHEJ 敲除，未实现同源重组介导的精确编辑</td>
+<td>测试 HDR 模板共递送、优化修复通路</td>
+<td>Discussion "Going one step further"</td>
+</tr>
+<tr>
+<td>无内源启动子验证</td>
+<td>未测试质粒表达 Cas9 或外源基因表达</td>
+<td>需验证内源启动子用于未来过表达/报告基因实验</td>
+<td>Discussion 第二段</td>
+</tr>
+<tr>
+<td>基因组操作困难</td>
+<td>GC 67.6%、内含子密集，分子克隆和引物设计困难</td>
+<td>需开发适配高 GC 基因组的克隆和编辑工具</td>
+<td>Discussion 第二段</td>
+</tr>
+<tr>
+<td>未做全基因组脱靶分析</td>
+<td>仅通过 Sanger 测序确认靶位点突变</td>
+<td>未来需全基因组测序评估脱靶</td>
+<td>未明确提及，但 Discussion 中未涉及脱靶分析</td>
+</tr>
+</tbody>
+</table>
+<p><strong>作者提及的相关约束</strong>（非正式局限）：
+- 2-FA 浓度（50/100/200 μM）均有效，但未做剂量-反应曲线优化。
+- 突变体仅在两株独立系中验证，未做多代遗传稳定性追踪。
+- 未测试冷冻保存或长期传代后的突变稳定性。</p>
+<hr />
+<h2>13 批判性分析</h2>
+<table>
+<thead>
+<tr>
+<th>[Analysis] 观察</th>
+<th>潜在问题或替代解释</th>
+<th>为何重要</th>
+<th>如何检验</th>
+<th>依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>突变效率未定量</td>
+<td>仅报告"2/10 试验成功"，未报告每细胞突变频率</td>
+<td>无法评估该方案的实际可用性</td>
+<td>用有限稀释或流式分选统计突变频率</td>
+<td>Results 图 2 描述</td>
+</tr>
+<tr>
+<td>未做脱靶分析</td>
+<td>高 GC 基因组中 sgRNA 脱靶风险可能更高</td>
+<td>脱靶突变可能混淆表型归因</td>
+<td>全基因组测序 + 脱靶预测工具验证</td>
+<td>Methods 节未提及脱靶检测</td>
+</tr>
+<tr>
+<td>apt1 框内插入被认定为功能破坏</td>
+<td>10 aa 插入到 β-折叠中是否必然破坏功能？未做酶活实验</td>
+<td>若 apt1 仍有部分功能，则"敲除"结论不严谨</td>
+<td>体外酶活测定或互补实验</td>
+<td>Results 图 2b,c 仅结构预测</td>
+</tr>
+<tr>
+<td>未验证蛋白表达水平</td>
+<td>未检测 APT 蛋白是否完全缺失</td>
+<td>部分剪接或翻译后修复可能保留功能</td>
+<td>Western blot 或质谱检测</td>
+<td>未提供</td>
+</tr>
+<tr>
+<td>2-FA 筛选可能富集非靶向抗性突变</td>
+<td>自发突变或转运蛋白突变也可能导致 2-FA 抗性</td>
+<td>可能高估 CRISPR 编辑效率</td>
+<td>对存活克隆进行全基因组测序</td>
+<td>未提供</td>
+</tr>
+<tr>
+<td>仅一个 sgRNA 靶点</td>
+<td>单靶点无法排除位置效应</td>
+<td>不同基因座的可编辑性未知</td>
+<td>测试多个基因座</td>
+<td>未提供</td>
+</tr>
+<tr>
+<td>电穿孔参数未系统优化</td>
+<td>电压、脉冲、缓冲液等未做梯度实验</td>
+<td>可能远未达到最优效率</td>
+<td>正交实验设计</td>
+<td>Methods 节仅给出单一参数</td>
+</tr>
+<tr>
+<td>未报告细胞存活率</td>
+<td>电穿孔后细胞死亡率未知</td>
+<td>影响方案可重复性</td>
+<td>电穿孔后活细胞计数</td>
+<td>未提供</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>14 学到什么</h2>
+<blockquote>
+<p>Agent 提炼的知识候选</p>
+</blockquote>
+<ol>
+<li>
+<p><strong>DNA-free RNP 递送是"零启动"策略</strong>：对于无任何遗传工具的物种，跳过质粒构建和启动子验证，直接递送 Cas9-sgRNA 复合物是最快路径。可迁移至本课题：碱基编辑器（ABE/CBE）同样可以蛋白或 mRNA 形式递送，无需等待质粒构建。</p>
+</li>
+<li>
+<p><strong>APT/2-FA 是"通用负筛选"系统</strong>：APT 单拷贝 + 2-FA 前体毒性，不依赖抗生素或荧光标记。可迁移至本课题：在 CRISPR 筛选或碱基编辑筛选中，可考虑类似的代谢前体毒性筛选（如 URA3/5-FOA 系统在酵母中的使用），尤其适合无抗生素标记的物种。</p>
+</li>
+<li>
+<p><strong>框内插入也可作为功能破坏策略</strong>：apt1 的 10 aa 插入破坏了 β-折叠结构，说明不一定要移码突变才能敲除功能。可迁移至本课题：在碱基编辑中，如果目标位点不适合产生提前终止密码子，可以考虑通过插入/缺失破坏关键结构域。</p>
+</li>
+<li>
+<p><strong>体外验证先行</strong>：在投入细胞实验前，先用体外切割实验确认 RNP 活性，节省时间和资源。可迁移至本课题：碱基编辑器的脱氨酶活性、Cas9 切口酶活性均可先做体外验证。</p>
+</li>
+<li>
+<p><strong>单拷贝靶基因确认是前提</strong>：HMM 搜索确认 APT 为单拷贝，避免多拷贝导致的筛选不彻底。可迁移至本课题：在碱基编辑中，靶基因拷贝数直接影响编辑效率和表型可检测性。</p>
+</li>
+<li>
+<p><strong>"先敲除、后敲入"的渐进策略</strong>：本文先建立 NHEJ 敲除平台，未来再叠加 HDR 或更复杂编辑。可迁移至本课题：碱基编辑可作为 NHEJ 敲除后的"第二步"工具，逐步建立完整编辑工具箱。</p>
+</li>
+<li>
+<p><strong>高 GC 基因组的 sgRNA 设计需额外注意</strong>：CRISPOR 评分可能不适用于高 GC 基因组，需结合实验验证。可迁移至本课题：碱基编辑的 sgRNA 设计同样需考虑 GC 含量对 R-loop 形成和脱氨效率的影响。</p>
+</li>
+<li>
+<p><strong>长期稳定性验证（21 天）</strong>：突变体在 2-FA 下 21 天正常生长，证明突变稳定。可迁移至本课题：碱基编辑的编辑状态（on-target/off-target）需要长期传代验证，确保编辑结果可遗传且稳定。</p>
+</li>
+</ol>
+<hr />
+<h2>15 与已有知识连接</h2>
+<ul>
+<li><strong>CRISPR-Cas9 RNP 递送</strong>：与 <em>Chlamydomonas reinhardtii</em>（Guzmán-Zapata et al. 2019）、<em>Phaeodactylum tricornutum</em>（Trevisan et al. 2026）等方法一致，均采用 DNA-free RNP 策略。本文扩展至灰胞藻，验证了该策略在 Archaeplastida 基部谱系的可行性。</li>
+<li><strong>APT/2-FA 系统</strong>：源自 <em>Physcomitrella patens</em>（Collonnier et al. 2017），后扩展至褐藻（Martinho et al. 2025）、<em>Ulva</em>（Ichihara et al. 2022）。本文进一步扩展至灰胞藻，确认该系统在远缘光合真核中的通用性。</li>
+<li><strong>灰胞藻基因组</strong>：Price et al. 2019 发表的 C. paradoxa 基因组是本文设计 sgRNA 的基础。本文验证了该基因组组装可用于功能实验。</li>
+<li><strong>质体起源研究</strong>：灰胞藻的肽聚糖层和藻胆体是研究质体内共生起源的关键特征。本文提供的编辑工具可直接用于验证这些特征相关基因的功能。</li>
+<li><strong>与碱基编辑的关联</strong>：本文未涉及碱基编辑，但其 RNP 递送平台可直接迁移至碱基编辑器（如 ABE8e、CBE4）的递送。碱基编辑需要单链 DNA 暴露，而 Cas9 切口酶（nickase）或失活 Cas9（dCas9）融合脱氨酶的结构与本文使用的 Cas9 类似，递送条件可参考。</li>
+<li><strong>与 stagger-cleavage 的关联</strong>：本文使用 SpCas9（blunt 切割），未涉及 stagger-cleavage。但若未来使用 Cas12a（如 Trevisan et al. 2026 在硅藻中的工作），其 5′ stagger 切割特性可能影响 HDR 效率或碱基编辑的编辑窗口，值得在灰胞藻中比较。</li>
+</ul>
+<hr />
+<h2>16 研究想法</h2>
+<blockquote>
+<p>Agent 生成的研究候选</p>
+</blockquote>
+<h3>候选 1：灰胞藻碱基编辑器的建立</h3>
+<ul>
+<li><strong>来源局限/观察</strong>：本文仅实现 NHEJ 敲除，无法进行点突变或功能获得性研究。</li>
+<li><strong>核心假设</strong>：将本文的 RNP 电穿孔平台中的 Cas9 替换为碱基编辑器（如 ABE8e 或 CBE4 融合蛋白），可在 C. paradoxa 中实现 C•G→T•A 或 A•T→G•C 的精确编辑。</li>
+<li><strong>相对本文的增量</strong>：从"敲除"升级为"碱基编辑"，扩展功能基因组学工具箱。</li>
+<li><strong>初步方法</strong>：体外合成碱基编辑器 mRNA 或纯化蛋白，与 sgRNA 组装为 RNP，按本文电穿孔参数递送；用 2-FA 系统筛选编辑事件（如靶向 APT 活性位点产生点突变而非敲除）。</li>
+<li><strong>验证方式</strong>：Sanger 测序确认编辑；编辑效率与特异性评估；与 NHEJ 敲除效率对比。</li>
+<li><strong>可能的失败模式</strong>：碱基编辑器蛋白较大（~180 kDa），电穿孔递送效率可能低于 Cas9（~160 kDa）；高 GC 基因组中脱氨酶活性可能受 R-loop 稳定性影响。</li>
+<li><strong>创新状态</strong>：unverified（灰胞藻中无碱基编辑先例）</li>
+</ul>
+<h3>候选 2：灰胞藻中 Cas12a 与 Cas9 的切割模式比较</h3>
+<ul>
+<li><strong>来源局限/观察</strong>：本文使用 SpCas9（blunt 切割），未探索其他 Cas 效应器。硅藻中 Cas12a 已成功应用（Trevisan et al. 2026）。</li>
+<li><strong>核心假设</strong>：Cas12a（stagger 切割，5′ 突出端）在 C. paradoxa 中可能比 Cas9 更适合 HDR 介导的敲入，因其 staggered 切割可能促进同源重组修复。</li>
+<li><strong>相对本文的增量</strong>：比较不同切割模式（blunt vs. stagger）在非模式光合真核中的修复偏好。</li>
+<li><strong>初步方法</strong>：设计靶向 APT 的 Cas12a sgRNA（含 TTTV PAM），体外验证切割活性，电穿孔递送 Cas12a RNP；比较 NHEJ 突变谱与 Cas9 的差异。</li>
+<li><strong>验证方式</strong>：Sanger 测序比较突变类型分布；HDR 模板共递送比较敲入效率。</li>
+<li><strong>可能的失败模式</strong>：C. paradoxa 基因组 GC 67.6%，TTTV PAM 可能稀缺；Cas12a 对高 GC 靶点的切割效率可能低于 Cas9。</li>
+<li><strong>创新状态</strong>：unverified</li>
+</ul>
+<h3>候选 3：灰胞藻 HDR 敲入平台的开发</h3>
+<ul>
+<li><strong>来源局限/观察</strong>：本文仅实现 NHEJ 敲除，作者在 Discussion 中明确提及 HDR 是未来方向。</li>
+<li><strong>核心假设</strong>：通过共递送单链 DNA 供体（ssDNA donor）或双链供体，可在 C. paradoxa 中实现精确敲入。</li>
+<li><strong>相对本文的增量</strong>：从"破坏基因"到"精确插入标记或修复模板"。</li>
+<li><strong>初步方法</strong>：设计含 40–60 bp 同源臂的 ssDNA 供体（含筛选标记或荧光蛋白），与 Cas9 RNP 共电穿孔；优化供体浓度和同源臂长度。</li>
+<li><strong>验证方式</strong>：PCR 验证敲入；荧光显微镜确认标记表达；连续传代确认稳定性。</li>
+<li><strong>可能的失败模式</strong>：灰胞藻可能偏好 NHEJ 而非 HDR；高 GC 基因组中同源臂设计困难。</li>
+<li><strong>创新状态</strong>：unverified</li>
+</ul>
+<h3>候选 4：灰胞藻中碱基编辑与 stagger-cleavage 的协同应用</h3>
+<ul>
+<li><strong>来源局限/观察</strong>：碱基编辑器通常使用 dCas9 或 nickase Cas9（产生单链切口），而 Cas12a 的 stagger 切割产生 5′ 突出端。两者结合可能产生新的编辑模式。</li>
+<li><strong>核心假设</strong>：使用 Cas12a 变体（如 dCas12a 或 nickase Cas12a）融合脱氨酶，可在 C. paradoxa 中实现不同于 Cas9 碱基编辑器的编辑窗口和特异性。</li>
+<li><strong>相对本文的增量</strong>：探索不同切割模式对碱基编辑效率的影响。</li>
+<li><strong>初步方法</strong>：构建 dCas12a-ABE 融合蛋白，设计靶向 APT 的 sgRNA，电穿孔递送；比较编辑窗口（Cas12a 的编辑窗口在 PAM 远端，与 Cas9 不同）。</li>
+<li><strong>验证方式</strong>：Sanger 测序确认编辑位点和窗口；与 Cas9 碱基编辑器对比。</li>
+<li><strong>可能的失败模式</strong>：dCas12a-ABE 融合蛋白表达和折叠困难；编辑效率可能低于 Cas9 版本。</li>
+<li><strong>创新状态</strong>：unverified</li>
+</ul>
+<h3>候选 5：灰胞藻全基因组脱靶评估</h3>
+<ul>
+<li><strong>来源局限/观察</strong>：本文未做脱靶分析，仅通过 Sanger 测序确认靶位点。</li>
+<li><strong>核心假设</strong>：C. paradoxa 高 GC 基因组中，Cas9 脱靶率可能高于模式生物。</li>
+<li><strong>相对本文的增量</strong>：为灰胞藻基因编辑提供安全性数据。</li>
+<li><strong>初步方法</strong>：对 apt1/apt2 进行全基因组测序，与野生型比对，检测非靶位点突变。</li>
+<li><strong>验证方式</strong>：GATK 变异检测；与 CRISPOR 预测的脱靶位点交叉验证。</li>
+<li><strong>可能的失败模式</strong>：全基因组测序成本高；灰胞藻基因组重复序列多，比对困难。</li>
+<li><strong>创新状态</strong>：unverified</li>
+</ul></div>
+  </section>
+  
+  
+  <section>
+    <h2>审稿人评审</h2>
+    <div class="md"><h2>Review setup</h2>
+<ul>
+<li><strong>Input scope</strong> 全文（含摘要、引言、结果、讨论、材料与方法）</li>
+<li><strong>Assessment boundary</strong> 仅基于所提供手稿文本进行评估；补充材料（图S1、表1、表2、文件S1–S3）内容不可直接核验</li>
+<li><strong>Shared manuscript claim summary</strong> 作者报告了在glaucophyte Cyanophora paradoxa中建立首个CRISPR–Cas9基因编辑方案，通过电穿孔递送核糖核蛋白复合物靶向破坏单拷贝APT基因座，获得两个独立突变株系，均表现出2-氟腺嘌呤抗性且生长正常</li>
+<li><strong>Visible evidence base</strong> 结果部分包含：HMM搜索与拷贝数分析、体外DNA切割验证、电穿孔与突变体筛选、Sanger测序确认突变、21天生长曲线、AlphaFold结构预测</li>
+<li><strong>Missing materials affecting confidence</strong> 图1–4、表1–2、图S1、文件S1–S3均未提供；突变体分离的详细流程（单细胞分离效率、筛选时间线）描述有限；未提供Southern blot或全基因组测序等独立验证脱靶效应的手段</li>
+</ul>
+<h2>Reviewer</h2>
+<ul>
+<li>
+<p><strong>Overall assessment</strong> 该手稿报告了glaucophyte中首个成功的基因编辑方案，填补了Archaeplastida功能基因组学的一个明确空白。方法学上采用DNA-free RNP电穿孔策略，逻辑合理，规避了该物种缺乏内源启动子验证和DNA整合不确定性的问题。两个独立突变体的获得、Sanger测序确认以及表型（2-FA抗性）与基因型的一致性，构成了有说服力的证据链。主要不足在于：突变体分离效率未量化、脱靶分析仅依赖计算预测、生长曲线统计处理不明确。总体而言，这是一个方法学上扎实、领域内需求明确的贡献，但需补充若干技术细节后方可完全支撑其结论。</p>
+</li>
+<li>
+<p><strong>Who would be interested in the results, and why</strong> 藻类功能基因组学研究者、光合真核生物进化生物学家、以及从事非模式生物基因编辑方法开发的技术专家。该工作为glaucophyte这一关键进化节点类群提供了首个实验操作工具，对研究质体起源、内共生事件和Archaeplastida早期演化具有直接价值。同时，APT/2-FA选择系统的跨物种适用性使其对更广泛的藻类研究群体具有参考意义。</p>
+</li>
+<li>
+<p><strong>Major strengths</strong> 1) 填补明确空白：glaucophyte此前完全缺乏基因编辑工具，该工作具有首创性；2) 方法设计合理：DNA-free RNP策略避免了启动子验证和转基因整合等不确定因素；3) 证据链完整：从体外切割验证到突变体分离、基因型确认和表型表征，逻辑连贯；4) 突变体稳定性：21天生长监测显示突变体在选择性条件下生长正常，支持长期维持的可行性。</p>
+</li>
+<li>
+<p><strong>Major Concerns</strong></p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-M1</p>
+</li>
+<li><strong>Severity</strong> Major</li>
+<li><strong>Blocking</strong> No</li>
+<li><strong>Axis</strong> 技术充分性</li>
+<li><strong>Claim pointer</strong> "From all electroporation trials, two flasks showed stable growth under 2-FA" 以及 "Two independent lines were described"</li>
+<li><strong>Evidence pointer</strong> Results, "Electroporation and selection of apt mutants" 部分；location not provided</li>
+<li><strong>Concern</strong> 作者报告从20次电穿孔试验（2个株系 × 10次）中仅获得2个稳定生长的培养瓶，但未提供突变体分离效率的量化数据。具体而言：20次试验中多少瓶出现初步生长？单细胞分离的成功率是多少？从电穿孔到获得纯合突变体的时间线是多久？这些参数对方法学的可复制性至关重要，也是读者评估该方案实用性的关键信息。</li>
+<li><strong>Why it matters</strong> 基因编辑方案的实用价值不仅在于"可行"，更在于"效率可预期"。缺乏效率数据，其他实验室难以判断该方案的投入产出比，也无法优化实验设计。</li>
+<li>
+<p><strong>Resolution test</strong> 补充突变体分离效率的量化描述（如：X次电穿孔中获得Y个抗性克隆，其中Z个经测序确认为靶向突变），并提供从电穿孔到获得稳定突变株系的时间线。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-M2</p>
+</li>
+<li><strong>Severity</strong> Major</li>
+<li><strong>Blocking</strong> No</li>
+<li><strong>Axis</strong> 数据呈现完整性</li>
+<li><strong>Claim pointer</strong> "Both lines were insensitive to 2-fluoroadenine and displayed normal growth relative to the wild-type strain"</li>
+<li><strong>Evidence pointer</strong> Results, "apt1 and apt2 mutants are stable and grow under 2FA-selection" 部分；图3</li>
+<li><strong>Concern</strong> 生长曲线数据（图3）的统计处理未在正文中说明。作者提到"three replicates were conducted"，但未说明数据展示方式（均值±SD/SEM？）、统计检验方法（是否有显著性检验？）、以及21天监测的时间点密度。此外，图4的"representative culture image"作为定性证据，其代表性如何保证？</li>
+<li><strong>Why it matters</strong> 生长表型是突变体功能验证的核心指标。缺乏明确的统计描述，读者无法判断"normal growth"这一结论的稳健性，也无法评估生物学变异的影响。</li>
+<li>
+<p><strong>Resolution test</strong> 在图例或方法部分明确统计方法（如：数据以均值±SD展示，n=3，使用双向ANOVA进行组间比较），并说明时间点采样频率。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-M3</p>
+</li>
+<li><strong>Severity</strong> Major</li>
+<li><strong>Blocking</strong> No</li>
+<li><strong>Axis</strong> 脱靶效应评估</li>
+<li><strong>Claim pointer</strong> "Guide specificity was guaranteed by CRISPOR"</li>
+<li><strong>Evidence pointer</strong> Materials and Methods, "Ribonucleoprotein complex design" 部分</li>
+<li><strong>Concern</strong> 脱靶效应的评估完全依赖CRISPOR的计算预测。作者列出了预测的off-target位点（34个四错配、3个三错配、1个两错配），但未提供任何实验验证。对于方法学首创性论文，读者会期望至少对预测的高风险位点进行Sanger测序验证，或讨论脱靶风险在该系统中的可能影响。</li>
+<li><strong>Why it matters</strong> 基因编辑工具的可信度取决于其特异性。仅依赖计算预测而不进行实验验证，在方法学论文中是不够充分的，尤其当该方案将被其他实验室采用时。</li>
+<li>
+<p><strong>Resolution test</strong> 对预测的两错配和三错配位点进行PCR扩增和Sanger测序，确认无脱靶突变；或在讨论中明确说明脱靶验证的局限性和未来计划。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-M4</p>
+</li>
+<li><strong>Severity</strong> Major</li>
+<li><strong>Blocking</strong> No</li>
+<li><strong>Axis</strong> 结论外推范围</li>
+<li><strong>Claim pointer</strong> "This work provides a long-missing toolkit for functional studies in glaucophytes"</li>
+<li><strong>Evidence pointer</strong> Discussion, "First characterization of a knockout mutant in glaucophytes" 部分</li>
+<li><strong>Concern</strong> 作者在讨论中估计该方案可应用于199个其他物种，但这一外推基于的假设（电穿孔效率、RNP递送兼容性、APT单拷贝性）仅在一个物种中验证。glaucophyte四个属之间的细胞壁组成、培养条件差异可能显著影响方法的可转移性。</li>
+<li><strong>Why it matters</strong> 对方法普适性的过度承诺可能误导其他研究者投入无效尝试。适度的表述和明确的适用条件说明更为科学。</li>
+<li>
+<p><strong>Resolution test</strong> 在讨论中明确说明该估计的假设条件，并建议在其他glaucophyte物种中验证的优先级标准。</p>
+</li>
+<li>
+<p><strong>Minor Comments</strong></p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-m1</p>
+</li>
+<li><strong>Severity</strong> Minor</li>
+<li><strong>Axis</strong> 数据可获取性</li>
+<li><strong>Affected element</strong> 表1与图S1的HMM搜索结果</li>
+<li><strong>Evidence pointer</strong> Results, "APT locus and copy number verification" 部分；表1、图S1</li>
+<li><strong>Issue</strong> 表1和图S1作为补充材料未在正文中充分解读。294个物种中APT拷贝数分布的具体模式、glaucophyte与其他类群的比较意义未在正文中讨论。</li>
+<li>
+<p><strong>Required correction</strong> 在正文中简要总结HMM搜索的关键发现（如"绝大多数Archaeplastida物种携带单拷贝APT，而陆地植物中拷贝数显著扩增"），并解释该发现对选择APT作为选择标记的支撑意义。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-m2</p>
+</li>
+<li><strong>Severity</strong> Minor</li>
+<li><strong>Axis</strong> 方法描述完整性</li>
+<li><strong>Affected element</strong> 电穿孔参数</li>
+<li><strong>Evidence pointer</strong> Materials and Methods, "Electroporation" 部分</li>
+<li><strong>Issue</strong> 电穿孔参数仅给出电压、脉冲数等基本设置，未说明细胞密度、RNP浓度、电穿孔缓冲液体积等关键变量。这些参数对实验复现至关重要。</li>
+<li>
+<p><strong>Required correction</strong> 补充细胞密度（如cells/ml）、RNP用量（μg或pmol）、电穿孔总体积等参数。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-m3</p>
+</li>
+<li><strong>Severity</strong> Minor</li>
+<li><strong>Axis</strong> 术语准确性</li>
+<li><strong>Affected element</strong> 摘要中"arguably described as a sister group of green plants"</li>
+<li><strong>Evidence pointer</strong> Summary 部分</li>
+<li><strong>Issue</strong> "arguably"一词在系统发育语境中略显模糊。近期系统基因组学研究对glaucophytes位置已有较明确结论，建议使用更精确的表述。</li>
+<li>
+<p><strong>Required correction</strong> 改为"recent phylogenomic analyses support a sister group relationship between glaucophytes and green plants"或类似表述，并引用相应文献。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-m4</p>
+</li>
+<li><strong>Severity</strong> Minor</li>
+<li><strong>Axis</strong> 文献支撑</li>
+<li><strong>Affected element</strong> 引言中关于glaucophytes重要性的论述</li>
+<li><strong>Evidence pointer</strong> Introduction 部分</li>
+<li><strong>Issue</strong> 引言对glaucophytes在质体演化研究中的独特价值论述充分，但未引用近期关于glaucophyte基因组或比较基因组学的研究，可能使非专业读者低估该领域的活跃程度。</li>
+<li>
+<p><strong>Required correction</strong> 补充1–2篇近期glaucophyte基因组或进化研究的引用，以体现领域进展。</p>
+</li>
+<li>
+<p><strong>Technical failings that need to be addressed before the case is established</strong> R1-M1（效率数据缺失）、R1-M2（统计描述不完整）、R1-M3（脱靶验证不足）。这些不构成对核心结论（基因编辑可行）的否定，但影响方法学的完整性和可复制性评估。</p>
+</li>
+<li>
+<p><strong>Assessment against Nature-style criteria</strong> </p>
+</li>
+<li><strong>Originality</strong>：高。这是glaucophyte中首个基因编辑方案，方法本身虽为已有技术的组合应用，但目标物种的首次突破具有明确原创性。</li>
+<li><strong>Scientific importance</strong>：中高。glaucophyte是Archaeplastida中唯一缺乏功能基因组学工具的类群，该工作填补了这一空白，对质体起源和早期真核演化的实验研究具有直接推动作用。</li>
+<li><strong>Interdisciplinary readership</strong>：中。主要受众为藻类学、进化生物学和植物科学研究者；方法学部分对合成生物学和基因组编辑领域也有一定吸引力，但整体受众范围相对集中。</li>
+<li><strong>Technical soundness</strong>：中。核心实验逻辑合理，证据链基本完整，但效率数据缺失、脱靶验证不足和统计描述不明确削弱了技术严谨性的评价。</li>
+<li>
+<p><strong>Readability for nonspecialists</strong>：中。摘要和引言对glaucophyte的背景介绍清晰，但结果部分对非专业读者可能略显技术化；图表（未提供）的解读依赖正文说明。</p>
+</li>
+<li>
+<p><strong>Recommendation posture</strong> 有条件支持。核心结论（CRISPR–Cas9基因编辑在C. paradoxa中可行）有充分证据支撑，但需补充突变体分离效率数据、明确统计方法、增加脱靶验证（或明确讨论其局限性）后方可完全确立方法学的完整性和可复制性。</p>
+</li>
+</ul>
+<h2>Risk / unsupported claims</h2>
+<ol>
+<li>"This work provides a long-missing toolkit for functional studies in glaucophytes" — 该表述暗示方法的普适性，但仅在单一物种中验证，外推至整个glaucophyte类群缺乏直接证据。</li>
+<li>"We estimate that this approach can be used on 199 other species" — 该估计基于HMM搜索的序列存在性，未考虑电穿孔效率、RNP递送兼容性、培养条件等实际限制，属于推测性声明。</li>
+<li>"Both lines were insensitive to 2-fluoroadenine and displayed normal growth relative to the wild-type strain" — 生长表型的统计支撑不明确（见R1-M2），"normal growth"的结论稳健性无法从当前描述中完全评估。</li>
+<li>"Guide specificity was guaranteed by CRISPR" — "guaranteed"一词过于绝对；计算预测不能等同于实验验证，该表述超出证据支持范围。</li>
+</ol></div>
+  </section>
+  
+</article>
+</main>
+</body>
+</html>

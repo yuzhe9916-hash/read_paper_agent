@@ -1,0 +1,297 @@
+{
+  "identity": {
+    "pmid": "43208859",
+    "doi": "10.1080/17435889.2026.2777878",
+    "title": "Lipid nanoparticles-mediated gene delivery in preimplantation embryo and assisted reproduction."
+  },
+  "content": {
+    "abstract": "Global implementation of assisted reproductive technology (ART) has significantly enhanced reproductive outcomes for individuals experiencing infertility. However, preimplantation failure and suboptimal early embryonic development remain persistent challenges. To address these limitations, molecular interventions involving transient gene expression have emerged as promising approaches. Lipid nanoparticles (LNPs) offer potential as non-viral platform for gene delivery and therapeutic molecules in reproductive medicine and embryology. This review examines the optimization, formulation, and potential applications of LNP as non-viral delivery platforms in embryology and ART. It discusses their structure, composition, and physicochemical characterizations, involving surface charge, and discovers their roles in the intracellular delivery of small interfering RNA (siRNA), messenger RNA (mRNA), CRISPR-Cas components and antioxidant molecules. It discusses cellular uptake, endosomal escape, regulation of gene and potential applications in reducing oxidative stress (ROS) helping in animal reproduction systems similar to human reproductive systems. In challenges of lipid-based nanoparticle gene delivery, it provides an ethical concern, safety, and regulatory framework according to human embryology studies. Further, future advancing embryological perspectives allow such as personalized assisted reproductive technology (ART), AI-designed ionizable lipid, and microfluidic techniques to next-generation embryos. However, further studies are required to demonstrate embryo-specific efficiency, long-term reproductive outcomes, and developmental safety before clinical translation.",
+    "keywords": [
+      "Cellular uptake",
+      "IVF outcomes",
+      "in vitro fertilization",
+      "lipid nanoparticle",
+      "preimplantation"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ahir, Riddhi",
+        "Thakkar, Avani",
+        "Patel, Ruchi",
+        "Patel, Suhani",
+        "Bagatharia, Snehal",
+        "Patel, Ashish"
+      ],
+      "short_names": [
+        "Ahir R",
+        "Thakkar A",
+        "Patel R",
+        "Patel S",
+        "Bagatharia S",
+        "Patel A"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Lifesciences, Hemchandracharya North Gujarat University, Patan, India.",
+        "Department of Lifesciences, Hemchandracharya North Gujarat University, Patan, India.",
+        "Department of Lifesciences, Hemchandracharya North Gujarat University, Patan, India.",
+        "Department of Lifesciences, Hemchandracharya North Gujarat University, Patan, India.",
+        "Gujarat State Biotechnology Mission (GSBTM), Udyog Bhavan, Gandhinagar, India.",
+        "Gujarat Biotechnology Research Centre (GBRC), Gandhinagar, India.",
+        "Department of Lifesciences, Hemchandracharya North Gujarat University, Patan, India.",
+        "Gujarat Biotechnology Research Centre (GBRC), Gandhinagar, India."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ahir, Riddhi",
+        "short_name": "Ahir R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Lifesciences, Hemchandracharya North Gujarat University, Patan, India."
+        ]
+      },
+      {
+        "full_name": "Thakkar, Avani",
+        "short_name": "Thakkar A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Lifesciences, Hemchandracharya North Gujarat University, Patan, India."
+        ]
+      },
+      {
+        "full_name": "Patel, Ruchi",
+        "short_name": "Patel R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Lifesciences, Hemchandracharya North Gujarat University, Patan, India."
+        ]
+      },
+      {
+        "full_name": "Patel, Suhani",
+        "short_name": "Patel S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Lifesciences, Hemchandracharya North Gujarat University, Patan, India."
+        ]
+      },
+      {
+        "full_name": "Bagatharia, Snehal",
+        "short_name": "Bagatharia S",
+        "identifiers": [],
+        "affiliations": [
+          "Gujarat State Biotechnology Mission (GSBTM), Udyog Bhavan, Gandhinagar, India.",
+          "Gujarat Biotechnology Research Centre (GBRC), Gandhinagar, India."
+        ]
+      },
+      {
+        "full_name": "Patel, Ashish",
+        "short_name": "Patel A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Lifesciences, Hemchandracharya North Gujarat University, Patan, India.",
+          "Gujarat Biotechnology Research Centre (GBRC), Gandhinagar, India."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nanomedicine (London, England)"
+    ],
+    "journal_abbrev": [
+      "Nanomedicine (Lond)"
+    ],
+    "pub_date": "2026 Dec 18",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/18 11:33",
+    "fetched_at": "2026-12-21 07:23:42"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43208859",
+      "42475469",
+      "41060394",
+      "41780418",
+      "41340279",
+      "34850635",
+      "42817114",
+      "38876358",
+      "42000178",
+      "42052577",
+      "42771313",
+      "40239109",
+      "41620000",
+      "43101471",
+      "42797269",
+      "41445111",
+      "26071427",
+      "41993129",
+      "34601605",
+      "34668716",
+      "38996568",
+      "42574801",
+      "41251047",
+      "42303148",
+      "39393001",
+      "35688311",
+      "42804114",
+      "32699900",
+      "37016519",
+      "41088907",
+      "40891422",
+      "42214710",
+      "42819672",
+      "43061576",
+      "42649774",
+      "33279994",
+      "39179112",
+      "40807133",
+      "24444289",
+      "41442838",
+      "41967593",
+      "43142233",
+      "31678653",
+      "31397996",
+      "43018873",
+      "42138142",
+      "43115060",
+      "23074488",
+      "40962081",
+      "40293247",
+      "29694050",
+      "38266942",
+      "41709402",
+      "41898607",
+      "40659060",
+      "40870973",
+      "35963467",
+      "42441759",
+      "27385359",
+      "42852493",
+      "41965690",
+      "42742907",
+      "42623662",
+      "42886329",
+      "42886392",
+      "41863227",
+      "40182958",
+      "40816650",
+      "36154076",
+      "40284436",
+      "40131321",
+      "43051372",
+      "41810472",
+      "42541443",
+      "41385334",
+      "34853281",
+      "40331524",
+      "40468957",
+      "41307534",
+      "35787388",
+      "39133894",
+      "42754061",
+      "39037068",
+      "42642813",
+      "38164140",
+      "42654026",
+      "42252785",
+      "40102316",
+      "24588618",
+      "42634848",
+      "42700828",
+      "41839265",
+      "43028065",
+      "41325904",
+      "41437655",
+      "42654108",
+      "23842560",
+      "37423563",
+      "40672257",
+      "42125067"
+    ],
+    "review": [
+      "43208859",
+      "41780418",
+      "34850635",
+      "38876358",
+      "42000178",
+      "42052577",
+      "41620000",
+      "43101471",
+      "42797269",
+      "41445111",
+      "26071427",
+      "41993129",
+      "34668716",
+      "38996568",
+      "42574801",
+      "41251047",
+      "42804114",
+      "41088907",
+      "40891422",
+      "43061576",
+      "42649774",
+      "33279994",
+      "39179112",
+      "40807133",
+      "24444289",
+      "41442838",
+      "41967593",
+      "43142233",
+      "31397996",
+      "43018873",
+      "43115060",
+      "41709402",
+      "41898607",
+      "27385359",
+      "42852493",
+      "42742907",
+      "42623662",
+      "42886329",
+      "42886392",
+      "40182958",
+      "43051372",
+      "41810472",
+      "42541443",
+      "41385334",
+      "34853281",
+      "40468957",
+      "35787388",
+      "42654026",
+      "40102316",
+      "42634848",
+      "42700828",
+      "43028065",
+      "42654108",
+      "37423563"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.tandfonline.com/doi/10.1080/17435889.2026.2777878?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

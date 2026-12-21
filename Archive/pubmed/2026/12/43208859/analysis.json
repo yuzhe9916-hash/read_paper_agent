@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43208859",
+  "title": "Lipid nanoparticles-mediated gene delivery in preimplantation embryo and assisted reproduction.",
+  "authors": "Ahir, Riddhi; Thakkar, Avani; Patel, Ruchi; Patel, Suhani; Bagatharia, Snehal; Patel, Ashish",
+  "journal": "Nanomedicine (London, England)",
+  "published_date": "2026-12-18",
+  "window": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "score": 5,
+  "one_liner_zh": "综述脂质纳米颗粒在胚胎基因递送及辅助生殖中的应用，涵盖CRISPR-Cas组分递送，但侧重递送平台而非切割/碱基编辑分子机制，机制深度有限。",
+  "abstract": "Global implementation of assisted reproductive technology (ART) has significantly enhanced reproductive outcomes for individuals experiencing infertility. However, preimplantation failure and suboptimal early embryonic development remain persistent challenges. To address these limitations, molecular interventions involving transient gene expression have emerged as promising approaches. Lipid nanoparticles (LNPs) offer potential as non-viral platform for gene delivery and therapeutic molecules in reproductive medicine and embryology. This review examines the optimization, formulation, and potential applications of LNP as non-viral delivery platforms in embryology and ART. It discusses their structure, composition, and physicochemical characterizations, involving surface charge, and discovers their roles in the intracellular delivery of small interfering RNA (siRNA), messenger RNA (mRNA), CRISPR-Cas components and antioxidant molecules. It discusses cellular uptake, endosomal escape, regulation of gene and potential applications in reducing oxidative stress (ROS) helping in animal reproduction systems similar to human reproductive systems. In challenges of lipid-based nanoparticle gene delivery, it provides an ethical concern, safety, and regulatory framework according to human embryology studies. Further, future advancing embryological perspectives allow such as personalized assisted reproductive technology (ART), AI-designed ionizable lipid, and microfluidic techniques to next-generation embryos. However, further studies are required to demonstrate embryo-specific efficiency, long-term reproductive outcomes, and developmental safety before clinical translation.",
+  "abstract_zh": "辅助生殖技术（ART）的全球应用显著改善了不孕症患者的生殖结局。然而，胚胎着床前失败和早期胚胎发育欠佳仍是持续存在的挑战。为应对这些局限，涉及瞬时基因表达的分子干预措施已成为有前景的策略。脂质纳米颗粒（LNPs）作为非病毒平台，在生殖医学和胚胎学中为基因递送及治疗性分子提供了潜在可能。本综述探讨了LNP作为胚胎学及ART中非病毒递送平台的优化、配方及潜在应用。文章讨论了其结构、组成及理化特性（包括表面电荷），并揭示了其在递送小干扰RNA（siRNA）、信使RNA（mRNA）、CRISPR-Cas组分及抗氧化分子至细胞内的作用。文章还探讨了细胞摄取、内体逃逸、基因调控，以及在降低氧化应激（ROS）方面的潜在应用，这些在动物生殖系统中与人类生殖系统具有相似性。针对基于脂质的纳米颗粒基因递送所面临的挑战，本文依据人类胚胎学研究提出了伦理关注、安全性及监管框架。此外，未来的胚胎学进展视角包括个性化辅助生殖技术（ART）、AI设计的可电离脂质及微流控技术，以推动下一代胚胎的发展。然而，在临床转化之前，仍需进一步研究以证明胚胎特异性效率、长期生殖结局及发育安全性。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43208859/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43208859/",
+  "paper_page_path": "papers/pubmed/43208859/index.html"
+}

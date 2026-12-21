@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43196341",
+  "title": "Split-and-invert: a novel strategy for leak-proof inducible gene expression.",
+  "authors": "Seong, Yun Jeong; Oh, DongJin; Woo, Ji Hye; Jung, Mongjun; Lee, Jinu",
+  "journal": "Nucleic acids research",
+  "published_date": "2026-12-16",
+  "window": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "score": 4,
+  "one_liner_zh": "该文开发了一种基于Cre重组酶介导倒位的无泄漏诱导表达系统，虽涉及CRISPR/Cas9应用，但核心是基因表达调控而非切割/碱基编辑机制，仅边缘相关。",
+  "abstract": "Inducible expression systems are essential tools in molecular biology; however, basal leakiness remains an inherent limitation. We demonstrated that any inducible system inevitably exhibits background expression if an intact coding sequence (CDS) is present. To eliminate this leak, we developed a novel system, Induction by Inversion (IBI), in which a single CDS is split into two exons arranged in opposite orientations. This design prevents full-length protein expression in the uninduced state, whereas Cre recombinase-mediated inversion restores the correct promoter-exon1-intron-exon2 structure to activate expression. Unexpectedly, CreERT2 displayed substantial basal recombination in stable cell lines, causing inversion even without 4-hydroxytamoxifen treatment. Here, we engineered ER50CreERT2, a variant that retains inducible activity but exhibits reduced basal activity. Polyclonal HEK293T, HeLa, and B16F10 cells transduced with IBI3-EGFP and ER50CreERT2 lentiviruses showed EGFP(+) populations of 0.5%-1.7% uninduced and 76-96% induced, and clonal lines with 0.03% leak and 100% induction were readily obtained. The IBI system maintained an extremely low leak over long periods and enabled successful applications in inducible suicidal gene expression and CRISPR/Cas9 genome editing. Compared with Tet3G, lox-stop-lox, and flip-excision systems, IBI-Luc achieved 5-800-fold higher induction ratios, establishing IBI as a superior platform for precise, leak-free gene control.",
+  "abstract_zh": "诱导型表达系统是分子生物学中的关键工具；然而，基础泄漏（basal leakiness）仍是其固有局限。我们证明，若存在完整的编码序列（CDS），任何诱导型系统都不可避免地表现出背景表达。为消除这种泄漏，我们开发了一种新型系统，即倒位诱导（Induction by Inversion, IBI），其中单个CDS被分割为两个外显子，并以相反方向排列。这种设计在未诱导状态下阻止全长蛋白表达，而Cre重组酶介导的倒位则恢复正确的启动子-外显子1-内含子-外显子2结构以激活表达。出乎意料的是，CreERT2在稳定细胞系中表现出显著的基线重组，即使未经4-羟基他莫昔芬处理也会导致倒位。在此，我们改造了ER50CreERT2，这是一种保留诱导活性但降低基线活性的变体。用IBI3-EGFP和ER50CreERT2慢病毒转导的多克隆HEK293T、HeLa和B16F10细胞，在未诱导状态下EGFP(+)群体为0.5%-1.7%，诱导后为76-96%，且易于获得泄漏率为0.03%和诱导率为100%的单克隆细胞系。IBI系统在长时间内维持极低泄漏，并在诱导型自杀基因表达和CRISPR/Cas9基因组编辑中成功应用。与Tet3G、lox-stop-lox和flip-excision系统相比，IBI-Luc实现了5-800倍更高的诱导比率，确立了IBI作为精确、无泄漏基因控制的优越平台。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43196341/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43196341/",
+  "paper_page_path": "papers/pubmed/43196341/index.html"
+}
